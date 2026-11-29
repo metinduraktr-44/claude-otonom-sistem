@@ -387,3 +387,4 @@
 {"ts_start": "2026-11-27T10:21:04Z", "ts_end": "2026-11-27T10:21:04Z", "islem": "latos-skills-wave-2", "uzmanlar": ["BAS_MIMAR", "DENETCI", "IS_STRATEJIST"], "girdi_ozet": "skills mega-prompt tekrar + merge conflict PR42", "cikti_ozet": "73 cards DELTA51-60 P015 forecast+20 reports", "denetim": "GECTI", "ogrenim": "Conflict PR içerik yeni dala merge; 900M RED", "onceki_ogrenim_kullanildi": true}
 {"ts_start":"2026-11-28T00:03:29Z","ts_end":"2026-11-28T00:03:29Z","islem":"nightly","denetim":"RUN"}
 {"ts_start": "2026-11-28T06:16:01Z", "ts_end": "2026-11-28T06:16:01Z", "islem": "daily-agency", "departman": "DAT-BI", "cikti": "uretim/gunluk/2026-11-28-DAT-BI.md", "denetim": "RUN", "onceki_ogrenim_kullanildi": "evet (BILGI_TABANI.md okunur — K4 doldurur)"}
+{"ts_start":"2026-11-29T00:03:29Z","ts_end":"2026-11-29T00:03:29Z","islem":"nightly","denetim":"RUN"}
