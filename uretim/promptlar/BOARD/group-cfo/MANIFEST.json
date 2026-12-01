@@ -2,739 +2,739 @@
   "rol": "Group CFO",
   "dept": "BOARD",
   "adet": 122,
-  "ts": "2026-12-01T05:43:06Z",
+  "ts": "2026-12-01T06:10:43Z",
   "items": [
     {
       "id": "BOARD::group-cfo::strateji-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-01.md",
-      "chars": 4188,
-      "sha256": "114dd9370753f463233267f5b511c6e8107e71b2186f565a0faf55e8ecb50fbc"
+      "chars": 4189,
+      "sha256": "10467fb7537aee55fcb6990c44705a2c688245c47604c52598f5d5bdc0848842"
     },
     {
       "id": "BOARD::group-cfo::strateji-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-02.md",
-      "chars": 4188,
-      "sha256": "d2e5350e1b9349c3b7d60e9b8fa6dc8988f1eed3c58b7c30171f33d965d6fc87"
+      "chars": 4189,
+      "sha256": "3c58d907c07c4a462c9df86078084420bdefb9cb05cfa3b20558508f2fd91bdc"
     },
     {
       "id": "BOARD::group-cfo::strateji-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-03.md",
-      "chars": 4188,
-      "sha256": "13ffd5421fa12fd81656bb8ba96e42a5e22c58ccca2f416b0554a772fd4ee433"
+      "chars": 4189,
+      "sha256": "27591d82f8ad467ad867f26e8bcca42c43c7050892d036ee277a1ae64045b914"
     },
     {
       "id": "BOARD::group-cfo::strateji-04",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-04.md",
-      "chars": 4188,
-      "sha256": "5f8e5db536fc95ca83c7f25ff027fa0d6edc435113e4aafff2c08b175662e220"
+      "chars": 4189,
+      "sha256": "aaf5b9118cd381a0f4e1c0963c115de514925afd705a0d0c35faac6d1ff976e6"
     },
     {
       "id": "BOARD::group-cfo::strateji-05",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-05.md",
-      "chars": 4188,
-      "sha256": "f975294d5943c6f14c61ef4fe19c19ded20cbd6ca39c92e352a05b970d252c30"
+      "chars": 4189,
+      "sha256": "9613a03d4bfd8969dc77ffe5075ccc3e170aaaecab794a2be75a7fe368344e02"
     },
     {
       "id": "BOARD::group-cfo::strateji-06",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-06.md",
-      "chars": 4188,
-      "sha256": "7d69d16fbd5e3ee4538bf460ef96977339ffc3bdd19c9b973ee1cb01d431738a"
+      "chars": 4189,
+      "sha256": "44a4f891e7f21de916dba3299bfcc66ca87d6ab2afd379ce34379a9156ca2d63"
     },
     {
       "id": "BOARD::group-cfo::strateji-07",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-07.md",
-      "chars": 4188,
-      "sha256": "b76de7a2efd331f995193908cc6103ec9ef5994c016c99b517ca67a9755054fe"
+      "chars": 4189,
+      "sha256": "90ae3cf6bcf7db368e70e881d780b1519bdfc54b852080aeb7e94817bf85ba9d"
     },
     {
       "id": "BOARD::group-cfo::strateji-08",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-08.md",
-      "chars": 4188,
-      "sha256": "a32a91122d40ef141c4b56bead97d9f5db14a0eaf1e570f43ed18e5c68b53bcb"
+      "chars": 4189,
+      "sha256": "e2db0b28dfd52a708b7cd01725e4242b4e8e774baffbcb59984aeffa55662f5b"
     },
     {
       "id": "BOARD::group-cfo::strateji-09",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-09.md",
-      "chars": 4188,
-      "sha256": "6b06c46f4cade83ec0bc04a9f17c85da71ec8c7934818180f08ab31b20c07649"
+      "chars": 4189,
+      "sha256": "40f1d9dccf0412b1ad93bc70cee0c303198f575363c5e5af245d4c181737a337"
     },
     {
       "id": "BOARD::group-cfo::strateji-10",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-10.md",
-      "chars": 4191,
-      "sha256": "b2688575c25f89129857469a6782901a6f560b085859bf58a9028d456d186e36"
+      "chars": 4192,
+      "sha256": "24c80c88f35685d5c7035405021150145c5ffba6beca5ad039a9593be5834dab"
     },
     {
       "id": "BOARD::group-cfo::strateji-11",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-11.md",
-      "chars": 4191,
-      "sha256": "29e1297dad53ebac631faa1da9f382fa8e277f202d4e42b2176af98a905aad11"
+      "chars": 4192,
+      "sha256": "657ac9ea4a5b3baa0ef0fd8489b69079eb75bd428ede04e7b57879efa14b63bd"
     },
     {
       "id": "BOARD::group-cfo::strateji-12",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-12.md",
-      "chars": 4191,
-      "sha256": "221bc68928b3c1bae9bda89001298f8e12efe98a8003057cde78c18d2e32b84b"
+      "chars": 4192,
+      "sha256": "9a6a3ed807525c633515fbcdb98cac037fe11cb9b3dd761626a99a82a267d2a1"
     },
     {
       "id": "BOARD::group-cfo::strateji-13",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-13.md",
-      "chars": 4191,
-      "sha256": "c63773eb589eab87e3ff28159123fe139453a0accb223edb3cbcd3ddfbfbcc8f"
+      "chars": 4192,
+      "sha256": "e1a78175d2255e0a8ff43c88da2a599fa8d80232946e271a59145c0e6274e468"
     },
     {
       "id": "BOARD::group-cfo::strateji-14",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-14.md",
-      "chars": 4191,
-      "sha256": "e341a7681f9cfabefcb8f9d40edda3783033d3751b53864e50d789eec216fc86"
+      "chars": 4192,
+      "sha256": "5db14d7eb33b25988f5a18b259b409f493516e28f02768487fbff4c33071c90b"
     },
     {
       "id": "BOARD::group-cfo::strateji-15",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-15.md",
-      "chars": 4191,
-      "sha256": "6bfc8f4b09273face51a768d290daee2ee2f5325838d25c1d2c570e67a1956f4"
+      "chars": 4192,
+      "sha256": "8db04332f7168ddafd1893e9dfdadf651ed44d525cf2386abbf5486ae14735de"
     },
     {
       "id": "BOARD::group-cfo::strateji-16",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-16.md",
-      "chars": 4191,
-      "sha256": "592bd8b9adf594eb1a7d85a9dcab3832578f5ef488fc9ec33346c304344313db"
+      "chars": 4192,
+      "sha256": "6d61a51f9469d588f6082401f4bb314e66894d6b020b72db1bfd61c9267c4c60"
     },
     {
       "id": "BOARD::group-cfo::strateji-17",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__strateji-17.md",
-      "chars": 4191,
-      "sha256": "0ba3af3c1aa547b0125992f7bbd79683cb91093b1fd7316ae7942d286d3ab60d"
+      "chars": 4192,
+      "sha256": "ec858ac71fc8f1fcd7dc88f5a6ed13b54eb67816f9a3b8d06469880783d53b45"
     },
     {
       "id": "BOARD::group-cfo::arastirma-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-01.md",
-      "chars": 4185,
-      "sha256": "ec23dfb2e830dd2eada91036d08ab457259c92d60eb36eb4071d6ca1cd82cfc5"
+      "chars": 4186,
+      "sha256": "44a3049e09772e4dc2444f224bd012ebc9000f8fdab72cf8b880b3728e297dba"
     },
     {
       "id": "BOARD::group-cfo::arastirma-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-02.md",
-      "chars": 4185,
-      "sha256": "37f38da1dd52fc69d33c8dd2309f5054512b160aec8a0b48b40a0bc8d5628dee"
+      "chars": 4186,
+      "sha256": "880a4a77d4d601be9beba78e3f27f6d95947651130e29dbb9a9487d6ab764ece"
     },
     {
       "id": "BOARD::group-cfo::arastirma-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-03.md",
-      "chars": 4185,
-      "sha256": "6bf56e91924a30ea9776fc58ae8e18fe6db62bffb57ed79a683252e8b896dcb9"
+      "chars": 4186,
+      "sha256": "0c9263ff8ac0bfca4b27a1db8475c3703f6ee20ec95cf164106700cc085b77b6"
     },
     {
       "id": "BOARD::group-cfo::arastirma-04",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-04.md",
-      "chars": 4185,
-      "sha256": "1386c1367ca41996b23fea474e9b7cec4c0d08e062a50fc53f9ed08f89f791b7"
+      "chars": 4186,
+      "sha256": "78f289a6375132a8bd6e4a5e65bbe846e8b0138712ed8e1e539dd2bb05435fd0"
     },
     {
       "id": "BOARD::group-cfo::arastirma-05",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-05.md",
-      "chars": 4185,
-      "sha256": "3f7edb7d7bbbbff67742f8fcf201691d71b7ff35d5a2412bf0edf6f6ce609141"
+      "chars": 4186,
+      "sha256": "930df4f5cb8c43d73f854eb5a64b304b3866108b1275506fad4dcd8525c8524a"
     },
     {
       "id": "BOARD::group-cfo::arastirma-06",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-06.md",
-      "chars": 4185,
-      "sha256": "85a9a8a818fe3e9d4ea1be2da15b36c6319f9b8247cfc7ee55d210bca0457ca3"
+      "chars": 4186,
+      "sha256": "5ee8f8174ac1000a0b0150a2e66cb3ed4232fd11da1d8f07902c2238e29c671e"
     },
     {
       "id": "BOARD::group-cfo::arastirma-07",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-07.md",
-      "chars": 4185,
-      "sha256": "7dc306c5b90f09949423aeb90ba9b7607d7a58cbf40a3c3f4de85e48f52625e0"
+      "chars": 4186,
+      "sha256": "9a3ff4fbf9dc50b1b7f188b0bed313137dede17f9c23512873a992b74a315998"
     },
     {
       "id": "BOARD::group-cfo::arastirma-08",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-08.md",
-      "chars": 4185,
-      "sha256": "2be97accc9476942a6f5bddb10c587c4bb96258b67d7ba472275a9e1f7dc96ad"
+      "chars": 4186,
+      "sha256": "b5fb5db4f659e369f937fba438a6b62b34e91a61846a30ab9d6a0ed7b0135ea8"
     },
     {
       "id": "BOARD::group-cfo::arastirma-09",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-09.md",
-      "chars": 4185,
-      "sha256": "5c05ecd50dc6cca77d1734e0ec2d25d5cff163b3378ca71abdb7ab6f296e9620"
+      "chars": 4186,
+      "sha256": "ec5dd18f192ad06b74fc3c7da1e1d06863e28f8b99b2f5c796ac3bb3bfeb341b"
     },
     {
       "id": "BOARD::group-cfo::arastirma-10",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-10.md",
-      "chars": 4188,
-      "sha256": "0c0050cca2840daa6ffe1bd3169ff27ca1fa9347b0ef487aa85066948b140f31"
+      "chars": 4189,
+      "sha256": "852834f656c1d9c2bbaf1533d8fb3b490b20ebc8b10939d90f2793d6d17eb64a"
     },
     {
       "id": "BOARD::group-cfo::arastirma-11",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-11.md",
-      "chars": 4188,
-      "sha256": "72375839548da4ca7312fdc4cc8364380aff688269f5d4b646a17a55ea78b60d"
+      "chars": 4189,
+      "sha256": "69023fa1712743736b6632919c25bac91d35b8fa5bf78cfe1df844aa454b257f"
     },
     {
       "id": "BOARD::group-cfo::arastirma-12",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-12.md",
-      "chars": 4188,
-      "sha256": "43ed96e6c14ac374347ab1c8bc989842a998bd61a931e7bc51c26b9e607e0a2c"
+      "chars": 4189,
+      "sha256": "ec3c368dca4e763794968349330adb5fd24622ba7c480e8d76ac065760606f45"
     },
     {
       "id": "BOARD::group-cfo::arastirma-13",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-13.md",
-      "chars": 4188,
-      "sha256": "74e8e1c2c0aafe4857cb06ed29cc362b01d52b64879c2f449f14db35923f9a6e"
+      "chars": 4189,
+      "sha256": "09dedf30704d61307fc5659b70fb113d5612fac61d5294d99195ef406a668dd9"
     },
     {
       "id": "BOARD::group-cfo::arastirma-14",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-14.md",
-      "chars": 4188,
-      "sha256": "27bd0a3e49d7521bac15978f4ab4f9a220f6bdec1aba0d9729685264bd565e3e"
+      "chars": 4189,
+      "sha256": "cb251c0508533c5ea46ab546fd97004b91f68f2b54dd6ed583b2947df9306c32"
     },
     {
       "id": "BOARD::group-cfo::arastirma-15",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-15.md",
-      "chars": 4188,
-      "sha256": "b848aad60cfd4eb6090042c845dcfa27149478ae79995c182f0ac911e6723d08"
+      "chars": 4189,
+      "sha256": "bf8509b27002c4db344e8005c9e18b1657e8df51d510e0c8ef299364a3abe169"
     },
     {
       "id": "BOARD::group-cfo::arastirma-16",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-16.md",
-      "chars": 4188,
-      "sha256": "6780b88b7afd7c6875d0b14a130b35eb05ebbd3cefdab497d04c71443b5042da"
+      "chars": 4189,
+      "sha256": "883345a7a7cf22219d9246ad8ce741268edb045a08bc0594afd08a90db53d199"
     },
     {
       "id": "BOARD::group-cfo::arastirma-17",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__arastirma-17.md",
-      "chars": 4188,
-      "sha256": "e298c05ff6b6756b4c89c1fb6760421b0b9ad835040fce25a53c7ed07a061c56"
+      "chars": 4189,
+      "sha256": "9d3d8f5792a6e929057aa2730debbf13f6159f29be8eab4f7535edb0e3c08773"
     },
     {
       "id": "BOARD::group-cfo::uretim-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-01.md",
-      "chars": 4157,
-      "sha256": "8a8517d628ab671b1a0e534f64bc1d2df3546307385e9d5704b0312764ad9403"
+      "chars": 4158,
+      "sha256": "19412012a0c968558ec293dd284bc6375919c28b42efaf813cf3caba299d7255"
     },
     {
       "id": "BOARD::group-cfo::uretim-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-02.md",
-      "chars": 4157,
-      "sha256": "067d08956e0e4c7203703fe995e7aab4b435514691255b0f30b73f19641fd008"
+      "chars": 4158,
+      "sha256": "d9dfbc04bb8125f656d26cc4cc2072f6dde7219aba3bd12b3063116e6286f8cf"
     },
     {
       "id": "BOARD::group-cfo::uretim-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-03.md",
-      "chars": 4157,
-      "sha256": "4486108344d0a8707f294ebb65be6fa1201dd7f4b3a70ecc709ba398fd2f8192"
+      "chars": 4158,
+      "sha256": "6f8def3c259ab29d790f63bdf3bfa2c7c2e35969ed30a6cd56188937172a350d"
     },
     {
       "id": "BOARD::group-cfo::uretim-04",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-04.md",
-      "chars": 4157,
-      "sha256": "eec9815d3cd4c469284a2878b77f162f67643e63258425c4d6960793fad43076"
+      "chars": 4158,
+      "sha256": "d016db8e05608a7535169f11866792ca3523d01c978a3dbc4f540eedc2ea41b9"
     },
     {
       "id": "BOARD::group-cfo::uretim-05",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-05.md",
-      "chars": 4157,
-      "sha256": "1d0b9ec0e0a648927e6714e3ecae15e20bd00b4c82543419f41eae1edfbbc6ba"
+      "chars": 4158,
+      "sha256": "a0538168ada97c8568cdd96efb00b9147e86a6f2279d85a806c926648dc255f0"
     },
     {
       "id": "BOARD::group-cfo::uretim-06",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-06.md",
-      "chars": 4157,
-      "sha256": "9bdc7d519282e8ce3f777164ab16c7a070f179571b2a485a68cd5790ccb3c737"
+      "chars": 4158,
+      "sha256": "5ab952ca374daa599cdcfe12ce6baa278ecc0116810a094c0bc5b551c3465e69"
     },
     {
       "id": "BOARD::group-cfo::uretim-07",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-07.md",
-      "chars": 4157,
-      "sha256": "b3248c0357ee8a7262b166754456d26ca19d73728008b82701181136e1c4217b"
+      "chars": 4158,
+      "sha256": "36919fa024d620323f0858680fb41dda52ee4aaf9034b1f8faaf158cece14fba"
     },
     {
       "id": "BOARD::group-cfo::uretim-08",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-08.md",
-      "chars": 4157,
-      "sha256": "111d116ac51cfd954674c836185e73198c1d4ee39bb1925222df89d05e1e1be7"
+      "chars": 4158,
+      "sha256": "4d7b6863b82ac47278a68391b9665bc2812a62a6d4b8d1d1f5ba71e624e5a648"
     },
     {
       "id": "BOARD::group-cfo::uretim-09",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-09.md",
-      "chars": 4157,
-      "sha256": "bc3a84b997342274d3ba7de155c6cf8e99d02e6e0f7c4ae6ad6c7ee84ccb91bb"
+      "chars": 4158,
+      "sha256": "4503cd410e0419ed9418617c4f5a456f71b7da52e43c4b8b903471020ce8df7a"
     },
     {
       "id": "BOARD::group-cfo::uretim-10",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-10.md",
-      "chars": 4160,
-      "sha256": "753937d5d5480daa200984ae299524fa1a6fea41cabcaec2bc6b58457085fc78"
+      "chars": 4161,
+      "sha256": "08e06b4342bab6456a78ddeb314a2b33f1a52c7fd5fefb538d90e7c2df029f34"
     },
     {
       "id": "BOARD::group-cfo::uretim-11",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-11.md",
-      "chars": 4160,
-      "sha256": "294834afcccf26bbb2f25fcad25da38bd245bcfcec64002ac584e01c99e5c524"
+      "chars": 4161,
+      "sha256": "d34f7f11f2c86f74ddbd013a78ec6f87badfb97ebb022c959f0ae54b6acdf23c"
     },
     {
       "id": "BOARD::group-cfo::uretim-12",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-12.md",
-      "chars": 4160,
-      "sha256": "53fb43f8e0550ba1c5e9a1a5492f3637d4b9274bd1f9004de471122ad9939cb6"
+      "chars": 4161,
+      "sha256": "cc00da9e249e561199a1b9a8ece261886557bddcb5f8499cb6d053c8824ba26a"
     },
     {
       "id": "BOARD::group-cfo::uretim-13",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-13.md",
-      "chars": 4160,
-      "sha256": "3381b5005740a3898e1106fa9e90161ce7b07dcc0f016990c3e3ffb2b8a4cd28"
+      "chars": 4161,
+      "sha256": "cd6f12e9fe7c137b1feff95dad3ca026949de0785bc8ecfdf6dad7c4703440e9"
     },
     {
       "id": "BOARD::group-cfo::uretim-14",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-14.md",
-      "chars": 4160,
-      "sha256": "2565bcfa74b357b84e857990ce9652902f37357eae2abb7d2bdbf8a759812b26"
+      "chars": 4161,
+      "sha256": "62b4324bfea753c6333873385b52408b413f4fced928b3d2f7aecdd1d152e75b"
     },
     {
       "id": "BOARD::group-cfo::uretim-15",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-15.md",
-      "chars": 4160,
-      "sha256": "7de9884bd61bdc613e258051ced721e50d285c2031a266b3b7bb2680ee6b2bbb"
+      "chars": 4161,
+      "sha256": "a30dd843ae2968dc8f561d4b20c6e58d93996df7d42cd9a7792f09f7ae4097cc"
     },
     {
       "id": "BOARD::group-cfo::uretim-16",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-16.md",
-      "chars": 4160,
-      "sha256": "682f1df4772ffc566a30d34ae0ef49df6653e52efeb735702fce3ad21b678ba9"
+      "chars": 4161,
+      "sha256": "c22642298220f47cdb3238ef2e3e834b856b586265d73b519a84299dd6f628b9"
     },
     {
       "id": "BOARD::group-cfo::uretim-17",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__uretim-17.md",
-      "chars": 4160,
-      "sha256": "042756133561c9538e3076aa341798fede6ae7b9c0e9328da4d3dd0a35d1ece6"
+      "chars": 4161,
+      "sha256": "bda7a782319d2e584a0c2465ed8d5371980e7a4059f3a5339bdc444e3bba1d95"
     },
     {
       "id": "BOARD::group-cfo::denetim-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-01.md",
-      "chars": 4164,
-      "sha256": "23c29ee181c34d1af3143a8214320a603f71803708f124e1506955806f4b437d"
+      "chars": 4165,
+      "sha256": "1171f52f7da2208888f01c301e763e091a39b5bd8426b95238ae74907e7b7e0c"
     },
     {
       "id": "BOARD::group-cfo::denetim-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-02.md",
-      "chars": 4164,
-      "sha256": "4e3d38f38c48a0188a463fa356d6199bd5f2b1cecd3eb58d321528fd6c270a21"
+      "chars": 4165,
+      "sha256": "497878dd24b509eebd2752667f9b535d8bfcc78c235c1a34bd20c472dff92cb4"
     },
     {
       "id": "BOARD::group-cfo::denetim-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-03.md",
-      "chars": 4164,
-      "sha256": "3df0faf8ba9a191f27b8ded8ca5486b7e2edc1f42efb22e9a49ace09c5741bc3"
+      "chars": 4165,
+      "sha256": "5c400534cface3f52f15e90eb0d3da5e6baad4ab06d1c4995e456c581a86a4c9"
     },
     {
       "id": "BOARD::group-cfo::denetim-04",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-04.md",
-      "chars": 4164,
-      "sha256": "2c8f3d6ba3dd240d2bb33b15210265bb700a2992e5e21e68e24b9a8b322dafdf"
+      "chars": 4165,
+      "sha256": "b5bdc278c863121f97eeadffd957146f869895bff4eb4d9c9854c87748ba0ec5"
     },
     {
       "id": "BOARD::group-cfo::denetim-05",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-05.md",
-      "chars": 4164,
-      "sha256": "875583d1f444fd3ccda12cfec8f67f4b8c6222a48c70a12adcdc3bc877377f59"
+      "chars": 4165,
+      "sha256": "34574543ff36261767053645b0611c76bb0ee2110f4fa61283a5b77ec19275cb"
     },
     {
       "id": "BOARD::group-cfo::denetim-06",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-06.md",
-      "chars": 4164,
-      "sha256": "cae9ecaa292d856bb6ea7cfa52bc1f39e6b280b1b8424a0d8d4413f5d58534dc"
+      "chars": 4165,
+      "sha256": "a4192356ba452ec3ee1ead8a8026a24d96beb8ef725e9936f7ec25e25a4b5a85"
     },
     {
       "id": "BOARD::group-cfo::denetim-07",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-07.md",
-      "chars": 4164,
-      "sha256": "2495ad507eff78e206c5170df38a76ac955c2d7dd4fde7722a32840f500cc185"
+      "chars": 4165,
+      "sha256": "bf6d0d82b88205ef655031afe75063a3901167a771bb87ce6349264cf3548898"
     },
     {
       "id": "BOARD::group-cfo::denetim-08",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-08.md",
-      "chars": 4164,
-      "sha256": "a69dab80b8efe0562cc4210ed5751e34f209e9483fba1d78edc646f8bac9bd00"
+      "chars": 4165,
+      "sha256": "c73162f6cba9a91b6136db1e9a0d237f0141bc0676820cadbaaf29c03e33741a"
     },
     {
       "id": "BOARD::group-cfo::denetim-09",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-09.md",
-      "chars": 4164,
-      "sha256": "91f7ff2196de65fecb6ddda19caeb3b72171508615007d343bcdb37997d2bb93"
+      "chars": 4165,
+      "sha256": "c9cae3acb2d43722f71e4024cdc453fa2370145e26bc31be75391aea4969cb96"
     },
     {
       "id": "BOARD::group-cfo::denetim-10",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-10.md",
-      "chars": 4167,
-      "sha256": "c715a1d4a796ed107bc2bcc926030f31c6b99f632660974b137bae0a752b5beb"
+      "chars": 4168,
+      "sha256": "b27da11083dd2c425df9521edbb5b786c33ca1e0f5fb37fb6764ea5f3ff82664"
     },
     {
       "id": "BOARD::group-cfo::denetim-11",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-11.md",
-      "chars": 4167,
-      "sha256": "539134fe32d7063296d31d37a433c119196ef13c281312e96546d085933c74ef"
+      "chars": 4168,
+      "sha256": "d24e05279926b4504f1f307effd94cf7e4a3f0c9680467d5ae1611ba53a574f6"
     },
     {
       "id": "BOARD::group-cfo::denetim-12",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-12.md",
-      "chars": 4167,
-      "sha256": "558cbe3a556effdf4f8acc6483a0563996dab55a33f98d1969b02c28a9c666f6"
+      "chars": 4168,
+      "sha256": "63da0dcb06513a414f3acb567cfd9d7de6c09be62fd402a7b25c1ced6007be34"
     },
     {
       "id": "BOARD::group-cfo::denetim-13",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-13.md",
-      "chars": 4167,
-      "sha256": "8aff193bddd8c7b1864a3a6e3a8c75032b090f1e755fefddbe7386024316dae7"
+      "chars": 4168,
+      "sha256": "a410ea39f96b4fff9ae4b664052e7e9d4ff33a2d389292a8d49bbbda574bb3a5"
     },
     {
       "id": "BOARD::group-cfo::denetim-14",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-14.md",
-      "chars": 4167,
-      "sha256": "2f675b6166aedee9e6ee8e114c319b3e1e68b9ba5c3a0150353a20e69dc89c6d"
+      "chars": 4168,
+      "sha256": "08c3626f6fb0bb8f297e44d0def35cd66d1d3aba354dbf45e7cb8eb6df7d0b77"
     },
     {
       "id": "BOARD::group-cfo::denetim-15",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-15.md",
-      "chars": 4167,
-      "sha256": "b38508cb5b3c384b30589b325cd418829adb5e9de3a40e03137d6826f2609ffd"
+      "chars": 4168,
+      "sha256": "5494aa32b4363a2358f157cd39a062068cf28fa9b418618aff56dd28e39ce16c"
     },
     {
       "id": "BOARD::group-cfo::denetim-16",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-16.md",
-      "chars": 4167,
-      "sha256": "b0a3dce45afd98416ca13936a4c8d6de73ad424508aa1e28e288d20b50758dd9"
+      "chars": 4168,
+      "sha256": "6e3df740580901c7b66861e22d4173cfb8b6969a760b8b7bdf7aeec088b62dff"
     },
     {
       "id": "BOARD::group-cfo::denetim-17",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__denetim-17.md",
-      "chars": 4167,
-      "sha256": "fe5fba93e7303dd2e9330fd3469171ca635fd4dad0421730a825a49a1c5ddd7f"
+      "chars": 4168,
+      "sha256": "b51a20912b3ea46299f35f7fd7c74ea3c0d45d196855e5feb1a558b0a09fc230"
     },
     {
       "id": "BOARD::group-cfo::operasyon-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-01.md",
-      "chars": 4186,
-      "sha256": "3b2ceaaa5541582ba41411e398d0e78c477d386da4cd425504e33cf16552cd34"
+      "chars": 4187,
+      "sha256": "5d90db4990c91e12bee631a7bf2e5ad53d5add8be8139b4cb287c2ade1be45e9"
     },
     {
       "id": "BOARD::group-cfo::operasyon-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-02.md",
-      "chars": 4186,
-      "sha256": "9fc44fcd7bf05b4a43d9ea0d4808195914533d469df8c39b065eb529fff0be37"
+      "chars": 4187,
+      "sha256": "81f73686238bc71abeee400095009eab1588c1496faf83a4e079fdafb2eb69d3"
     },
     {
       "id": "BOARD::group-cfo::operasyon-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-03.md",
-      "chars": 4186,
-      "sha256": "097d11915a9e9e0f7a33c94e771138c1069ea34ba7cca1e009de4dcb1b0fbd22"
+      "chars": 4187,
+      "sha256": "eb037c63efcc8040e19a7185bd4227c4c24ecf2c05e8b6579ff923b6fa912fac"
     },
     {
       "id": "BOARD::group-cfo::operasyon-04",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-04.md",
-      "chars": 4186,
-      "sha256": "9c32620cc54313c25f4524a3770420facb9b75a3348260eb21a2ec0a5b86a1db"
+      "chars": 4187,
+      "sha256": "6f69a8dba02e28cb99ed8015f89aecc2cf71417224311031bffca65d5d0e4e98"
     },
     {
       "id": "BOARD::group-cfo::operasyon-05",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-05.md",
-      "chars": 4186,
-      "sha256": "9089dd096e70192a5270edff54a03d1e880fa985266c81dc6e367801ff39e8e9"
+      "chars": 4187,
+      "sha256": "eb21d5bde0a82bd0ffdefd044d4997f8368e3abf24a9de10750bec2ed4d3bc9a"
     },
     {
       "id": "BOARD::group-cfo::operasyon-06",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-06.md",
-      "chars": 4186,
-      "sha256": "a56d38441c2b5aec0597c48806437f0012f8fa1057be00e6e6185837292ffe02"
+      "chars": 4187,
+      "sha256": "5ab958962dfe8d0b83e14ff50efb82ea2e0ecbe2c6fa38e9ea81dfa578297e1b"
     },
     {
       "id": "BOARD::group-cfo::operasyon-07",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-07.md",
-      "chars": 4186,
-      "sha256": "efdb2f828029e6338558fcdc4683114c3427f4881cc2a7e5e30e73a76d7ffbb9"
+      "chars": 4187,
+      "sha256": "29189d23f507b9697664449534e5c1cfa4f7a1ec238ba5b1a0ad2bf297020bbc"
     },
     {
       "id": "BOARD::group-cfo::operasyon-08",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-08.md",
-      "chars": 4186,
-      "sha256": "d1ce86ca69eb90ddc965770e40203450dd1b7f35595e3039f78a26b74da1c653"
+      "chars": 4187,
+      "sha256": "b6781179db9740ee04a0eaf40f6814f9a614a710f8085b6775397d896f3cbf6c"
     },
     {
       "id": "BOARD::group-cfo::operasyon-09",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-09.md",
-      "chars": 4186,
-      "sha256": "d21cf94c7d9dc1d9b307f9d1c70206129200305a3d6b7e089e50d2be04a0a5af"
+      "chars": 4187,
+      "sha256": "cc2bf962769b74b8376868e5a645411fe5ba98915272a4f3e1f7bf211e4b4666"
     },
     {
       "id": "BOARD::group-cfo::operasyon-10",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-10.md",
-      "chars": 4189,
-      "sha256": "d72d76c27243b78d8be1f30e1b79cd1f9de561b12f684571717c3cde67852789"
+      "chars": 4190,
+      "sha256": "8a4c9b3588bb614ebeb7fac2f7918f3629744044457efd4a17b4917ce33cc74b"
     },
     {
       "id": "BOARD::group-cfo::operasyon-11",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-11.md",
-      "chars": 4189,
-      "sha256": "2f4acab2d201aaf2fee136aab9076f07aa47e08f3f409ba51b2a79acdb3e0816"
+      "chars": 4190,
+      "sha256": "b21313de83d58095a97939bf9aea4eb500167728ff655b15b076fba7546f8f41"
     },
     {
       "id": "BOARD::group-cfo::operasyon-12",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-12.md",
-      "chars": 4189,
-      "sha256": "993e2a30f5ef895cf1bea57d351800bf053f6d5b10fb7717421c241f475bd4e9"
+      "chars": 4190,
+      "sha256": "c985dbabb1b599d9c3b7e34121220d7d9b76860f491ff5c3aaf424caf2882fb0"
     },
     {
       "id": "BOARD::group-cfo::operasyon-13",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-13.md",
-      "chars": 4189,
-      "sha256": "16248fc17493ec80516654a2ff272371fa4350e33485855b3f12e6f905605bae"
+      "chars": 4190,
+      "sha256": "d21812214659e000c7a4d6f03a77ebc22d3238e71b7e2d495dbc2dff5dc4d33d"
     },
     {
       "id": "BOARD::group-cfo::operasyon-14",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-14.md",
-      "chars": 4189,
-      "sha256": "387522ea461df41241ae84b66aa51f0a20048b2b39b9a29f0436177bf1b82ccb"
+      "chars": 4190,
+      "sha256": "1548a3d1eece95e2e4642ba5556f5937ec89911664c5cd28c9e25a051171745f"
     },
     {
       "id": "BOARD::group-cfo::operasyon-15",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-15.md",
-      "chars": 4189,
-      "sha256": "6ec8014033244094a1a2000dff7fbf2e27ceab14aa4163bde550b97c0af80d5a"
+      "chars": 4190,
+      "sha256": "d720a55dfb800e7766a2f7872428c426f466094320d3e4c411accc13705d633d"
     },
     {
       "id": "BOARD::group-cfo::operasyon-16",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-16.md",
-      "chars": 4189,
-      "sha256": "d356070460434f19142757cf234d74d49e9942c83e14ed90bd7d972a816b4fd7"
+      "chars": 4190,
+      "sha256": "de7c23e9878c5517db4e1a3160cb86f3a77000cae5e017ac60014d4114aa55c7"
     },
     {
       "id": "BOARD::group-cfo::operasyon-17",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__operasyon-17.md",
-      "chars": 4189,
-      "sha256": "a1df001793dfaba28f7906898416cc0a061192e0c54b8223bef7da67922f0c9b"
+      "chars": 4190,
+      "sha256": "73261de2b78b6babc0962e5f4cfa86a1f5a5e57d8462133f8879a52d0c95402a"
     },
     {
       "id": "BOARD::group-cfo::gelir-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-01.md",
-      "chars": 4139,
-      "sha256": "f36c63d0787c7e2bca032bc7622d00fce6913ca9dc5b6f08959c0ca7341f7be4"
+      "chars": 4140,
+      "sha256": "ddd5310b04f8fccb647729ad58b6f9679960960e5246319354dedaa74f41dc20"
     },
     {
       "id": "BOARD::group-cfo::gelir-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-02.md",
-      "chars": 4139,
-      "sha256": "939276b46640998645fe9f43f851a104af244183aba2b50e0b96a1dc5971fd74"
+      "chars": 4140,
+      "sha256": "199873a7f8aec9ef8dbcf2be0ca52c6d2e7980bf8bb5cd4b357bfaf76ba8ce85"
     },
     {
       "id": "BOARD::group-cfo::gelir-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-03.md",
-      "chars": 4139,
-      "sha256": "88bd8e17021cdfb66905efbdd7d6794a8ec79aec2e32d2a27981772e0588a694"
+      "chars": 4140,
+      "sha256": "f02ec47aa5bc63b01295f594331142841e557c2049dc9c26d6a02eaf9f9fa3b3"
     },
     {
       "id": "BOARD::group-cfo::gelir-04",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-04.md",
-      "chars": 4139,
-      "sha256": "d0523942def92349f7df04b654e134b99f98aee605e1c34a013f8c7c3caaf7a2"
+      "chars": 4140,
+      "sha256": "a3944b72e8a1aaaf305cf77240c40e6287a6111432957760328bd82b4694b592"
     },
     {
       "id": "BOARD::group-cfo::gelir-05",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-05.md",
-      "chars": 4139,
-      "sha256": "416845e49affb7c4180c7de02c94d7f6b0ab5d5140d3e10c7186bdaf383cd167"
+      "chars": 4140,
+      "sha256": "912f8ba04e11f4cade0adc326c16780741df865f59d91d082989311946d64cc2"
     },
     {
       "id": "BOARD::group-cfo::gelir-06",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-06.md",
-      "chars": 4139,
-      "sha256": "8d89cf602163451ee59956947d3774e1e3865731751204f84da69356fae001ff"
+      "chars": 4140,
+      "sha256": "3d4695630196d4685ff936e2772b8093ab797800e9ff32c260b137e01eb3ec74"
     },
     {
       "id": "BOARD::group-cfo::gelir-07",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-07.md",
-      "chars": 4139,
-      "sha256": "ced52b414cb46ef9a35ac72ec6a23d6ca27da09f4a1bf33a5c14fecc84884b72"
+      "chars": 4140,
+      "sha256": "2efa5d282a3b454dfb2a0c8877ef0b463fcb0f57e28490f63aa2d7b4ec041ade"
     },
     {
       "id": "BOARD::group-cfo::gelir-08",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-08.md",
-      "chars": 4139,
-      "sha256": "bf87598ee7aa2aa9cfa11b0ad969b6ef3cafd27e12eef98477fd990c9a3e4686"
+      "chars": 4140,
+      "sha256": "3ba399dc81ab91a3d75ee604d5f66ed434fab148a5244ebd47b0531e40e6368f"
     },
     {
       "id": "BOARD::group-cfo::gelir-09",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-09.md",
-      "chars": 4139,
-      "sha256": "d2a6a1e8e3c43cb211e26572a8e1d69dded490220004c5bb2e1d5a1e321ed447"
+      "chars": 4140,
+      "sha256": "fd8227c2ef77f912a20beacd4c90ad2bd9ea3bd5a914cdc76b95c7a2e4262169"
     },
     {
       "id": "BOARD::group-cfo::gelir-10",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-10.md",
-      "chars": 4142,
-      "sha256": "5863315c441caa85e9f53a4a7b6b78664dbe249a4b058fec2dc58899c9ebe88f"
+      "chars": 4143,
+      "sha256": "9927db8b18d6e6d0bcaa9125d3ed71f28d92f22616fc7884f18b3d7cc5df5302"
     },
     {
       "id": "BOARD::group-cfo::gelir-11",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-11.md",
-      "chars": 4142,
-      "sha256": "0235b8e147a3eaa9aabbef4f985672a06ddf90aed07ab85e25d325882c99ddda"
+      "chars": 4143,
+      "sha256": "7d81a4009a756a515c35e7eb356c33cb3d8298ef1014865bbd95dafd5bb6902e"
     },
     {
       "id": "BOARD::group-cfo::gelir-12",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-12.md",
-      "chars": 4142,
-      "sha256": "dc8bc0dbb6cff6760a7b9b579798a4f2c156aae6f52c9ec1dd9fd14d57c672b2"
+      "chars": 4143,
+      "sha256": "591d138d9823c503fc9e1cb0e88993af58ac4f28fe2afc86a88662931c056740"
     },
     {
       "id": "BOARD::group-cfo::gelir-13",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-13.md",
-      "chars": 4142,
-      "sha256": "6b500c19a8709e31661a68eb40fbaac1f4e9d3c414a3291376dbb33930f2fcbb"
+      "chars": 4143,
+      "sha256": "dc7e252860a66353e17fa6c8456771355fce9a589d35a536ce147ba75b03d778"
     },
     {
       "id": "BOARD::group-cfo::gelir-14",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-14.md",
-      "chars": 4142,
-      "sha256": "a5dd80755dedc26e28573eb2949c771116cffe499cfab8d6561bfc595d3b0c23"
+      "chars": 4143,
+      "sha256": "3b3ba66878270359b248b38e235180e83fa59244f11973b74b6669441a6c0ae0"
     },
     {
       "id": "BOARD::group-cfo::gelir-15",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-15.md",
-      "chars": 4142,
-      "sha256": "a85a1c571d692630386030f2a0225a0d4973a779d07f9296f97c09a3c1aa9451"
+      "chars": 4143,
+      "sha256": "060b51acdd7f373026eebd3236c3d6b9037d0806f1e3bf5be8c2245d313aa910"
     },
     {
       "id": "BOARD::group-cfo::gelir-16",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-16.md",
-      "chars": 4142,
-      "sha256": "a88ab0cfd4e44422e68af7169b7db23fd3a983eb68354cfcf03f788ea9044558"
+      "chars": 4143,
+      "sha256": "8420b3e6bb189682ff50c861ea19be36b85a5d7e3e79612ad8753668cae190a4"
     },
     {
       "id": "BOARD::group-cfo::gelir-17",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__gelir-17.md",
-      "chars": 4142,
-      "sha256": "654d5181aaffe0bd7b82ba17c2d07bf1ca197206f60a40c14ebf646c9ec0e94e"
+      "chars": 4143,
+      "sha256": "6e9841d3f8bfb0879be13e2b9accc288fc819ca15fedaeb6dd94e94040ce8b76"
     },
     {
       "id": "BOARD::group-cfo::iletisim-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-01.md",
-      "chars": 4178,
-      "sha256": "9f779edfb08ed9f790f21911c4cb3fa55819a7f6fa2adadd30740c722995461e"
+      "chars": 4179,
+      "sha256": "3b743d94d1ec8b7ed22afe1647edb73e44724a7ec692e5aa8f715a8bbfc81807"
     },
     {
       "id": "BOARD::group-cfo::iletisim-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-02.md",
-      "chars": 4178,
-      "sha256": "ffa74fbe53ba8149d38866500e218824185934578ca9877e55f45486567d2829"
+      "chars": 4179,
+      "sha256": "6d725af7de34e51a939efa30ba4f9d04a44b4aad9d38d2dc2af406fe6f59b6c6"
     },
     {
       "id": "BOARD::group-cfo::iletisim-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-03.md",
-      "chars": 4178,
-      "sha256": "be080d20478517ca4d4dc0e280e4a19385343f8b6e63452062b6f568c2b4c60f"
+      "chars": 4179,
+      "sha256": "3d17f5e4855e9f295b508326dc3a84653a7b712a197a27bd53c924d281a322a4"
     },
     {
       "id": "BOARD::group-cfo::iletisim-04",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-04.md",
-      "chars": 4178,
-      "sha256": "98c3943b4bef556ea8355f74b06ce4eb5f35081b6bb6286cf19ffb3e6d5a5289"
+      "chars": 4179,
+      "sha256": "1619946ccc9b3b5e1667b7cc4ea3353b978c7a2ccc46d34236334bbd1dd50004"
     },
     {
       "id": "BOARD::group-cfo::iletisim-05",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-05.md",
-      "chars": 4178,
-      "sha256": "058c4ad02c32b55594c5c839ff12acb6e5036dcb021377ff6a039b7e39718d10"
+      "chars": 4179,
+      "sha256": "29f408d85e3e174d107d301ccd1a55575902416a3d0bf85b63d557eaefeaf617"
     },
     {
       "id": "BOARD::group-cfo::iletisim-06",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-06.md",
-      "chars": 4178,
-      "sha256": "8f065235b77af8a0ea87d20964904cf7bd586beaa8ce9df8daa159244fb9f85a"
+      "chars": 4179,
+      "sha256": "88edf74a7ab4495f0658e2d6476445120713eb73440f04685e55666475da463d"
     },
     {
       "id": "BOARD::group-cfo::iletisim-07",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-07.md",
-      "chars": 4178,
-      "sha256": "404abd39a04e51836282dcba8a0f1d8b47242cea4799878802154ad35769a8dd"
+      "chars": 4179,
+      "sha256": "401a1338dbe8fb02a3ac91f5bf57fe8240c08aaf191066f9b732104bac6ca970"
     },
     {
       "id": "BOARD::group-cfo::iletisim-08",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-08.md",
-      "chars": 4178,
-      "sha256": "934687bd7fa747fafa63bc18802b1fce6f1c8a1a7ab35cbb223a4cd712f443ea"
+      "chars": 4179,
+      "sha256": "044df268545f101a67edbd0cf13000de441479cd43d9326991bbabf7be7a8846"
     },
     {
       "id": "BOARD::group-cfo::iletisim-09",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-09.md",
-      "chars": 4178,
-      "sha256": "6c1f9ae1299bc8ce8d1758481b9c4b5d4e14cdf9705a702973bc615fcd410da5"
+      "chars": 4179,
+      "sha256": "1e54642add1c116253e3ac2de67f8575bdf9b8c92306cf6f050ef460f9cedc20"
     },
     {
       "id": "BOARD::group-cfo::iletisim-10",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-10.md",
-      "chars": 4181,
-      "sha256": "bdd03e78aa8c99699caf2c754906692fa8ae26090994e07bb403e5c02534b271"
+      "chars": 4182,
+      "sha256": "5ff2c2b7ff08d050ec0a9b147a89a535cab6e439378926693bbc51359cb95c60"
     },
     {
       "id": "BOARD::group-cfo::iletisim-11",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-11.md",
-      "chars": 4181,
-      "sha256": "fb68741b4a04e492dafb580c79c35ce458adc8a294131b7a3c170ef562594de3"
+      "chars": 4182,
+      "sha256": "a162570034e5cf126d04b50b6dab7f6f037d13c6c1567b37068ae1941547f8b3"
     },
     {
       "id": "BOARD::group-cfo::iletisim-12",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-12.md",
-      "chars": 4181,
-      "sha256": "b938f38997bb232952b925fa585d0701bdb0104b4859b6168e752e201d9433f0"
+      "chars": 4182,
+      "sha256": "861b9abb7217000dc4b2dbb4ddba2dbcfc3ffbdc65b35e6cf794b3bf44b540d6"
     },
     {
       "id": "BOARD::group-cfo::iletisim-13",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-13.md",
-      "chars": 4181,
-      "sha256": "0dfa3a934ebb4f8efda77958894328a4f69b45a1062436bca32ee264d0899dfe"
+      "chars": 4182,
+      "sha256": "1c22c141fa1adb4b2c2a7bc0304ef8061d0b089f8ec1103cf662de6ba40716c4"
     },
     {
       "id": "BOARD::group-cfo::iletisim-14",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-14.md",
-      "chars": 4181,
-      "sha256": "8d81d29bd480158270c11350935eccb33b5966d5634dcad8457a811d46780acf"
+      "chars": 4182,
+      "sha256": "966802a83072dbc5ac88ee7a6edac1a6c83102cd7d09c5f51997eb3a8ab3d772"
     },
     {
       "id": "BOARD::group-cfo::iletisim-15",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-15.md",
-      "chars": 4181,
-      "sha256": "00b3022cc6f2c54ed20816bdcb21af1faee5678059e3e359f08f4ed5c989c1ce"
+      "chars": 4182,
+      "sha256": "ddabf53d5aeb631ad21672034a42789b2d850ee6ff39ea3ed7f78e1191ba4027"
     },
     {
       "id": "BOARD::group-cfo::iletisim-16",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-16.md",
-      "chars": 4181,
-      "sha256": "0a8f30c7a803149803d0d11ae0a2b7e099b44364db23ef4d0c48fecdbd819e28"
+      "chars": 4182,
+      "sha256": "3f304fdbf304979f8e1492792185bfd9864225d3015fe4449b4c01452de566c8"
     },
     {
       "id": "BOARD::group-cfo::iletisim-17",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__iletisim-17.md",
-      "chars": 4181,
-      "sha256": "4bac49608c7c85f27d9737c2c2cfa026b76b26d6faea0d8f27f9fc52485a503e"
+      "chars": 4182,
+      "sha256": "2aeecb138eaa26168bb51ed757150b458763a28137f62794b763802ce9059148"
     },
     {
       "id": "BOARD::group-cfo::ozel-01",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__ozel-01.md",
-      "chars": 4130,
-      "sha256": "4f549b4e0bcdbafcbb5c8f10375cd34155752a17bd351d84ae77de99e11ee57a"
+      "chars": 4131,
+      "sha256": "6ddc23e9da0323516cf7df4851608e5d513205317f08b011be1e9e320ce5cd6d"
     },
     {
       "id": "BOARD::group-cfo::ozel-02",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__ozel-02.md",
-      "chars": 4142,
-      "sha256": "b8a54afdfa5e07a1d06159d80b7b22036830fee2de39eb705b0763b9cdda3bb6"
+      "chars": 4143,
+      "sha256": "3df43caa055f94225541136ae4a6190117b563132f9266c63388bf126fe28652"
     },
     {
       "id": "BOARD::group-cfo::ozel-03",
       "path": "uretim/promptlar/BOARD/group-cfo/BOARD__group-cfo__ozel-03.md",
-      "chars": 4114,
-      "sha256": "36094264137cd16b5f1761927905a3c47beab44efd3a7df0acdf148213feae26"
+      "chars": 4115,
+      "sha256": "f84416e087dace6a3ae0389c6b3bf2d94f41ff7105844f40db2d2b363846cf03"
     }
   ]
 }

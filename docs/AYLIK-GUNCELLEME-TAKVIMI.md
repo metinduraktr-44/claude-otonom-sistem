@@ -1,5 +1,5 @@
 # AYLIK GÜNCELLEME TAKVİMİ — Etki / Yetenek / MCP Arşivi
-> Oluşturma: 2026-12-01T05:43:06Z · Döngü: her ayın 1'i 06:00 UTC (`scripts/mcp_ajans_etki_uret.py --hepsi`)
+> Oluşturma: 2026-12-01T06:10:43Z · Döngü: her ayın 1'i 06:00 UTC (`scripts/mcp_ajans_etki_uret.py --hepsi`)
 
 ## Rutin
 1. MCP katalog + canlı sunucu farkı → `data/mcp_hiyerarsi.json`
