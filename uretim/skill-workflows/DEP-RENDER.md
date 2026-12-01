@@ -1,5 +1,5 @@
 # Workflow — Render (`DEP-RENDER`)
-> 2026-11-01T05:35:53Z · skills=19
+> 2026-12-01T05:43:06Z · skills=19
 
 ## Amaç
 Render skill kümesini LLM ajans olarak 7×24 işlet.

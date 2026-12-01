@@ -1,5 +1,5 @@
 # Workflow — Genel Operasyon (`GEN-OPS`)
-> 2026-11-01T05:35:53Z · skills=14
+> 2026-12-01T05:43:06Z · skills=14
 
 ## Amaç
 Genel Operasyon skill kümesini LLM ajans olarak 7×24 işlet.

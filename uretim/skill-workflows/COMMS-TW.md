@@ -1,5 +1,5 @@
 # Workflow — Twilio / SendGrid / Voice (`COMMS-TW`)
-> 2026-11-01T05:35:53Z · skills=56
+> 2026-12-01T05:43:06Z · skills=56
 
 ## Amaç
 Twilio / SendGrid / Voice skill kümesini LLM ajans olarak 7×24 işlet.

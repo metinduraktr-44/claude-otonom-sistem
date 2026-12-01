@@ -2,739 +2,739 @@
   "rol": "MCP Entegrasyon Mühendisi",
   "dept": "INF-MCP",
   "adet": 122,
-  "ts": "2026-11-01T06:07:41Z",
+  "ts": "2026-12-01T05:43:06Z",
   "items": [
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-01.md",
       "chars": 4141,
-      "sha256": "29a20f9ad29926c8c2ca1c5d67ca867a59d6fcc99efc92e3d98d986c8f7f51aa"
+      "sha256": "a330267d3c7503d80e2bd1272b31d1991bd20ce36456741c4a56c3ac06b0420a"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-02.md",
       "chars": 4141,
-      "sha256": "f134bbbdea8602f263a3d806b22c6e6111cdf8e47866392bf0825895b253c92a"
+      "sha256": "c0421033ff00306fb756f20bc7993866385531ef2b5ca164692cb77b293e542a"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-03.md",
       "chars": 4141,
-      "sha256": "67490a9b090d72c9d8e5efa5707ce5a399b347204b9c40b95761f938a5c0a237"
+      "sha256": "674cb936eaba4eb805765e9bde53057b2cc55520cea600cf18621e61935ae5ef"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-04",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-04.md",
       "chars": 4141,
-      "sha256": "4b0750b24b62da439a40f9e827706a0b34f59d2ea09eb9656967bf2ef39c57eb"
+      "sha256": "f24a11e58d40ff95f6498c6c3e1ae8cf64c5d68f04199c9f56b40b1ba81ada5b"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-05",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-05.md",
       "chars": 4141,
-      "sha256": "35b3f4fccfe1c0ce1f55c0f56b806e9617e5d6c6fa8522aaef0eb6b648485170"
+      "sha256": "e7434cafe4c2624d17fc3ec2403dd2d0fd54d80cb4ab896e9c1f23d37d8288ae"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-06",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-06.md",
       "chars": 4141,
-      "sha256": "6d9459926c84707aa07ce6a3247b658d79fca1597e64dae5eb93320b7fb573af"
+      "sha256": "72fcfda49d4765fffbdb5145f7bbd719b54279bc9963e75487d4a4b158de4d18"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-07",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-07.md",
       "chars": 4141,
-      "sha256": "74442b3e789e9e96ed9edd9c257a9f8edbf00fd0f5c3c8bced9c86d908921b05"
+      "sha256": "e1c3dd08c9e5a9d85e74e8e268389595ba361fe32c30f558b164fd2e97ec03cc"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-08",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-08.md",
       "chars": 4141,
-      "sha256": "98493196e27033d7e2c30a33ab01f16156ea1ee79c7616595c2f0a91f01c03d4"
+      "sha256": "72908ecd7f73aad887fe3b3803ae7749bbf9ae23fb6e83178728efc815200721"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-09",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-09.md",
       "chars": 4141,
-      "sha256": "87db975105e92b95b78a102d3ba6ed09e889a2d0b4a0c069f7a92082e71fd82d"
+      "sha256": "664faa5b4e3d55383846a2654f66c2e40b284932db875fc76ccf1423e3debc8e"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-10",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-10.md",
       "chars": 4143,
-      "sha256": "e7263bbda4e2c8ff6eb526519f63aefa1ed33ad397be5131c00475a23522eb43"
+      "sha256": "3b04e943879bbeba67e584b6faeec07cf3991cb240c525318aa1f3d50f68d2b0"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-11",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-11.md",
       "chars": 4143,
-      "sha256": "36d6dba2d6c366fc5ae762cec95a444c1d758393762936ff23b7e7142a4fb48d"
+      "sha256": "b97eeae62ff259619159412a28d19c5bc29405f90b22eb636e544f35c70022b9"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-12",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-12.md",
       "chars": 4143,
-      "sha256": "5dcd3ac5c64c0452f72a7d5ce2c3c54c04ff05d7ff1a31f578db410005a8dc56"
+      "sha256": "c2996e2096f055667983c2e5a02d842c208e5b272aa767931b5af3f95b7a391e"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-13",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-13.md",
       "chars": 4143,
-      "sha256": "568571a19ea89dd59a42b23e3073a79771ae7d73eb44607a62400a7ad0edce21"
+      "sha256": "249f9ad0f902db1bc95589b32667956b3eeb6568eff8d1e05c49e86d72872984"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-14",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-14.md",
       "chars": 4143,
-      "sha256": "0198d848a2dbf84d0166bbdc223259a609bc62e9315169ba95f6b9ff13a0f890"
+      "sha256": "f62a22cb88b28a7fec011bccc74e81b0f5e701b348cd9676d4bfae0dd2a8ab82"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-15",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-15.md",
       "chars": 4143,
-      "sha256": "f1fbcd2e48d4949f64bf4a7b6e704fc27b46d823113363075a1643c31c304a5e"
+      "sha256": "0b1ccb4877fcae8124758adb97863c0b49ab06a28be3ab40f58a63fc7a10f316"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-16",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-16.md",
       "chars": 4143,
-      "sha256": "f069da14bd55da213b8f4eec9cb94c15ed6304fe97fd90bac2004c88d3a8512c"
+      "sha256": "0dd069d22d9afb2cfdbe81630e10e7e890835505fa4b0c335d2c10fdcc73dd12"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::strateji-17",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__strateji-17.md",
       "chars": 4143,
-      "sha256": "c7bc50c9f1823f003a82047fa9daf7e3de85016f0ed07a711e59bfe73bf2af6c"
+      "sha256": "6d3c632687aaaa5f1b65376008080cfed7740dcdeae181459540d08cba91f574"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-01.md",
       "chars": 4136,
-      "sha256": "c20907fe4dff056344f356b843cc3ef770a22fe13a3aaa19937459cd15a3794a"
+      "sha256": "102031206f68a856481503ae831082459bb5a9ed9feb2cc6e54ab09a31fc302b"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-02.md",
       "chars": 4136,
-      "sha256": "787725e5bcf91155b023666eaca29fbb3719bb28f12064ed6a819d30cb0faf3e"
+      "sha256": "487d9639d45774766cd690f8930379d21b16b6aed5ddfe1480408a864e80b857"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-03.md",
       "chars": 4136,
-      "sha256": "4e73b3355ed57e769b7a0a0fbe3837c93976d5cbd818e6b72aa75096cd52808c"
+      "sha256": "98978b88add6e8cfb6de0e2d36e8609fc07a4e1a8d0d477d536e8cb797354392"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-04",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-04.md",
       "chars": 4136,
-      "sha256": "853da0d42df3b40a668932c033ee3c7db0d12f83b7d9d37d53dd00bac32fa33a"
+      "sha256": "bb132e2d1321c8c1946fffcf2732bf78e2623bdcfb01e9d8f07584f06376ec71"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-05",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-05.md",
       "chars": 4136,
-      "sha256": "daa75511b07400310472fc304edb0c2c5c557981892c74bb0bf114f9d2e6a2b1"
+      "sha256": "f5e426d26144410a7b467f235e6e53450cabf5138ec848b2ff919db98b3ba1ca"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-06",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-06.md",
       "chars": 4136,
-      "sha256": "a47390d21558b41f4038358be72e5f3756428ac177ba7e3b0e4cdabae017052b"
+      "sha256": "0f00ccad0915baf9f0c0b44ac596fcbaca62cf56ced1ea6b718ee4ec1f46b455"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-07",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-07.md",
       "chars": 4136,
-      "sha256": "ca6bc10844a0d3ec0ca0a816ae5daa552c9d777cee83729af0ae68858dc92852"
+      "sha256": "bca7b6f97c9390c52cf6d61fd914382caaf1638c1f82297c0c516bc339d04883"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-08",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-08.md",
       "chars": 4136,
-      "sha256": "98b6f47356ca769474b54bcf8e41863a8e0f8a323da0fbddc431fefb1cfa9331"
+      "sha256": "a77118b8ef715775798cc132635a72a236504f44f39dbf6be761c3efa3330d07"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-09",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-09.md",
       "chars": 4136,
-      "sha256": "f2f548c48a4a880e320e7e55eba50562593de239b1d3960a4964fb279db5a49e"
+      "sha256": "8384ac754dfcff09a586c8c450c54a8604d81decfc74292affed039545e91b46"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-10",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-10.md",
       "chars": 4138,
-      "sha256": "c5f45cee5b006ecc69242acd79e74e95c33c7e7707a7f6457193b74a9c746e22"
+      "sha256": "ebeea03b59e1a888cdef489900c66370cd1c1a91a5fde22df72c7d38132f54d7"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-11",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-11.md",
       "chars": 4138,
-      "sha256": "9f31de2b9a9643a7dc872a9d57d8279384bde755f5ab84cc6cf01147ed0acd2a"
+      "sha256": "b97e2fe042058f0694f0737547099049406e050e33bf1389c38d169267ee65a8"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-12",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-12.md",
       "chars": 4138,
-      "sha256": "9bc0551b33ea963ae8317b8c40aef966e0d2e72992c8404da8ce98c557bca57e"
+      "sha256": "da8a0ef45cc765514c64e5f81a41376396ed677d3b0b963796a00ec2099c0416"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-13",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-13.md",
       "chars": 4138,
-      "sha256": "f5de99037f48d4973b06df7ac9ba3bf4f0760fa8b835c029bb9904c001205beb"
+      "sha256": "faca9072de25927f0763d40ed1879e2f51ffbebce8ba79006516c19bccd42cc4"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-14",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-14.md",
       "chars": 4138,
-      "sha256": "d710b74719b46309079d91a7f4e26030dcf4a6c95ab688a5884367c631a5a9a5"
+      "sha256": "ce7d17ee11c41be1c14d69b845e1904087b3483fc128c685adc73e33c8dcfa27"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-15",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-15.md",
       "chars": 4138,
-      "sha256": "4a4ee707606980f70879170b7e87c82ab3402f346c771b7f1e3e9eaf41e315c6"
+      "sha256": "6a262fbb7575ebc2348f7446976155949656110b7fcef4c8a263ca96c20bed78"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-16",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-16.md",
       "chars": 4138,
-      "sha256": "21c4f9164c1890b1319cc4b26044178181cf29d1939010d2f78ef75d475e2fb8"
+      "sha256": "88dee59ef42c0d71abf8d62a2401dd6cdb0520977dd971e639049e889bce0236"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::arastirma-17",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__arastirma-17.md",
       "chars": 4138,
-      "sha256": "5b3540a4f7073117e51878a0f80af970245454510b770ea3374cda69385d88d4"
+      "sha256": "8930632ad56d78cc400bc25376cee8595efd0fda26e992005a15be67d18a4f21"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-01.md",
       "chars": 4114,
-      "sha256": "2b8ec3ce259715c0f92d27e1f4869f6969595077b790f76bd5261cb4a3db0025"
+      "sha256": "e47432025db4df55ea213888ab6f599ec6913f4a82f93f1666fa9fe3d97602af"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-02.md",
       "chars": 4114,
-      "sha256": "a4a700714afeb7dd9a2aaa3483cca8df9c416273fded3360a2c4ad64ca51c906"
+      "sha256": "748e07a1f2fc221e8917ad635458c9875241050423221cc4c45531dd184f7962"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-03.md",
       "chars": 4114,
-      "sha256": "c34ceb7e430c26b1c82fdf9169d1fbc609b757365a7b4b362b1e6c2d4f285f54"
+      "sha256": "ee9d29087412b3d6fdfa75abd851fa840e3557a531035ed75cacb8e825fd71e7"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-04",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-04.md",
       "chars": 4114,
-      "sha256": "fd8941d6e10e286f33bb6f5aad4abbfa0de6cd48f5f85b1322cf1e2b41549fd9"
+      "sha256": "07c9a7bb410c4433be4bd8c2fa487010ec20f1b689b7a593d8d8661ddf696fb2"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-05",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-05.md",
       "chars": 4114,
-      "sha256": "36a34752c8499001bb06a5d72b674f07f4543934748ac1b8329c8c5852e5af8d"
+      "sha256": "20a73be500aa3a7cab771527bd83ed826b7f0edc2e0213d935e12ad812cc2759"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-06",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-06.md",
       "chars": 4114,
-      "sha256": "1b6e7be9a1cd1ae984b4334add345529b912aa440a99c9ae14953ab7868a6127"
+      "sha256": "86bf11d6aa307ed41b61d61a0f14aa9737a7c8e89e3b7f7ff8be6d4311ba287e"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-07",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-07.md",
       "chars": 4114,
-      "sha256": "2744f0b35a222ccd042eeb6f44699dcdfc9443dc05afdb45fafae49e0720c718"
+      "sha256": "aca033b4b5a7ad9de95002886aa139ba621dad373e3cf31ab8f63db3ca10494b"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-08",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-08.md",
       "chars": 4114,
-      "sha256": "b8d172e83f3e54b1c43fff1bdb5ecc2a4f4cdb5879d6ec016c45b51e583cef46"
+      "sha256": "a35daee9e9cb9e90c3d887521833debfcfe39c95da2430761b8057e4daf9ff61"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-09",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-09.md",
       "chars": 4114,
-      "sha256": "9ca6807d4f2693a67eeafd057692ac9e2c4f1aa9e290c033872c67af1dc73976"
+      "sha256": "1e7060974572ca6597788fea096ac10c461f8263f7cee0388148ecf9ebc7616d"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-10",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-10.md",
       "chars": 4116,
-      "sha256": "5b911bafaa2bc00189f6f368fdbc1c32a03fa2094ab596c7211a6c9dc6e3e77d"
+      "sha256": "8e6af21b4f6883c14c2baab28a37689e6b58642c121f1a1b3aa59a8353a60083"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-11",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-11.md",
       "chars": 4116,
-      "sha256": "19879039c03e01646cd723790983004dead64c1585706035c4783d7685783c4a"
+      "sha256": "15fb93fd16add187de94762c77c2c8ad362cab1e2fc4ff6dbe128ebea45db042"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-12",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-12.md",
       "chars": 4116,
-      "sha256": "2f97da42ec566277904546d6a3848928dc97965c565974d6c81dd5aa58e18caf"
+      "sha256": "cc4bc059aee1542ce42a2d98967c864b58347a8ab12f8c19de6191b0e9e616fd"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-13",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-13.md",
       "chars": 4116,
-      "sha256": "bb16a7acd567a6630f1075292a30581daa743fe707202bbf1873ec1fcb79392e"
+      "sha256": "0b01bd420238e73ebbe8f60a36f73d3c8af5c92fea607562db3dc292c8a6acf2"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-14",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-14.md",
       "chars": 4116,
-      "sha256": "3f1cfa03bd7cbc2effcf991588198de6ddb0edc40c489ffe996c998c4ed0ef85"
+      "sha256": "7f266cf7bf63929d4e84235ebf718668d845d881407aba1f739cca3fd03fb99a"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-15",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-15.md",
       "chars": 4116,
-      "sha256": "131b0a7f6bb1184cc2927510e96dcde1d3d22793adbdbda3d5d79c1ea7906c05"
+      "sha256": "21328bab92f7c41c8be2ded859f0ba27d3fe29dcbe93a90199614ad74f4eb09d"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-16",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-16.md",
       "chars": 4116,
-      "sha256": "d7f01f1ad91f7b4f470a63b4626289a867c44fc792cb852279b21d6bfd7336d1"
+      "sha256": "608b4e2afe79a1ae5209e72fbc1bc4f6cb54f3bac0c07861086cae12c78488fc"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::uretim-17",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__uretim-17.md",
       "chars": 4116,
-      "sha256": "976c0f96bc2c875538a818fa59aa42ff919d2fdea6c080b0df862889b2c97b36"
+      "sha256": "65df421c5497e7f3bcfffa0e5186e50cf4c862c7e18c831afd1fc200050f02f6"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-01.md",
       "chars": 4119,
-      "sha256": "9bd3fa01bda9f7caeeca997c9dbe206513cc043f539c41ef8d4cb11037fd4909"
+      "sha256": "0219e79ce4239f94e97cc69be0ff2881f877de02242e82aad719e3d15ecc70f6"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-02.md",
       "chars": 4119,
-      "sha256": "1bb206c461de7127a206dca0d48bd1ada7873ae2dbb40b848fb106ce3055c483"
+      "sha256": "03cb9b517edf088aa8b70787635c6cb13461ef934acdd3ba78236ff2600378cc"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-03.md",
       "chars": 4119,
-      "sha256": "edf92d438f5e794e156effec3d40cf700b0ac8eac5a7ca88bceae8a08481d948"
+      "sha256": "72957efe3744384fd077d9155b683ab8c0caad0f54046b671bc378fabf1e4c74"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-04",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-04.md",
       "chars": 4119,
-      "sha256": "6d8fb40f35263108ddf14f9c5f95e203cc80b9b8e1396a731d8ac27adb398671"
+      "sha256": "01c0e20579839ec513fbbb2bbb804f8a91d442dece5801ee4b8dc05c64e0257f"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-05",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-05.md",
       "chars": 4119,
-      "sha256": "a206d6447169f2aae0eeb72d5ab57f07a21f7fcc3b443fc994af424797438bab"
+      "sha256": "70c6317a1aafb36b56edfeb8a2f2f553543bf118c4df38a1322cbdbaf79af2b8"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-06",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-06.md",
       "chars": 4119,
-      "sha256": "ad06deef55c2b6c16707c8e5d4fed0ea3801432b7213c87bd97a6d1633eeab73"
+      "sha256": "48f799941984d3141e9636c379cfcd22440894e5a2878893355623f14cd87d05"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-07",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-07.md",
       "chars": 4119,
-      "sha256": "d3674fb050755e2d08cb09fbcf763f5389f6ff90c441f213dac75c3ff92ae69d"
+      "sha256": "3ebff9d939a6189a84925214ccb10b52fa198e312f52952d10454dcb48c043ed"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-08",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-08.md",
       "chars": 4119,
-      "sha256": "ae187294eabea33f31b27144eace6310230d30c74c6b94eabc34866736d28dc2"
+      "sha256": "efa32cd0b02c680ed758711c2aa1aa4a3d324a68a3a80f6c06470eb74821a640"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-09",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-09.md",
       "chars": 4119,
-      "sha256": "949f4c53a97f9a475ece0e7a3e3158f7b08159e24b3144b2a14698dd363acbeb"
+      "sha256": "019e32820b645a04c3ba31a3b4191342ff5d590b81e722b3f345e6600f2ab81c"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-10",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-10.md",
       "chars": 4121,
-      "sha256": "bc7951e58c045d22cfa1a3918302ce135ca46e709cb8d89e619ab370a322b234"
+      "sha256": "7bcd0b91a3bc7932715a12cc1bd0148cccc8392a24abd5f73ca237da8eb75f8e"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-11",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-11.md",
       "chars": 4121,
-      "sha256": "9d6192e9607c7a4ebf42043600856318308de9286c5ecfcb203b8ea952cd7dd0"
+      "sha256": "c29200ee442fea3d5eb5a09317c4d0679d7d99777d397da22f8b5e07ca02ea69"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-12",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-12.md",
       "chars": 4121,
-      "sha256": "35a2fada83e9806f4d76858e16a813282663206333a84d9d557b72d851e50df6"
+      "sha256": "44b71d00077bb8f312893e3c744aac47e8155923c622af986b67e56f4aef1ee0"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-13",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-13.md",
       "chars": 4121,
-      "sha256": "6739da9b888bfb36844a4f250480e3f0456807573e7ccae6f0dedb9b37f8a46a"
+      "sha256": "1181b671e26404b81b5e0ea0a3de66b7d370a1c8c6cee5d93ea3c567edbbfc78"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-14",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-14.md",
       "chars": 4121,
-      "sha256": "72283c996bb1f25c71f47cbd7117f61dc96021d823b665850dbf8422bd704231"
+      "sha256": "c303f2ee822c59c1224513b8d0f6e6234de1ed62424dc98060dab1f8f5ed0fb4"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-15",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-15.md",
       "chars": 4121,
-      "sha256": "3c399dce0f2f650c98ccdbb42b78ab940aaf25e652878bfd84530f1b2d435db0"
+      "sha256": "ee17333a084039e3032577d00b3e7ae8f09e885233ab9b50cd1a788b28c843d5"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-16",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-16.md",
       "chars": 4121,
-      "sha256": "5f20000d8b2e0a946f10978de36e22e74805b7e79de162aaeac91aa0d2f4046c"
+      "sha256": "63f57fb5509c2aaf4048c646abc392bf8486052b12946aea9628bd20ee0d45dc"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::denetim-17",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__denetim-17.md",
       "chars": 4121,
-      "sha256": "cf1a3fbae5750ae00586e98ac3aab2ec7cc55853517876c150ddd20ef7e35b55"
+      "sha256": "7ad70174c32ca28bb88c3d6eaf6774da54acc8b1b302b420fcc9f05293bdd970"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-01.md",
       "chars": 4137,
-      "sha256": "025e968a18741499356ec3d5ae9dfb26eadfa4889f235ebf03d307de80c54062"
+      "sha256": "5eed9ba8dccada1f75d3254bee8a6f780581e298d56279646f2f59cb1f769295"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-02.md",
       "chars": 4137,
-      "sha256": "84cd3a79d339ef68541beecc66a2bcb1eb66594085c24391cf0ac6c242c36368"
+      "sha256": "dd0507aaaefe4aaf404afb3c10734469fbaf64cf87d736d293083b32faea3e18"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-03.md",
       "chars": 4137,
-      "sha256": "e47adff17d4ef99a09627e3e67a1056a81c70f954654653abbcf95317dbc3b6c"
+      "sha256": "0888a2e731b8b98434c0addc42a66fbdb7c67fbfa9a812b15e766c2cb201f1fc"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-04",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-04.md",
       "chars": 4137,
-      "sha256": "b1c3b3a27f9d5e9d697dae61a09a03cb1c98f232d1d25235c004be23fda9c80a"
+      "sha256": "ab3bdaf36257d87a9e9e4f681a83c47cdf77c98812f6755094fa68630eaa6413"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-05",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-05.md",
       "chars": 4137,
-      "sha256": "327ef516f4ef4a9e3152fe2b48b1d596da60637c29070c1b7826675a40021630"
+      "sha256": "dca7210f9ed66acb6c82ec2b841713652a7abf417f9ed7efa4c6b591a271cb05"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-06",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-06.md",
       "chars": 4137,
-      "sha256": "0c8553dc1121883631b56742b4d9932783304dfcb4cef4892f02e5ee20f80235"
+      "sha256": "c931dd90f4b5e2554155379ed871e0b248c56ef5e6ebd3d52e9d902465f2ea78"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-07",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-07.md",
       "chars": 4137,
-      "sha256": "2e8cdd4bfa4de8c2076d80a2056d1d0f8e66b5306296c6fbee7f7a55aa1d5a9d"
+      "sha256": "8dccb60d9265e243fc23f1327cc74f8fd39e471bed21b6338f88b402a1bfe81b"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-08",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-08.md",
       "chars": 4137,
-      "sha256": "1929abfd7ccf48eeebeeee076e58b0f174b78b8fd5ad950d49263e43985d89dc"
+      "sha256": "065412dfdecd91bf52f8c9daaa48a9baf3e46da14210d40afe06ef6e1701a643"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-09",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-09.md",
       "chars": 4137,
-      "sha256": "f6db8c97e438cfac729a8173063fe36a3a355f4eb841f1c47762178fc70de3ef"
+      "sha256": "2018609e3e6cfd81450a5500d8d9df81b18cdc163e2d88b2bf784a509967a358"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-10",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-10.md",
       "chars": 4139,
-      "sha256": "59b329a4a688834988150a5d9d56b5ec51116599092669e0af785ede23092a96"
+      "sha256": "b6809a3637fd809224fddfdb5adf0eacbdcc733fe491172da52394a2bcdfd745"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-11",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-11.md",
       "chars": 4139,
-      "sha256": "e2c0031403876ed8fbe7cd0be08755eb64ad27926ce604937e33ceb9c6a1831a"
+      "sha256": "1d4b7d01529dd3ee4360ace4d943377e6c7dc536ad08d7d5101d3d6dff310615"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-12",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-12.md",
       "chars": 4139,
-      "sha256": "10b2d0519891cc03414f55bfca3ab58391580cfae07948bb7461278ccc07aa16"
+      "sha256": "e8fe2a90a3dc47a91c1d5035e343dae8890352f5b7419b84dca20394df628193"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-13",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-13.md",
       "chars": 4139,
-      "sha256": "7db96e0d41c93e63d80a7617d38078580c875d0cc5a5471899f3743c708ec9d5"
+      "sha256": "78b5fd6054dffe07caf3f1ebb1172d84bf6bfd9b798aa18567f1e70e13ab8287"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-14",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-14.md",
       "chars": 4139,
-      "sha256": "835f4c614f084a036c78d7038e1eb2f71fbec5a58bae5717912f7e6eca9efb6e"
+      "sha256": "7f8a48c547df70c93529b7485f9dd711e7e0c30e6f14595667c3965326b025e8"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-15",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-15.md",
       "chars": 4139,
-      "sha256": "c5fefaa1e26881b59d13701d378f50713dd000b18c049357c47d6406938c5c8b"
+      "sha256": "8dfcf521c9fbd0ad82588f74e933078c1c6792bd5264578d43de7d705620cbc9"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-16",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-16.md",
       "chars": 4139,
-      "sha256": "6925c0d2d0f625a4f6dbdd5a755f4f583aa20fbdac1ceb1355880f101bab6205"
+      "sha256": "fca23da888072fa5a99a8cdbd9dac03987662b9f5efc09cd13cc9f76751d4986"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::operasyon-17",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__operasyon-17.md",
       "chars": 4139,
-      "sha256": "7bcd004e698d135d95cb4d8b0d883b8e4cacd5ab2842c59374a24b419a620b69"
+      "sha256": "3aa4f7f1b61c8cedb66452f36b1eee1c43e8354390d5828d8f0aee0ad53aa1f0"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-01.md",
       "chars": 4098,
-      "sha256": "7afbcfb0f004a731404d87c4eb1d126a14d4c657e79cd91f3781c160f7495f9f"
+      "sha256": "99062b8fd8f5a6239c8943180fee05e3d9ebe18bbbe83eca41da62979c59669c"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-02.md",
       "chars": 4098,
-      "sha256": "df72d9a2a81b7dfd4b81428a374679aa5efe7f96df2bd8696511d02709385b9c"
+      "sha256": "4425e2aa2bf5aa4f47432b99407b655af0e1a2e5bc6fc7169bc32d10b2c7d288"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-03.md",
       "chars": 4098,
-      "sha256": "b6199cb1c7542ad639e43222e53f3ef1f68cf7c0c9c863b0e3f1b79ef1d0580d"
+      "sha256": "70041ab4bd103fb1c5cdd7aca0624a7986121db2b58d7303b771a5917bfc9915"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-04",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-04.md",
       "chars": 4098,
-      "sha256": "7a37f12616b8d703700bc64c0a6220bb41c8e0e23e06ac4cafad1c5773e97808"
+      "sha256": "da90aa637d1f1665fdff6947492fe8057e5a89eacb1feae6e8185821d90028ad"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-05",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-05.md",
       "chars": 4098,
-      "sha256": "6cd9301c0628203d77bbe62da4f59b447dbbee22b0852c4906573686299a749a"
+      "sha256": "0e4091abeeac134a3eaf7c61216d4ccf9bf844bd27ccafb77073276ae1caf41c"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-06",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-06.md",
       "chars": 4098,
-      "sha256": "a7748724d8b92a1a214f4a0a1e694f55b9944abd27ff630b8fd6728562340235"
+      "sha256": "f4c6cfdfa2f5e49631a898fbc857570a595e5e6b8573a86ecb5cc2905c2bf8d1"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-07",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-07.md",
       "chars": 4098,
-      "sha256": "4d40dbacce076b853bddecc63a4069298dc5f3c152b8c7c4100828a99c2423f6"
+      "sha256": "41dd73eaa36a041a49eaafd864102357a3e6d0474b1433a25ca5a42919590631"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-08",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-08.md",
       "chars": 4098,
-      "sha256": "e313798dd2dc2b5ffb70d505f62bb24d9221eaf26c4315bbfef531e3e155f8a4"
+      "sha256": "0f340018f72d1a33d9b99fab217427c0148e8711a021e5f72959352e319d23ac"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-09",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-09.md",
       "chars": 4098,
-      "sha256": "5d631b65dd657e40193e7a422259d971dea6e5ee87c72dd23b7976689625f48d"
+      "sha256": "c1370972f12f985ec4cf3eb480ae0736b1280ac348f045ad31f1b5d6dcf90b86"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-10",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-10.md",
       "chars": 4100,
-      "sha256": "823720b46a8b0d0e052408e87d4f65acbaabd44e70d3900f8320ea281316742e"
+      "sha256": "dfb19eb8632f29473dcd5757b3f117c95c9d44e5b33269f30c0a2b40b01b8646"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-11",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-11.md",
       "chars": 4100,
-      "sha256": "6373fac7af80f94019ce66e46fd268377cee8f90203404f45a981a356a582806"
+      "sha256": "9ff4db0ad55c137ba46b37ecb1d0bcc7b126858348de2d5ca033e2a336698e0f"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-12",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-12.md",
       "chars": 4100,
-      "sha256": "17eadcd7eb35b14638f76dd325cd3464485386353557563a27e3caf236180e2b"
+      "sha256": "58129d2949a027188ea7b589f485a175c2153750572e7ad9625fd27f16a7851b"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-13",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-13.md",
       "chars": 4100,
-      "sha256": "c45d0b74f3c4adff6d2d9307da2db2d5f9b03b5a7ae4faf917e2282b17830967"
+      "sha256": "41c7822ee1add72ccdbbe77271b31a494bee56b158f5162111bca3da204bc4c1"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-14",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-14.md",
       "chars": 4100,
-      "sha256": "c941b3fbf8d434ec6e4739088512896d595eb031f44f1f87a5298d8412dc52be"
+      "sha256": "8d84640506decb531088a51302837aed04fc8a76a5a626c4f030b0ed769aec1a"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-15",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-15.md",
       "chars": 4100,
-      "sha256": "068fb88f57782918bc1664e65b74d48533604bfc273e256a3c19d4fe77dedd70"
+      "sha256": "8a07cf2f55097fff16bb013a5ef3d7f0439f7a52295961d0fef4d4a08c3b8e97"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-16",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-16.md",
       "chars": 4100,
-      "sha256": "d5c33fc6c32a63347a651aaf162e822cf2e83ca4a0617cb50c127ca0134ec385"
+      "sha256": "cc114a68a6e60468758bbd9bc5a96f382a718a3270cba914927552492507b5c4"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::gelir-17",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__gelir-17.md",
       "chars": 4100,
-      "sha256": "1e64a815f3fcaf3b5ce954b6138b5583e866d77ccdcc2e1ddecc8df17cc07d7e"
+      "sha256": "4b27ca518b0dd3c2218e27aab0fcb5922959d4454ba09d3b66f8c7e69cbc57f7"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-01.md",
       "chars": 4131,
-      "sha256": "79aebd7b71ae8596c9ac4fa5e045835fa2b41945f56463efa6ca537560d983ae"
+      "sha256": "dedad1d103456cab17da5d243cc584b0f84d33c59e0e9b530e3be5bde90162d5"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-02.md",
       "chars": 4131,
-      "sha256": "cae49cb1292d91aec24a759989369096689a74e9537ed65bb77b8650e0afce71"
+      "sha256": "6b8cb53e7541de5f057e03a7f5af8347f80be0cf2745fa0d88e9f155c408acbd"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-03.md",
       "chars": 4131,
-      "sha256": "2dcc33734978337bed89d49e599a2321abf4e434e4c7a43684c89156ae060e35"
+      "sha256": "e38d5ce65d600be285fe9c8d50cf7a6f093282a84369641659fe7cc92ca2ae7c"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-04",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-04.md",
       "chars": 4131,
-      "sha256": "e8c56577e101a4da3efbf3853c4558356b2763298bd7a298fc2f9e7ed3b915dd"
+      "sha256": "5d5cbc63311793661dc0f823f915ee0f4562432aa819d351db9f9b0f05e54efb"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-05",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-05.md",
       "chars": 4131,
-      "sha256": "6a55b34096fdb4183399ed64a34bef55e21becd5d752a010eba9539432e4a4fb"
+      "sha256": "13454e9d13f52c8e8d4e362f456f9094f46869116bdf0413469aafd9203a0943"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-06",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-06.md",
       "chars": 4131,
-      "sha256": "a02c977b702ef72ca853964b3a29700550d04b25977f5f8875c4483368686126"
+      "sha256": "88c92813980e3c3bf63c8fe543c1a0f6130da0775b16818b1c3aa2be7bb943fb"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-07",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-07.md",
       "chars": 4131,
-      "sha256": "808ee505ee780850bb34fbea7f89eab9c84547ebec97547b29194d3b48192ef5"
+      "sha256": "7c13dd485195ac8ea77fc9e287788a29c9545b0c9a5a70799bb1fe28abde910f"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-08",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-08.md",
       "chars": 4131,
-      "sha256": "492d77e2403f3693b297f9e631b9c71c3ea6ccfd48a535c5651be61ab1543673"
+      "sha256": "4fb66a173d88a80691596acaf4f7f4057c1ff112269ffdc7a5ce16a6494dfc39"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-09",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-09.md",
       "chars": 4131,
-      "sha256": "3403adb4820f70bd7e836432e9ddae796d38eb62a813bed22bcd90a2eb4ac959"
+      "sha256": "e340b77481f5515b6d19e168b8903ec6e3baa40f48c540e492eb2d37c48cb357"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-10",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-10.md",
       "chars": 4133,
-      "sha256": "e8cf29a338d5013090e51e69687bec97de7732511865605baae9da34e702aa19"
+      "sha256": "db48a43478cc015cbabd8232aa0562be8dca8a59862e3205fd061ba25d3deb82"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-11",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-11.md",
       "chars": 4133,
-      "sha256": "ea122d4a73158f59ad5832479c51de8caf498383bf0f67f46a7e97fa3941ea3d"
+      "sha256": "99f02faaa262244d8039ef6a210a601b15839aa92f44eec33c7d3e1172ef1b97"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-12",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-12.md",
       "chars": 4133,
-      "sha256": "85bd924a904b27027d7236ea150d0c32afc2a5721d627b59d9fc4ddb5435ec3d"
+      "sha256": "c160861ea76ea40b5e354169f1ef326913bdbb384ae9f853721b14c5066e6f45"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-13",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-13.md",
       "chars": 4133,
-      "sha256": "8c83a28eb6b5ff6569b9842fdf48145800615527371fa3f87dea0c4488312bba"
+      "sha256": "079f3595bcdd357326f4ca9c7d200e0e3b52331cfcd73016b4c6c05e12d23395"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-14",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-14.md",
       "chars": 4133,
-      "sha256": "441611ec2a59d57dcea83f0fb6fa699915874e00dd93cfbd16437638f170ceb0"
+      "sha256": "6b40c8d398bf8701286766901d3e5edeeb47d863bf94f59c1da94ab977e849b8"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-15",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-15.md",
       "chars": 4133,
-      "sha256": "35b9ac5dc8c8723c394b8f53494dc1a4c8340d171dee7c6c822be973abb0ce59"
+      "sha256": "035d451e4d3e7ee7ad5507e61ef87544b6c646a9a50fe8ae287e586b12d4e602"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-16",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-16.md",
       "chars": 4133,
-      "sha256": "3aa2d13e90f75d74515948c49e19ba5c2399467ddcdb7bbc476571ca2bd7a0c4"
+      "sha256": "ae4ebfeedaddbc0b68c0fcc7a93ccacce0751703e80e6300f5d927ea5dda9404"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::iletisim-17",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__iletisim-17.md",
       "chars": 4133,
-      "sha256": "600d9700e080bb74653cf085059f4a4ab1b77b3e1c357f67e1dbb6f4442a3920"
+      "sha256": "b805e9e77a3224b29eefb7604c7ba6662c9d0996d0635a206ede3bb166e2822e"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::ozel-01",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__ozel-01.md",
       "chars": 4091,
-      "sha256": "691fa75a800119a0a9daf802288ac8e594ee56986e330acc290f67a88f42268a"
+      "sha256": "a2ff579a92ec0420ac39883f734f6b33113c07b8007415237f8629abb8dd104a"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::ozel-02",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__ozel-02.md",
       "chars": 4103,
-      "sha256": "2e56742dc29f146e806cd7468b9a3e3d73128415bd6a5c44f8c6f50d868f0564"
+      "sha256": "1580246f96cdbcdfc5379717183f19d798794a5e70886eb062eb9262231f64d9"
     },
     {
       "id": "INF-MCP::mcp-entegrasyon-mühendisi::ozel-03",
       "path": "uretim/promptlar/INF-MCP/mcp-entegrasyon-mühendisi/INF-MCP__mcp-entegrasyon-mühendisi__ozel-03.md",
       "chars": 4075,
-      "sha256": "6afd155270e870c173ccb8c0f5e2522b9179973ed2e5f077acb4b1196a70ed72"
+      "sha256": "d922e42bf44d760fbf083e727d9dfa5e6de14e443c022ea4f1622ff3bb83a3ff"
     }
   ]
 }

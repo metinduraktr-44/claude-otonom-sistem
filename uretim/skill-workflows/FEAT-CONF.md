@@ -1,5 +1,5 @@
 # Workflow — Feature flags / Confidence (`FEAT-CONF`)
-> 2026-11-01T05:35:53Z · skills=20
+> 2026-12-01T05:43:06Z · skills=20
 
 ## Amaç
 Feature flags / Confidence skill kümesini LLM ajans olarak 7×24 işlet.

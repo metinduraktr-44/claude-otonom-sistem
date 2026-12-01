@@ -1,5 +1,5 @@
 # LLM AI AJANS — MCP × Etki Arşivi × Prompt Motoru
-> 2026-11-01T06:07:41Z
+> 2026-12-01T05:43:06Z
 
 ## Kurul özeti
 - Baş Mimar: MCP L0–L5 hiyerarşi + 46 dept org.

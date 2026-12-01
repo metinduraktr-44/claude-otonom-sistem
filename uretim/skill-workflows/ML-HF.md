@@ -1,5 +1,5 @@
 # Workflow — Hugging Face (`ML-HF`)
-> 2026-11-01T05:35:53Z · skills=18
+> 2026-12-01T05:43:06Z · skills=18
 
 ## Amaç
 Hugging Face skill kümesini LLM ajans olarak 7×24 işlet.

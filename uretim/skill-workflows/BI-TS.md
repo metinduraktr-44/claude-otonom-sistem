@@ -1,5 +1,5 @@
 # Workflow — ThoughtSpot / Omni / Hex (`BI-TS`)
-> 2026-11-01T05:35:53Z · skills=14
+> 2026-12-01T05:43:06Z · skills=14
 
 ## Amaç
 ThoughtSpot / Omni / Hex skill kümesini LLM ajans olarak 7×24 işlet.
