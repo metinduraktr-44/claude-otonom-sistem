@@ -1,5 +1,5 @@
 # ÖZ-DENETİM SORU BANKASI (957 soru)
-> Üretim: 2026-12-03T02:12:40Z · Kaynak: scripts/holding_istirak_ajans_uret.py · data/soru_bankasi.json
+> Üretim: 2026-12-04T02:08:38Z · Kaynak: scripts/holding_istirak_ajans_uret.py · data/soru_bankasi.json
 
 Her ajan her süreçte kendine bu soruları sorar. Günlük döngü örnek çeker.
 Kart başına alt-set: departman + kademe. Hedef ≥501.
