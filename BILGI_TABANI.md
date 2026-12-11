@@ -2,11 +2,20 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T11:35:00Z — plugin-ops Bugbot: pipefail + NUL PATHS + exact halt
+- `set -o pipefail`; `git rev-parse origin/main` fail → fetch → hâlâ yoksa `DIFF_FAIL` DUR; `merge-base` fail aynı. Failed committed-diff ≠ empty SKIP
+- PATHS: `git -z --name-only` / `ls-files -z -o`; `mapfile -d ''`; argv `"${PATHS_ARR[@]}"` (unquoted split yok)
+- ethics/secret/validate: missing path → KALDI fail-closed (GECTI yok)
+- Non-halt yalnız `uretim/OPENROUTER.md` + `docs/CILT14-CURSOR-GIGA-SECURITY.md` **pre-existing satır**; diff ile yeni live-looking secret → DUR (dosya-wide ignore yok)
+- ⚠️ ÇELİŞKİ (çözüldü 11:35): bare `OPENROUTER.md` / `CILT14*` glob geçersiz; skip-as-clean yasak
+- Öğrenim: NUL+quoted argv + fail-closed missing; DIFF_FAIL durdurur
+
 ## 2026-12-11T11:25:00Z — plugin-ops Bugbot: PATHS union + halt hygiene
 - New-path = `origin/main...HEAD` ∪ unstaged ∪ staged ∪ untracked (`git ls-files -o --exclude-standard`); awk dedup; `$PATHS` (açı köşeli token yok)
 - Boş PATHS → scanner çağırma (nargs default `.`); log SKIP; validate GECTI ise devam
 - DUR: NEW-PATH secret_scan/hygiene — `sk-ant-` / OpenRouter / Slack / Bearer / AKIA / PEM / GitHub PAT + diğer new-path hit (CILT14, OPENROUTER.md hariç)
 - Öğrenim: halt listesi scanner PATTERNS ile aynı; değer loglama yok
+- ⚠️ süpersede 11:35: NUL/pipefail/exact `uretim/OPENROUTER.md`
 
 ## 2026-12-11T11:20:00Z — plugin-ops Bugbot: dal/#45/scan DUR
 - Yeni oturum branch = `cursor/<descriptive>-6a77` from **current origin/main**; `plugin-ops-prompt-6a77` reuse yok

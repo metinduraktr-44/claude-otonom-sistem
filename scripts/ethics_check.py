@@ -62,14 +62,18 @@ def scan_text(text: str, path: Path) -> list[dict]:
     return findings
 
 
+def missing_targets(targets: list[Path]) -> list[str]:
+    return [str(t) for t in targets if not t.exists()]
+
+
 def iter_files(targets: list[Path]) -> list[Path]:
     out: list[Path] = []
     for t in targets:
+        if not t.exists():
+            continue
         if t.is_file():
             if t.name not in SKIP_FILES and not (set(t.parts) & SKIP_DIRS):
                 out.append(t)
-            continue
-        if not t.exists():
             continue
         for p in t.rglob("*"):
             if not p.is_file():
@@ -106,39 +110,51 @@ def main() -> int:
                 except json.JSONDecodeError:
                     targets = [Path(raw)]
 
+    missing = missing_targets(targets)
     findings: list[dict] = []
+    unreadable: list[str] = []
     for f in iter_files(targets):
         try:
             text = f.read_text(encoding="utf-8", errors="replace")
         except OSError:
+            unreadable.append(str(f))
             continue
         rel = f if f.is_absolute() else ROOT / f
         findings.extend(scan_text(text, rel))
 
     LOG_DIR.mkdir(parents=True, exist_ok=True)
     ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    fail_closed = bool(missing or unreadable)
     summary = {
         "ts": ts,
         "tool": "ethics_check",
         "findings": len(findings),
         "items": findings[:50],
+        "missing_paths": missing[:50],
+        "unreadable": unreadable[:50],
         "guardrail": "defense-only",
+        "fail_closed": fail_closed,
     }
     log_path = LOG_DIR / "ethics-check.jsonl"
     with log_path.open("a", encoding="utf-8") as fh:
         fh.write(json.dumps(summary, ensure_ascii=False) + "\n")
 
+    kaldi = bool(findings) or fail_closed
     if args.json:
         print(json.dumps(summary, ensure_ascii=False, indent=2))
     else:
-        print(f"ethics_check: findings={len(findings)} log={log_path.relative_to(ROOT)}")
+        print(f"ethics_check: findings={len(findings)} missing={len(missing)} log={log_path.relative_to(ROOT)}")
         for item in findings[:20]:
             print(f"  - {item['file']}:{item['line']} type={item['type']}")
+        for p in missing[:20]:
+            print(f"  - missing path (fail-closed): {p}")
         if findings:
             print("DENETIM: KALDI (ethics) — rewrite as defensive control/detection")
-            return 1
-        print("DENETIM: GECTI")
-    return 1 if findings else 0
+        elif fail_closed:
+            print("DENETIM: KALDI (missing/unreadable path — fail-closed)")
+        else:
+            print("DENETIM: GECTI")
+    return 1 if kaldi else 0
 
 
 if __name__ == "__main__":

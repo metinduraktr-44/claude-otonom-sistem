@@ -75,13 +75,17 @@ def scan_text(text: str, path: Path) -> list[dict]:
     return findings
 
 
+def missing_targets(targets: list[Path]) -> list[str]:
+    return [str(t) for t in targets if not t.exists()]
+
+
 def iter_files(targets: list[Path]) -> list[Path]:
     out: list[Path] = []
     for t in targets:
+        if not t.exists():
+            continue
         if t.is_file():
             out.append(t)
-            continue
-        if not t.exists():
             continue
         for p in t.rglob("*"):
             if not p.is_file() or should_skip(p):
@@ -126,38 +130,50 @@ def main() -> int:
                 except json.JSONDecodeError:
                     targets = [Path(raw)]
 
+    missing = missing_targets(targets)
     findings: list[dict] = []
+    unreadable: list[str] = []
     for f in iter_files(targets):
         try:
             text = f.read_text(encoding="utf-8", errors="replace")
         except OSError:
+            unreadable.append(str(f))
             continue
         findings.extend(scan_text(text, f if f.is_absolute() else (ROOT / f)))
 
     LOG_DIR.mkdir(parents=True, exist_ok=True)
     ts = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    fail_closed = bool(missing or unreadable)
     summary = {
         "ts": ts,
         "tool": "secret_scan",
         "findings": len(findings),
         "items": findings[:50],  # cap; values already <REDACTED>
+        "missing_paths": missing[:50],
+        "unreadable": unreadable[:50],
+        "fail_closed": fail_closed,
         "note": "values never stored; location+type only",
     }
     log_path = LOG_DIR / "secret-scan.jsonl"
     with log_path.open("a", encoding="utf-8") as fh:
         fh.write(json.dumps(summary, ensure_ascii=False) + "\n")
 
+    kaldi = bool(findings) or fail_closed
     if args.json:
         print(json.dumps(summary, ensure_ascii=False, indent=2))
     else:
-        print(f"secret_scan: findings={len(findings)} log={log_path.relative_to(ROOT)}")
+        print(f"secret_scan: findings={len(findings)} missing={len(missing)} log={log_path.relative_to(ROOT)}")
         for item in findings[:20]:
             print(f"  - {item['file']}:{item['line']} type={item['type']} value=<REDACTED>")
+        for p in missing[:20]:
+            print(f"  - missing path (fail-closed): {p}")
         if findings:
             print("DENETIM: KALDI (secret pattern) — replace with ${VAR}/vault:///<REDACTED>")
-            return 1
-        print("DENETIM: GECTI")
-    return 1 if findings else 0
+        elif fail_closed:
+            print("DENETIM: KALDI (missing/unreadable path — fail-closed)")
+        else:
+            print("DENETIM: GECTI")
+    return 1 if kaldi else 0
 
 
 if __name__ == "__main__":
