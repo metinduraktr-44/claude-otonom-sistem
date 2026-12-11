@@ -2,6 +2,13 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T12:00:15Z — plugin-ops Bugbot: blob materialize
+- `[[ -e $p || -L $p ]]` taranır (dangling symlink skip yok)
+- Disk yok + `git cat-file -e :$p` veya `HEAD:$p` → SKIP yok; `git show` (index>HEAD) temp → ethics/secret/validate
+- Disk yok + blob yok → skip. Boş PATHS yalnız blob da yoksa SKIP. SCAN_FAIL/ACMRT/U/pipefail/NUL/OPENROUTER aynı
+- ⚠️ ÇELİŞKİ (çözüldü 12:00): “missing-on-disk = skip” staged/committed blob’u kaçırıyordu — geçersiz
+- Öğrenim: worktree gone ≠ git blob gone; secret_scan index/HEAD materialize
+
 ## 2026-12-11T11:47:19Z — plugin-ops Bugbot: ACMRT + missing skip
 - Filter: `--diff-filter=ACMRT` (T typechange diskte varsa taranır). Unmerged `U`: `git ls-files -u` → `DIFF_FAIL` DUR
 - Listing 0 sonrası `[[ -e "$p" ]]` false = skip (deletion/worktree gone); **DIFF_FAIL değil**. Hepsi skip → scanner SKIP

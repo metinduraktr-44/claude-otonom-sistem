@@ -2,7 +2,7 @@
 
 > Varyant: **cost-guard (kazanan)** + routing tablosu + evidence kapısı  
 > Boyut hedefi: 4–12 KiB · 🚩 900k+/900M tek prompt **RED**  
-> Damga: 2026-12-11T11:47:19Z = 2026-12-11T14:47:19+03 (Europe/Istanbul)  
+> Damga: 2026-12-11T12:00:15Z = 2026-12-11T15:00:15+03 (Europe/Istanbul)  
 > MODE: CANVA=`BRIEF-ONLY` · Security=`ASSESS-ONLY` · Convex bu repo için backend **değil**
 
 ## 0) Kırmızı çizgi (atlanmaz)
@@ -80,8 +80,9 @@ plugin_ops_gate_origin_main() {
   }
 }
 plugin_ops_collect_paths() {
-  local _u f
+  local _u f _blob _safe
   PATHS_ARR=()
+  _PLUGIN_OPS_BLOB_TMPDIR=""
   _u=$(git ls-files -u) || { echo "DIFF_FAIL git ls-files -u — DUR"; return 1; }
   if [ -n "$_u" ]; then
     echo "DIFF_FAIL unmerged (U) — DUR (conflicted; not skip)"
@@ -89,7 +90,8 @@ plugin_ops_collect_paths() {
     return 1
   fi
   _zlist=$(mktemp)
-  trap 'rm -f "$_zlist"' EXIT
+  _PLUGIN_OPS_BLOB_TMPDIR=$(mktemp -d "${PWD}/.plugin-ops-blob.XXXXXX")
+  trap 'rm -f "$_zlist"; rm -rf "${_PLUGIN_OPS_BLOB_TMPDIR:-}"' EXIT
   {
     git diff -z --diff-filter=ACMRT --name-only origin/main...HEAD &&
     git diff -z --diff-filter=ACMRT --name-only &&
@@ -102,10 +104,20 @@ plugin_ops_collect_paths() {
   _tmp=()
   for f in "${PATHS_ARR[@]}"; do
     [ -z "$f" ] && continue
-    if [[ -e "$f" ]]; then
+    if [[ -e "$f" || -L "$f" ]]; then
       _tmp+=("$f")
+    elif git cat-file -e :"$f" 2>/dev/null || git cat-file -e HEAD:"$f" 2>/dev/null; then
+      _safe=$(printf '%s' "$f" | tr '/ ' '__')
+      _blob="${_PLUGIN_OPS_BLOB_TMPDIR}/${_safe}"
+      if git cat-file -e :"$f" 2>/dev/null; then
+        git show :"$f" >"$_blob" || { echo "DIFF_FAIL git show index :$f — DUR"; return 1; }
+      else
+        git show HEAD:"$f" >"$_blob" || { echo "DIFF_FAIL git show HEAD:$f — DUR"; return 1; }
+      fi
+      echo "MATERIALIZE blob (worktree gone, index/HEAD present): $f -> $_blob"
+      _tmp+=("$_blob")
     else
-      echo "SKIP missing-on-disk (deletion/worktree gone): $f"
+      echo "SKIP missing-on-disk (not in index/HEAD): $f"
     fi
   done
   PATHS_ARR=("${_tmp[@]+"${_tmp[@]}"}")
@@ -113,7 +125,7 @@ plugin_ops_collect_paths() {
 plugin_ops_gate_origin_main || exit 1
 plugin_ops_collect_paths || exit 1
 if [ ${#PATHS_ARR[@]} -eq 0 ]; then
-  echo "SKIP scoped ethics/secret: empty PATHS (diffs succeeded; missing skipped)"
+  echo "SKIP scoped ethics/secret: empty PATHS (diffs succeeded; no disk paths; no blobs)"
 else
   ec_ethics=0; python3 scripts/ethics_check.py "${PATHS_ARR[@]}" || ec_ethics=$?
   ec_secret=0; python3 scripts/secret_scan.py "${PATHS_ARR[@]}" || ec_secret=$?
@@ -125,10 +137,10 @@ else
 fi
 ```
 
-Boş `PATHS_ARR` yalnız **git/rev-parse/pipefail 0** iken `SKIP` (missing-on-disk skip sonrası tamamen boş = geçerli SKIP, halt yok). Failed listing → `DIFF_FAIL` + **DUR**; skip-as-clean **yok**.  
-`--diff-filter=ACMRT`: T (typechange) diskte varsa taranır — T yolu **atlanmaz**. Unmerged `U`: `git ls-files -u` dolu → `DIFF_FAIL` DUR (conflicted gate skip yok; SCAN_FAIL de kabul).  
-Missing-on-disk (listing 0 sonrası) = **skip path** (deletion/worktree gone), **NOT** `DIFF_FAIL`. `DIFF_FAIL` yalnız git/rev-parse/pipefail fail. Rename hedefi diskte varsa taranır.  
-Scanners + `validate.py`: argv’de yoksa **KALDI** (fail-closed); caller silinen path vermez. `ec_ethics`/`ec_secret`/`ec_val` herhangi KALDI → snippet **exit 1** (`validate` GECTI maskelemez).  
+Boş `PATHS_ARR` yalnız **git/rev-parse/pipefail 0** ve **hiç blob materialize yok** iken `SKIP`. Failed listing → `DIFF_FAIL` + **DUR**; skip-as-clean **yok**.  
+`--diff-filter=ACMRT`: T (typechange) diskte veya blob’da taranır — T yolu **atlanmaz**. Unmerged `U`: `git ls-files -u` dolu → `DIFF_FAIL` DUR (conflicted gate skip yok; SCAN_FAIL de kabul).  
+Disk `[[ -e $p || -L $p ]]` (dangling symlink dahil) → path taranır. Missing-on-disk ama `git cat-file -e :$p` veya `HEAD:$p` → **SKIP yok**; `git show` (index tercih) temp dosyaya, scanner argv. Missing ve index/HEAD yok (gerçek silme) → skip path, **NOT** `DIFF_FAIL`. `DIFF_FAIL` yalnız git/rev-parse/pipefail fail. Rename hedefi diskte varsa taranır.  
+Scanners + `validate.py`: argv’de yoksa **KALDI** (fail-closed). `ec_ethics`/`ec_secret`/`ec_val` herhangi KALDI → snippet **exit 1** (`validate` GECTI maskelemez).  
 Repo-wide unscoped tarama = isteğe bağlı **baseline log**; DUR tetiklemez.
 3. `python3 scripts/skill_loop.py --dry-run` — dosya yoksa **SKIP + kanıt** (`NO_SKILL_LOOP_ON_MAIN`)
 
