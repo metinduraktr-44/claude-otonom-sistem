@@ -2,7 +2,7 @@
 
 > Varyant: **cost-guard (kazanan)** + routing tablosu + evidence kapısı  
 > Boyut hedefi: 4–12 KiB · 🚩 900k+/900M tek prompt **RED**  
-> Damga: 2026-12-11T12:00:15Z = 2026-12-11T15:00:15+03 (Europe/Istanbul)  
+> Damga: 2026-12-11T12:16:00Z = 2026-12-11T15:16:00+03 (Europe/Istanbul)  
 > MODE: CANVA=`BRIEF-ONLY` · Security=`ASSESS-ONLY` · Convex bu repo için backend **değil**
 
 ## 0) Kırmızı çizgi (atlanmaz)
@@ -80,7 +80,7 @@ plugin_ops_gate_origin_main() {
   }
 }
 plugin_ops_collect_paths() {
-  local _u f _blob _safe
+  local _u f _blob _have_idx _have_head _oids_equal _oid_idx _oid_head
   PATHS_ARR=()
   _PLUGIN_OPS_BLOB_TMPDIR=""
   _u=$(git ls-files -u) || { echo "DIFF_FAIL git ls-files -u — DUR"; return 1; }
@@ -90,7 +90,7 @@ plugin_ops_collect_paths() {
     return 1
   fi
   _zlist=$(mktemp)
-  _PLUGIN_OPS_BLOB_TMPDIR=$(mktemp -d "${PWD}/.plugin-ops-blob.XXXXXX")
+  _PLUGIN_OPS_BLOB_TMPDIR=$(mktemp -d) || { echo "DIFF_FAIL mktemp -d — DUR"; return 1; }
   trap 'rm -f "$_zlist"; rm -rf "${_PLUGIN_OPS_BLOB_TMPDIR:-}"' EXIT
   {
     git diff -z --diff-filter=ACMRT --name-only origin/main...HEAD &&
@@ -107,15 +107,30 @@ plugin_ops_collect_paths() {
     if [[ -e "$f" || -L "$f" ]]; then
       _tmp+=("$f")
     elif git cat-file -e :"$f" 2>/dev/null || git cat-file -e HEAD:"$f" 2>/dev/null; then
-      _safe=$(printf '%s' "$f" | tr '/ ' '__')
-      _blob="${_PLUGIN_OPS_BLOB_TMPDIR}/${_safe}"
-      if git cat-file -e :"$f" 2>/dev/null; then
-        git show :"$f" >"$_blob" || { echo "DIFF_FAIL git show index :$f — DUR"; return 1; }
-      else
-        git show HEAD:"$f" >"$_blob" || { echo "DIFF_FAIL git show HEAD:$f — DUR"; return 1; }
+      _have_idx=0
+      _have_head=0
+      git cat-file -e :"$f" 2>/dev/null && _have_idx=1
+      git cat-file -e HEAD:"$f" 2>/dev/null && _have_head=1
+      _oids_equal=0
+      if [ "$_have_idx" -eq 1 ] && [ "$_have_head" -eq 1 ]; then
+        _oid_idx=$(git rev-parse --verify :"$f") || { echo "DIFF_FAIL git rev-parse :$f — DUR"; return 1; }
+        _oid_head=$(git rev-parse --verify HEAD:"$f") || { echo "DIFF_FAIL git rev-parse HEAD:$f — DUR"; return 1; }
+        if [ -n "$_oid_idx" ] && [ "$_oid_idx" = "$_oid_head" ]; then
+          _oids_equal=1
+        fi
       fi
-      echo "MATERIALIZE blob (worktree gone, index/HEAD present): $f -> $_blob"
-      _tmp+=("$_blob")
+      if [ "$_have_idx" -eq 1 ]; then
+        _blob=$(mktemp -p "$_PLUGIN_OPS_BLOB_TMPDIR" idx.XXXXXX) || { echo "DIFF_FAIL mktemp idx — DUR"; return 1; }
+        git show :"$f" >"$_blob" || { echo "DIFF_FAIL git show index :$f — DUR"; return 1; }
+        echo "MATERIALIZE index blob (worktree gone): $f -> $_blob"
+        _tmp+=("$_blob")
+      fi
+      if [ "$_have_head" -eq 1 ] && { [ "$_have_idx" -eq 0 ] || [ "$_oids_equal" -eq 0 ]; }; then
+        _blob=$(mktemp -p "$_PLUGIN_OPS_BLOB_TMPDIR" head.XXXXXX) || { echo "DIFF_FAIL mktemp head — DUR"; return 1; }
+        git show HEAD:"$f" >"$_blob" || { echo "DIFF_FAIL git show HEAD:$f — DUR"; return 1; }
+        echo "MATERIALIZE HEAD blob (worktree gone): $f -> $_blob"
+        _tmp+=("$_blob")
+      fi
     else
       echo "SKIP missing-on-disk (not in index/HEAD): $f"
     fi
@@ -139,7 +154,7 @@ fi
 
 Boş `PATHS_ARR` yalnız **git/rev-parse/pipefail 0** ve **hiç blob materialize yok** iken `SKIP`. Failed listing → `DIFF_FAIL` + **DUR**; skip-as-clean **yok**.  
 `--diff-filter=ACMRT`: T (typechange) diskte veya blob’da taranır — T yolu **atlanmaz**. Unmerged `U`: `git ls-files -u` dolu → `DIFF_FAIL` DUR (conflicted gate skip yok; SCAN_FAIL de kabul).  
-Disk `[[ -e $p || -L $p ]]` (dangling symlink dahil) → path taranır. Missing-on-disk ama `git cat-file -e :$p` veya `HEAD:$p` → **SKIP yok**; `git show` (index tercih) temp dosyaya, scanner argv. Missing ve index/HEAD yok (gerçek silme) → skip path, **NOT** `DIFF_FAIL`. `DIFF_FAIL` yalnız git/rev-parse/pipefail fail. Rename hedefi diskte varsa taranır.  
+Disk `[[ -e $p || -L $p ]]` (dangling symlink dahil) → path taranır (worktree). Missing-on-disk ama `git cat-file -e :$p` veya `HEAD:$p` → **SKIP yok**. Index+HEAD varsa `git rev-parse :$p` vs `HEAD:$p`; OID aynı → tek `mktemp`; farklı veya emin değil → **iki** unique temp, ikisi PATHS_ARR. Path flatten (`tr /_`) **yok**. `mktemp -d` + EXIT `rm -rf`. Missing ve index/HEAD yok (gerçek silme) → skip path, **NOT** `DIFF_FAIL`. `DIFF_FAIL` yalnız git/rev-parse/pipefail fail. Rename hedefi diskte varsa taranır.  
 Scanners + `validate.py`: argv’de yoksa **KALDI** (fail-closed). `ec_ethics`/`ec_secret`/`ec_val` herhangi KALDI → snippet **exit 1** (`validate` GECTI maskelemez).  
 Repo-wide unscoped tarama = isteğe bağlı **baseline log**; DUR tetiklemez.
 3. `python3 scripts/skill_loop.py --dry-run` — dosya yoksa **SKIP + kanıt** (`NO_SKILL_LOOP_ON_MAIN`)
