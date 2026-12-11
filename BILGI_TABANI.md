@@ -2,6 +2,12 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T11:10:00Z — plugin-ops işletim promptu (cost-guard kazandı)
+- MCP katalog 152: ready 28 / needsAuth 77 / loading 34 / error 13; 100+ OAuth blast yok
+- Kazanan: cost-guard + CILT12 routing tablosu + URL+ts evidence; 900M RED
+- skill_loop.py origin/main’de yok (#45 dalında); #43 CLOSED; #45 MERGE Metin (dirty, validate yeşil)
+- Öğrenim: unpaid invoice ajanı durdurur — RUN budget ≤8 smoke; Canva ready ≠ mutate
+
 ## 2026-11-15T10:15:00Z — Mega merge + LATOS agency wave
 - MERGE: #33+#37 MERGED; #38 closed→içerik main'e local merge; #34 security ingest preferred (+#35 unique docs cherry-pick); #36/#32 closed; #35/#39 CONFLICTING open; #31→#40 katalog npm leave
 - WAVE (`cursor/latos-agency-wave-9651`): ORG hierarchy 633; EXPERTS×3 (40 named); talent~100+5 seeds; prompts 2×5+team+exec; JOB_CARDS 53; ROADMAP/247 stubs

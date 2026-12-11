@@ -5,6 +5,7 @@
 ## Holding (mevcut)
 - **runtime:** Python 3 stdlib + Bash + GHA
 - **validate:** `python3 scripts/validate.py`
+- **plugin-ops:** `PROMPTS/EXECUTION/PLUGIN-OPS-MASTER.md` (cost-guard) · last_updated_utc `2026-12-11T11:10:00Z` · Istanbul `2026-12-11T14:10:00+03`
 
 ---
 
