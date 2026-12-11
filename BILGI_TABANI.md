@@ -2,6 +2,54 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T12:00:15Z — plugin-ops Bugbot: blob materialize
+- `[[ -e $p || -L $p ]]` taranır (dangling symlink skip yok)
+- Disk yok + `git cat-file -e :$p` veya `HEAD:$p` → SKIP yok; `git show` (index>HEAD) temp → ethics/secret/validate
+- Disk yok + blob yok → skip. Boş PATHS yalnız blob da yoksa SKIP. SCAN_FAIL/ACMRT/U/pipefail/NUL/OPENROUTER aynı
+- ⚠️ ÇELİŞKİ (çözüldü 12:00): “missing-on-disk = skip” staged/committed blob’u kaçırıyordu — geçersiz
+- Öğrenim: worktree gone ≠ git blob gone; secret_scan index/HEAD materialize
+
+## 2026-12-11T11:47:19Z — plugin-ops Bugbot: ACMRT + missing skip
+- Filter: `--diff-filter=ACMRT` (T typechange diskte varsa taranır). Unmerged `U`: `git ls-files -u` → `DIFF_FAIL` DUR
+- Listing 0 sonrası `[[ -e "$p" ]]` false = skip (deletion/worktree gone); **DIFF_FAIL değil**. Hepsi skip → scanner SKIP
+- `DIFF_FAIL` yalnız git/rev-parse/pipefail. Rename hedefi varsa taranır. SCAN_FAIL ethics/secret/validate KALDI
+- ⚠️ ÇELİŞKİ (çözüldü 11:47): ACMR-sonrası missing fail-closed DUR **geçersiz**; missing-on-disk skip
+- Öğrenim: T omit yok; U skip yok; uncommitted delete origin/main...HEAD listesinden DIFF_FAIL üretmez
+
+## 2026-12-11T11:36:07Z — plugin-ops Bugbot: ACMR filter + scanner exit
+- PATHS: `git diff -z --diff-filter=ACMR --name-only` (committed+unstaged+cached) ∪ untracked; `[[ -e $p ]]`; deletion/rename-old scanners’a gitmez
+- ACMR sonrası missing (bogus, silme değil) → fail-closed DUR; ethics/secret/validate argv değişmedi
+- `set -euo pipefail` + `ec_ethics`/`ec_secret`/`ec_val`; herhangi KALDI → snippet exit 1 (validate GECTI maskelemez)
+- Öğrenim: fail-closed missing silme/rename’i kırmasın; scanner KALDI yalnız validate’e bırakılmaz
+- ⚠️ ÇELİŞKİ (çözüldü 11:36): “missing path KALDI” silinen path’e uygulanmaz — caller filtreler
+
+## 2026-12-11T11:35:00Z — plugin-ops Bugbot: pipefail + NUL PATHS + exact halt
+- `set -o pipefail`; `git rev-parse origin/main` fail → fetch → hâlâ yoksa `DIFF_FAIL` DUR; `merge-base` fail aynı. Failed committed-diff ≠ empty SKIP
+- PATHS: `git -z --name-only` / `ls-files -z -o`; `mapfile -d ''`; argv `"${PATHS_ARR[@]}"` (unquoted split yok)
+- ethics/secret/validate: missing path → KALDI fail-closed (GECTI yok)
+- Non-halt yalnız `uretim/OPENROUTER.md` + `docs/CILT14-CURSOR-GIGA-SECURITY.md` **pre-existing satır**; diff ile yeni live-looking secret → DUR (dosya-wide ignore yok)
+- ⚠️ ÇELİŞKİ (çözüldü 11:35): bare `OPENROUTER.md` / `CILT14*` glob geçersiz; skip-as-clean yasak
+- Öğrenim: NUL+quoted argv + fail-closed missing; DIFF_FAIL durdurur
+
+## 2026-12-11T11:25:00Z — plugin-ops Bugbot: PATHS union + halt hygiene
+- New-path = `origin/main...HEAD` ∪ unstaged ∪ staged ∪ untracked (`git ls-files -o --exclude-standard`); awk dedup; `$PATHS` (açı köşeli token yok)
+- Boş PATHS → scanner çağırma (nargs default `.`); log SKIP; validate GECTI ise devam
+- DUR: NEW-PATH secret_scan/hygiene — `sk-ant-` / OpenRouter / Slack / Bearer / AKIA / PEM / GitHub PAT + diğer new-path hit (CILT14, OPENROUTER.md hariç)
+- Öğrenim: halt listesi scanner PATTERNS ile aynı; değer loglama yok
+- ⚠️ süpersede 11:35: NUL/pipefail/exact `uretim/OPENROUTER.md`
+
+## 2026-12-11T11:20:00Z — plugin-ops Bugbot: dal/#45/scan DUR
+- Yeni oturum branch = `cursor/<descriptive>-6a77` from **current origin/main**; `plugin-ops-prompt-6a77` reuse yok
+- Metin P0 = canlı `gh pr list` OPEN+MERGEABLE/CONFLICTING; #45 freeze yok (merged → ONAYLANAN)
+- ⚠️ ÇELİŞKİ (çözüldü 11:25): DUR yalnız AKIA/PEM/PAT değil — NEW-PATH secret_scan/hygiene tam set; pre-existing CILT14/OPENROUTER = log+devam if validate GECTI
+- Öğrenim: unscoped scanner KALDI koşuyu öldürmesin; path nargs zaten var
+
+## 2026-12-11T11:10:00Z — plugin-ops işletim promptu (cost-guard kazandı)
+- MCP katalog 152: ready 28 / needsAuth 77 / loading 34 / error 13; 100+ OAuth blast yok
+- Kazanan: cost-guard + CILT12 routing tablosu + URL+ts evidence; 900M RED
+- skill_loop.py origin/main’de yok (#45 dalında); #43 CLOSED; #45 MERGE Metin (dirty, validate yeşil)
+- Öğrenim: unpaid invoice ajanı durdurur — RUN budget ≤8 smoke; Canva ready ≠ mutate
+
 ## 2026-11-15T10:15:00Z — Mega merge + LATOS agency wave
 - MERGE: #33+#37 MERGED; #38 closed→içerik main'e local merge; #34 security ingest preferred (+#35 unique docs cherry-pick); #36/#32 closed; #35/#39 CONFLICTING open; #31→#40 katalog npm leave
 - WAVE (`cursor/latos-agency-wave-9651`): ORG hierarchy 633; EXPERTS×3 (40 named); talent~100+5 seeds; prompts 2×5+team+exec; JOB_CARDS 53; ROADMAP/247 stubs

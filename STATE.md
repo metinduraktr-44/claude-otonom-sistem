@@ -5,6 +5,7 @@
 ## Holding (mevcut)
 - **runtime:** Python 3 stdlib + Bash + GHA
 - **validate:** `python3 scripts/validate.py`
+- **plugin-ops:** `PROMPTS/EXECUTION/PLUGIN-OPS-MASTER.md` (cost-guard) · last_updated_utc `2026-12-11T12:00:15Z` · Istanbul `2026-12-11T15:00:15+03` · Bugbot: `-e||-L` + index/HEAD blob materialize · skip only true-missing · `ec_*` SCAN_FAIL · ACMRT · U DIFF_FAIL · pipefail+NUL · `uretim/OPENROUTER.md` exact
 
 ---
 
