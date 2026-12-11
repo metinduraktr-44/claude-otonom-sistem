@@ -5,7 +5,7 @@
 ## Holding (mevcut)
 - **runtime:** Python 3 stdlib + Bash + GHA
 - **validate:** `python3 scripts/validate.py`
-- **plugin-ops:** `PROMPTS/EXECUTION/PLUGIN-OPS-MASTER.md` (cost-guard) · last_updated_utc `2026-12-11T11:20:00Z` · Istanbul `2026-12-11T14:20:00+03` · Bugbot: new-branch from main · live `gh pr list` P0 · scoped ethics/secret DUR
+- **plugin-ops:** `PROMPTS/EXECUTION/PLUGIN-OPS-MASTER.md` (cost-guard) · last_updated_utc `2026-12-11T11:25:00Z` · Istanbul `2026-12-11T14:25:00+03` · Bugbot: PATHS union+dedup · empty SKIP · hygiene halt set
 
 ---
 

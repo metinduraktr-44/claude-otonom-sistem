@@ -2,10 +2,16 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T11:25:00Z — plugin-ops Bugbot: PATHS union + halt hygiene
+- New-path = `origin/main...HEAD` ∪ unstaged ∪ staged ∪ untracked (`git ls-files -o --exclude-standard`); awk dedup; `$PATHS` (açı köşeli token yok)
+- Boş PATHS → scanner çağırma (nargs default `.`); log SKIP; validate GECTI ise devam
+- DUR: NEW-PATH secret_scan/hygiene — `sk-ant-` / OpenRouter / Slack / Bearer / AKIA / PEM / GitHub PAT + diğer new-path hit (CILT14, OPENROUTER.md hariç)
+- Öğrenim: halt listesi scanner PATTERNS ile aynı; değer loglama yok
+
 ## 2026-12-11T11:20:00Z — plugin-ops Bugbot: dal/#45/scan DUR
 - Yeni oturum branch = `cursor/<descriptive>-6a77` from **current origin/main**; `plugin-ops-prompt-6a77` reuse yok
 - Metin P0 = canlı `gh pr list` OPEN+MERGEABLE/CONFLICTING; #45 freeze yok (merged → ONAYLANAN)
-- ethics/secret DUR yalnızca new-path veya yeni high-severity; pre-existing CILT14/OPENROUTER = log+devam if validate GECTI
+- ⚠️ ÇELİŞKİ (çözüldü 11:25): DUR yalnız AKIA/PEM/PAT değil — NEW-PATH secret_scan/hygiene tam set; pre-existing CILT14/OPENROUTER = log+devam if validate GECTI
 - Öğrenim: unscoped scanner KALDI koşuyu öldürmesin; path nargs zaten var
 
 ## 2026-12-11T11:10:00Z — plugin-ops işletim promptu (cost-guard kazandı)

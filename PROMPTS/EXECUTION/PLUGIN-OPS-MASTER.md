@@ -2,7 +2,7 @@
 
 > Varyant: **cost-guard (kazanan)** + routing tablosu + evidence kapısı  
 > Boyut hedefi: 4–12 KiB · 🚩 900k+/900M tek prompt **RED**  
-> Damga: 2026-12-11T11:20:00Z = 2026-12-11T14:20:00+03 (Europe/Istanbul)  
+> Damga: 2026-12-11T11:25:00Z = 2026-12-11T14:25:00+03 (Europe/Istanbul)  
 > MODE: CANVA=`BRIEF-ONLY` · Security=`ASSESS-ONLY` · Convex bu repo için backend **değil**
 
 ## 0) Kırmızı çizgi (atlanmaz)
@@ -64,17 +64,32 @@ Budget: **≤8** harici çağrı + yerel script.
 Zorunlu yerel:
 
 1. `python3 scripts/validate.py` — **KALDI = DUR**
-2. Ethics/secret **scoped** (script `paths` nargs var). New-path = bu oturumun eklediği/değiştirdiği dosyalar:
-   `git diff --name-only origin/main...HEAD`
-   `python3 scripts/ethics_check.py <paths>`
-   `python3 scripts/secret_scan.py <paths>`
-   Repo-wide unscoped tarama = isteğe bağlı **baseline log**; DUR tetiklemez.
+2. Ethics/secret **scoped** (script `paths` nargs var; arg yoksa default `.` — **çağırma**). New-path = committed triple-dot ∪ unstaged ∪ staged ∪ untracked; dedup. Shell’e açı köşeli placeholder **verme** (redirection).
+
+```bash
+PATHS=$( {
+  git diff --name-only origin/main...HEAD
+  git diff --name-only
+  git diff --cached --name-only
+  git ls-files --others --exclude-standard
+} | awk 'NF && !seen[$0]++' )
+# never pass a literal token with < >
+if [ -z "$PATHS" ]; then
+  echo "SKIP scoped ethics/secret: empty PATHS"
+else
+  python3 scripts/ethics_check.py $PATHS
+  python3 scripts/secret_scan.py $PATHS
+fi
+```
+
+Boş `PATHS` → scoped tarama **yok**; log `SKIP`; `validate.py` GECTI ise devam.  
+Repo-wide unscoped tarama = isteğe bağlı **baseline log**; DUR tetiklemez.
 3. `python3 scripts/skill_loop.py --dry-run` — dosya yoksa **SKIP + kanıt** (`NO_SKILL_LOOP_ON_MAIN`)
 
 Harici (docs, read-only): `GetDynamicTools` katalog; 1× Elastic-docs `search_docs`; 1× Cloudflare-docs search; 1× Mintlify `search_mintlify`; 1× GitHub issue/PR kanıt.
 
-**DUR:** unpaid invoice · **new-path** ethics KALDI · **yeni** high-severity sızıntı (AKIA / `BEGIN * PRIVATE KEY` / canlı PAT).  
-**DUR değil:** pre-existing repo-wide KALDI (ör. `docs/CILT14*`, `OPENROUTER.md` pattern) — log + devam **eğer** `validate.py` GECTI. Değer loglama yok.
+**DUR:** unpaid invoice · **new-path** ethics KALDI · NEW-PATH `secret_scan.py` / hygiene hit: Anthropic `sk-ant-`, OpenRouter, Slack, Bearer, AWS AKIA, PEM, GitHub PAT — **veya** new-path’te pre-existing olmayan herhangi bir secret_scan hit (`docs/CILT14*`, `OPENROUTER.md` hariç). Değer yok.  
+**DUR değil:** pre-existing repo-wide KALDI (ör. `docs/CILT14*`, `OPENROUTER.md`) — log + devam **eğer** `validate.py` GECTI.
 
 ## 5) Kanıt → DUR
 
