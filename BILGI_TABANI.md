@@ -2,6 +2,13 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T11:36:07Z — plugin-ops Bugbot: ACMR filter + scanner exit
+- PATHS: `git diff -z --diff-filter=ACMR --name-only` (committed+unstaged+cached) ∪ untracked; `[[ -e $p ]]`; deletion/rename-old scanners’a gitmez
+- ACMR sonrası missing (bogus, silme değil) → fail-closed DUR; ethics/secret/validate argv değişmedi
+- `set -euo pipefail` + `ec_ethics`/`ec_secret`/`ec_val`; herhangi KALDI → snippet exit 1 (validate GECTI maskelemez)
+- Öğrenim: fail-closed missing silme/rename’i kırmasın; scanner KALDI yalnız validate’e bırakılmaz
+- ⚠️ ÇELİŞKİ (çözüldü 11:36): “missing path KALDI” silinen path’e uygulanmaz — caller filtreler
+
 ## 2026-12-11T11:35:00Z — plugin-ops Bugbot: pipefail + NUL PATHS + exact halt
 - `set -o pipefail`; `git rev-parse origin/main` fail → fetch → hâlâ yoksa `DIFF_FAIL` DUR; `merge-base` fail aynı. Failed committed-diff ≠ empty SKIP
 - PATHS: `git -z --name-only` / `ls-files -z -o`; `mapfile -d ''`; argv `"${PATHS_ARR[@]}"` (unquoted split yok)

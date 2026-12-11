@@ -5,7 +5,7 @@
 ## Holding (mevcut)
 - **runtime:** Python 3 stdlib + Bash + GHA
 - **validate:** `python3 scripts/validate.py`
-- **plugin-ops:** `PROMPTS/EXECUTION/PLUGIN-OPS-MASTER.md` (cost-guard) · last_updated_utc `2026-12-11T11:35:00Z` · Istanbul `2026-12-11T14:35:00+03` · Bugbot: pipefail+DIFF_FAIL · NUL PATHS · fail-closed missing · `uretim/OPENROUTER.md` pre-existing-only
+- **plugin-ops:** `PROMPTS/EXECUTION/PLUGIN-OPS-MASTER.md` (cost-guard) · last_updated_utc `2026-12-11T11:36:07Z` · Istanbul `2026-12-11T14:36:07+03` · Bugbot: ACMR+exist filter · `ec_*` SCAN_FAIL · pipefail+DIFF_FAIL · NUL PATHS · `uretim/OPENROUTER.md` pre-existing-only
 
 ---
 
