@@ -2,7 +2,7 @@
 
 > Varyant: **cost-guard (kazanan)** + routing tablosu + evidence kapısı  
 > Boyut hedefi: 4–12 KiB · 🚩 900k+/900M tek prompt **RED**  
-> Damga: 2026-12-11T11:36:07Z = 2026-12-11T14:36:07+03 (Europe/Istanbul)  
+> Damga: 2026-12-11T11:47:19Z = 2026-12-11T14:47:19+03 (Europe/Istanbul)  
 > MODE: CANVA=`BRIEF-ONLY` · Security=`ASSESS-ONLY` · Convex bu repo için backend **değil**
 
 ## 0) Kırmızı çizgi (atlanmaz)
@@ -68,44 +68,52 @@ Zorunlu yerel:
 
 ```bash
 set -euo pipefail
-if ! git rev-parse --verify origin/main >/dev/null 2>&1; then
-  git fetch origin main || { echo "DIFF_FAIL fetch origin/main — DUR (not SKIP)"; exit 1; }
-  git rev-parse --verify origin/main >/dev/null 2>&1 || {
-    echo "DIFF_FAIL origin/main missing after fetch — DUR (not SKIP)"; exit 1
-  }
-fi
-git merge-base HEAD origin/main >/dev/null || {
-  echo "DIFF_FAIL merge-base HEAD origin/main — DUR (not SKIP)"; exit 1
-}
-_zlist=$(mktemp)
-trap 'rm -f "$_zlist"' EXIT
-{
-  git diff -z --diff-filter=ACMR --name-only origin/main...HEAD &&
-  git diff -z --diff-filter=ACMR --name-only &&
-  git diff -z --diff-filter=ACMR --cached --name-only &&
-  git ls-files -z -o --exclude-standard
-} | awk 'BEGIN{RS="\0";ORS="\0"} NF && !seen[$0]++' >"$_zlist" || {
-  echo "DIFF_FAIL committed/worktree name-list — DUR (not SKIP)"; exit 1
-}
-mapfile -d '' PATHS_ARR < "$_zlist"
-_tmp=()
-_missing=()
-for f in "${PATHS_ARR[@]}"; do
-  [ -z "$f" ] && continue
-  if [[ -e $f ]]; then
-    _tmp+=("$f")
-  else
-    _missing+=("$f")
+plugin_ops_gate_origin_main() {
+  if ! git rev-parse --verify origin/main >/dev/null 2>&1; then
+    git fetch origin main || { echo "DIFF_FAIL fetch origin/main — DUR (not SKIP)"; return 1; }
+    git rev-parse --verify origin/main >/dev/null 2>&1 || {
+      echo "DIFF_FAIL origin/main missing after fetch — DUR (not SKIP)"; return 1
+    }
   fi
-done
-PATHS_ARR=("${_tmp[@]+"${_tmp[@]}"}")
-if [ ${#_missing[@]} -gt 0 ]; then
-  echo "DIFF_FAIL missing path (not deletion/rename-old) — DUR fail-closed"
-  for p in "${_missing[@]}"; do echo "  - $p"; done
-  exit 1
-fi
+  git merge-base HEAD origin/main >/dev/null || {
+    echo "DIFF_FAIL merge-base HEAD origin/main — DUR (not SKIP)"; return 1
+  }
+}
+plugin_ops_collect_paths() {
+  local _u f
+  PATHS_ARR=()
+  _u=$(git ls-files -u) || { echo "DIFF_FAIL git ls-files -u — DUR"; return 1; }
+  if [ -n "$_u" ]; then
+    echo "DIFF_FAIL unmerged (U) — DUR (conflicted; not skip)"
+    printf '%s\n' "$_u"
+    return 1
+  fi
+  _zlist=$(mktemp)
+  trap 'rm -f "$_zlist"' EXIT
+  {
+    git diff -z --diff-filter=ACMRT --name-only origin/main...HEAD &&
+    git diff -z --diff-filter=ACMRT --name-only &&
+    git diff -z --diff-filter=ACMRT --cached --name-only &&
+    git ls-files -z -o --exclude-standard
+  } | awk 'BEGIN{RS="\0";ORS="\0"} NF && !seen[$0]++' >"$_zlist" || {
+    echo "DIFF_FAIL committed/worktree name-list — DUR (not SKIP)"; return 1
+  }
+  mapfile -d '' PATHS_ARR < "$_zlist"
+  _tmp=()
+  for f in "${PATHS_ARR[@]}"; do
+    [ -z "$f" ] && continue
+    if [[ -e "$f" ]]; then
+      _tmp+=("$f")
+    else
+      echo "SKIP missing-on-disk (deletion/worktree gone): $f"
+    fi
+  done
+  PATHS_ARR=("${_tmp[@]+"${_tmp[@]}"}")
+}
+plugin_ops_gate_origin_main || exit 1
+plugin_ops_collect_paths || exit 1
 if [ ${#PATHS_ARR[@]} -eq 0 ]; then
-  echo "SKIP scoped ethics/secret: empty PATHS (diffs succeeded)"
+  echo "SKIP scoped ethics/secret: empty PATHS (diffs succeeded; missing skipped)"
 else
   ec_ethics=0; python3 scripts/ethics_check.py "${PATHS_ARR[@]}" || ec_ethics=$?
   ec_secret=0; python3 scripts/secret_scan.py "${PATHS_ARR[@]}" || ec_secret=$?
@@ -117,8 +125,9 @@ else
 fi
 ```
 
-Boş `PATHS_ARR` yalnız **bütün git komutları 0** iken `SKIP`. Failed committed-diff → `DIFF_FAIL` + **DUR**; skip-as-clean **yok**.  
-Deletion / rename-old: `--diff-filter=ACMR` + `[[ -e $p ]]` — scanners’a **geçirme**. ACMR sonrası diskte yok (bogus) → fail-closed DUR.  
+Boş `PATHS_ARR` yalnız **git/rev-parse/pipefail 0** iken `SKIP` (missing-on-disk skip sonrası tamamen boş = geçerli SKIP, halt yok). Failed listing → `DIFF_FAIL` + **DUR**; skip-as-clean **yok**.  
+`--diff-filter=ACMRT`: T (typechange) diskte varsa taranır — T yolu **atlanmaz**. Unmerged `U`: `git ls-files -u` dolu → `DIFF_FAIL` DUR (conflicted gate skip yok; SCAN_FAIL de kabul).  
+Missing-on-disk (listing 0 sonrası) = **skip path** (deletion/worktree gone), **NOT** `DIFF_FAIL`. `DIFF_FAIL` yalnız git/rev-parse/pipefail fail. Rename hedefi diskte varsa taranır.  
 Scanners + `validate.py`: argv’de yoksa **KALDI** (fail-closed); caller silinen path vermez. `ec_ethics`/`ec_secret`/`ec_val` herhangi KALDI → snippet **exit 1** (`validate` GECTI maskelemez).  
 Repo-wide unscoped tarama = isteğe bağlı **baseline log**; DUR tetiklemez.
 3. `python3 scripts/skill_loop.py --dry-run` — dosya yoksa **SKIP + kanıt** (`NO_SKILL_LOOP_ON_MAIN`)

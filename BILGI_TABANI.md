@@ -2,6 +2,13 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T11:47:19Z — plugin-ops Bugbot: ACMRT + missing skip
+- Filter: `--diff-filter=ACMRT` (T typechange diskte varsa taranır). Unmerged `U`: `git ls-files -u` → `DIFF_FAIL` DUR
+- Listing 0 sonrası `[[ -e "$p" ]]` false = skip (deletion/worktree gone); **DIFF_FAIL değil**. Hepsi skip → scanner SKIP
+- `DIFF_FAIL` yalnız git/rev-parse/pipefail. Rename hedefi varsa taranır. SCAN_FAIL ethics/secret/validate KALDI
+- ⚠️ ÇELİŞKİ (çözüldü 11:47): ACMR-sonrası missing fail-closed DUR **geçersiz**; missing-on-disk skip
+- Öğrenim: T omit yok; U skip yok; uncommitted delete origin/main...HEAD listesinden DIFF_FAIL üretmez
+
 ## 2026-12-11T11:36:07Z — plugin-ops Bugbot: ACMR filter + scanner exit
 - PATHS: `git diff -z --diff-filter=ACMR --name-only` (committed+unstaged+cached) ∪ untracked; `[[ -e $p ]]`; deletion/rename-old scanners’a gitmez
 - ACMR sonrası missing (bogus, silme değil) → fail-closed DUR; ethics/secret/validate argv değişmedi
