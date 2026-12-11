@@ -1,14 +1,14 @@
 # TEK SAYFA İŞ LİSTESİ — 2026-12-11 (Europe/Istanbul)
 
-Damga: 2026-12-11T14:10:00+03 · UTC 11:10Z  
-Repo: `metinduraktr-44/claude-otonom-sistem` · Dal: `cursor/plugin-ops-prompt-6a77`
+Damga: 2026-12-11T14:20:00+03 · UTC 11:20Z  
+Repo: `metinduraktr-44/claude-otonom-sistem` · Dal: `cursor/plugin-ops-prompt-6a77` (bu PR; sonraki oturum reuse yok)
 
 ## Metin yapacaklar (URL + not)
 
 | P | İş | URL | Not |
 |---|---|---|---|
 | P0 | **Fatura / usage** | https://cursor.com/dashboard/billing | Önceki ajan `bc-ae9fda6e` unpaid invoice ile durdu. Öde/limit açmadan Cloud Agent kesilir. |
-| P0 | **#45 MERGE** | https://github.com/metinduraktr-44/claude-otonom-sistem/pull/45 | CI `validate` yeşil (`f1a58ab3`). Ajan merge **403**. `mergeable_state=dirty` — UI’da conflict çöz + MERGE. INDEX 696 / 21 partial bu dalda. |
+| P0 | **canlı PR listesi** | `gh pr list --state open` | Anlık 2026-12-11: #45 OPEN dirty. **Dondurma yok** — merged ise ONAYLANAN; yeni skill-loop PR varsa onun URL’i. MERGEABLE/CONFLICTING öncelik. |
 | P1 | #45 conflict vs main | aynı PR | main `6cbdbbb4` (2026-12-11 holding-konsolide) sonra dirty. |
 | P1 | Gemini key | https://aistudio.google.com/apikey + Cursor Secrets | Chate yapıştırma. |
 | P2 | Canva OAuth | Cursor Settings → MCP | Yalnızca `CANVA:ON` sonrası. Şimdi BRIEF-ONLY. |
@@ -34,7 +34,7 @@ Repo: `metinduraktr-44/claude-otonom-sistem` · Dal: `cursor/plugin-ops-prompt-6
 
 ## Roadmap (ajan, adam-saat değil)
 
-1. Metin fatura + #45 MERGE.
+1. Metin fatura + canlı `gh pr list` P0 (o an açık skill-loop varsa MERGE; merged ise ONAYLANAN).
 2. Merge sonrası `skill_loop --dry-run` main’de.
 3. Plugin-ops PR merge.
 4. Auth’lu MCP tek tek (işe göre), blast yok.

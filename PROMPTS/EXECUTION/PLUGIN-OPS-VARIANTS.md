@@ -1,6 +1,6 @@
 # PLUGIN-OPS — 3 varyant + kazanan
 
-Damga: 2026-12-11T11:05:00Z / 14:05+03 Istanbul.  
+Damga: 2026-12-11T11:20:00Z / 14:20+03 Istanbul.  
 Koşu: bu oturum, `origin/main` + canlı MCP katalog (152 namespace). Tam 100 OAuth **yapılmadı** (kısıt).
 
 ## Skor kartı (bu tur)
@@ -62,3 +62,5 @@ Koşu: bu oturum, `origin/main` + canlı MCP katalog (152 namespace). Tam 100 OA
 ## Uygulama notu
 
 Yeni oturum: `PROMPTS/EXECUTION/PLUGIN-OPS-MASTER.md` yapıştır. V1/V2’yi silme; skor saparsa bu dosyayı güncelle (fazlı, tek dosya şişirme yok).
+
+**Dal sözleşmesi (reuse yok):** sonraki koşu `git checkout -b cursor/<descriptive>-6a77` **current `origin/main`**’den. `cursor/plugin-ops-prompt-6a77` yalnız PR #47 oturum dalı — sözleşmede default branch olarak kopyalama.

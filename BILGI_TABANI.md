@@ -2,6 +2,12 @@
 > Protokol: Her işlem [4] ÖĞREN adımında buraya "## [tarih] — [konu]" girişi ekler. En yeni en üstte.
 > Çelişki kuralı: Yeni öğrenim eskisiyle çelişiyorsa ⚠️ ÇELİŞKİ etiketi + hangisinin geçerli olduğu yazılır.
 
+## 2026-12-11T11:20:00Z — plugin-ops Bugbot: dal/#45/scan DUR
+- Yeni oturum branch = `cursor/<descriptive>-6a77` from **current origin/main**; `plugin-ops-prompt-6a77` reuse yok
+- Metin P0 = canlı `gh pr list` OPEN+MERGEABLE/CONFLICTING; #45 freeze yok (merged → ONAYLANAN)
+- ethics/secret DUR yalnızca new-path veya yeni high-severity; pre-existing CILT14/OPENROUTER = log+devam if validate GECTI
+- Öğrenim: unscoped scanner KALDI koşuyu öldürmesin; path nargs zaten var
+
 ## 2026-12-11T11:10:00Z — plugin-ops işletim promptu (cost-guard kazandı)
 - MCP katalog 152: ready 28 / needsAuth 77 / loading 34 / error 13; 100+ OAuth blast yok
 - Kazanan: cost-guard + CILT12 routing tablosu + URL+ts evidence; 900M RED

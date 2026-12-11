@@ -2,7 +2,7 @@
 
 > Varyant: **cost-guard (kazanan)** + routing tablosu + evidence kapısı  
 > Boyut hedefi: 4–12 KiB · 🚩 900k+/900M tek prompt **RED**  
-> Damga: 2026-12-11T11:05:00Z = 2026-12-11T14:05:00+03 (Europe/Istanbul)  
+> Damga: 2026-12-11T11:20:00Z = 2026-12-11T14:20:00+03 (Europe/Istanbul)  
 > MODE: CANVA=`BRIEF-ONLY` · Security=`ASSESS-ONLY` · Convex bu repo için backend **değil**
 
 ## 0) Kırmızı çizgi (atlanmaz)
@@ -63,25 +63,30 @@ Budget: **≤8** harici çağrı + yerel script.
 
 Zorunlu yerel:
 
-1. `python3 scripts/validate.py`
-2. `python3 scripts/ethics_check.py` (varsa)
-3. `python3 scripts/secret_scan.py` (varsa; değer loglama yok)
-4. `python3 scripts/skill_loop.py --dry-run` — dosya yoksa **SKIP + kanıt** (`NO_SKILL_LOOP_ON_MAIN`)
+1. `python3 scripts/validate.py` — **KALDI = DUR**
+2. Ethics/secret **scoped** (script `paths` nargs var). New-path = bu oturumun eklediği/değiştirdiği dosyalar:
+   `git diff --name-only origin/main...HEAD`
+   `python3 scripts/ethics_check.py <paths>`
+   `python3 scripts/secret_scan.py <paths>`
+   Repo-wide unscoped tarama = isteğe bağlı **baseline log**; DUR tetiklemez.
+3. `python3 scripts/skill_loop.py --dry-run` — dosya yoksa **SKIP + kanıt** (`NO_SKILL_LOOP_ON_MAIN`)
 
 Harici (docs, read-only): `GetDynamicTools` katalog; 1× Elastic-docs `search_docs`; 1× Cloudflare-docs search; 1× Mintlify `search_mintlify`; 1× GitHub issue/PR kanıt.
 
-Dur koşulları: unpaid invoice · ethics KALDI · secret sızıntı adayı · Canva mutate talebi MODE dışı.
+**DUR:** unpaid invoice · **new-path** ethics KALDI · **yeni** high-severity sızıntı (AKIA / `BEGIN * PRIVATE KEY` / canlı PAT).  
+**DUR değil:** pre-existing repo-wide KALDI (ör. `docs/CILT14*`, `OPENROUTER.md` pattern) — log + devam **eğer** `validate.py` GECTI. Değer loglama yok.
 
 ## 5) Kanıt → DUR
 
 Yaz: `/opt/cursor/artifacts/validate.log` · `mcp-namespace-catalog.txt` · smoke notu.  
 Repo: `PROMPTS/EXECUTION/` (bu sözleşme) · `RESEARCH/YYYY-MM-DD_*.md` (URL+ts) · `uretim/TEK-SAYFA-IS-LISTESI.md`.  
 Zincir: AUDIT_LOG.jsonl + BILGI_TABANI.md tek satır öğrenim.  
-PR: branch `cursor/plugin-ops-prompt-6a77` ← `origin/main`; `ManagePullRequest` create; merge **Metin**.
+PR: **yeni oturum** `git fetch origin main && git checkout -b cursor/<descriptive>-6a77 origin/main` (current `origin/main`). Bu PR’ın dalı `cursor/plugin-ops-prompt-6a77` **sözleşme varsayılanı değil** — reuse yok. `ManagePullRequest` create; merge **Metin**.
 
 ## 6) Çıktı sözleşmesi (kullanıcı sonu)
 
-Türkçe, sinyal. Kazanan adımlar · RUN (çalıştı / auth bekleyen) · Metin P0 URL (fatura + #45 MERGE) · PR URL · damga Europe/Istanbul · Denetim · öğrenim 1 satır.
+Türkçe, sinyal. Kazanan adımlar · RUN (çalıştı / auth bekleyen) · Metin P0 = **canlı** `gh pr list` (`--state open`, MERGEABLE/CONFLICTING) + fatura URL · PR URL · damga Europe/Istanbul · Denetim · öğrenim 1 satır.  
+#45 **dondurulmaz.** Örnek: açık skill-loop PR varsa URL; merged ise **ONAYLANAN**.
 
 ```text
 ====== PRONT BAŞLANGICI ======
