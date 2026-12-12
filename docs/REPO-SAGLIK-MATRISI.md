@@ -1,5 +1,5 @@
 # REPO SAĞLIK MATRİSİ
-> Üretim: 2026-12-11T06:05:55Z · Kaynak: repo-health workflow (dry-run)
+> Üretim: 2026-12-12T06:04:27Z · Kaynak: repo-health workflow (dry-run)
 
 | Repo | Tip | Eksikler |
 |---|---|---|
