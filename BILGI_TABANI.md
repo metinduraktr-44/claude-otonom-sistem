@@ -916,3 +916,5 @@
 - Ran read->distill->produce->validate->stamp. Generation: off.
 
 - [2026-12-14T06:28:40Z] daily-agency: iskelet üretildi (uretim/gunluk/2026-12-14-OPS-BIZ.md); K4 Cowork oturumu taslağı doldurur.
+## 2026-12-15T00:04:05Z — nightly run
+- Ran read->distill->produce->validate->stamp. Generation: off.
