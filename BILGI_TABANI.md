@@ -935,3 +935,5 @@
 - [2026-12-18T07:08:18Z] haftalik-liderlik: iskelet üretildi (uretim/toplantilar/2026-12-18-haftalik-liderlik.md); K4 Cowork oturumu taslağı doldurur.
 ## 2026-12-19T00:02:45Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2026-12-19T06:13:35Z] daily-agency: iskelet üretildi (uretim/gunluk/2026-12-19-SEC-OPS.md); K4 Cowork oturumu taslağı doldurur.
