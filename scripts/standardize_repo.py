@@ -8,7 +8,8 @@ tip: system | webapp | app | product
 """
 import os, sys, json
 
-EMAIL = "metindurak.tr@gmail.com"
+# Kişisel e-posta artık repolara yazılmıyor (spam/kazıma riski). İletişim GitHub üzerinden.
+CONTACT = "https://github.com/metinduraktr-44"
 
 def w_if_absent(path, content):
     if os.path.exists(path):
@@ -33,10 +34,11 @@ results.append(w_if_absent(os.path.join(ROOT, "SECURITY.md"), f"""# Security Pol
 
 ## Reporting a vulnerability
 Please report security issues privately via GitHub Security Advisories
-(Security → Advisories → Report a vulnerability) or email **{EMAIL}**.
+(Security → Advisories → Report a vulnerability):
+https://github.com/metinduraktr-44/{NAME}/security/advisories/new
 Response target: **72 hours**. Do not open public issues for exploitable findings.
 
-**TR:** Güvenlik bulgusunu private advisory ya da e-posta ile bildir; kamuya açık issue açma. Yanıt hedefi 72 saat.
+**TR:** Güvenlik bulgusunu private advisory ile bildir; kamuya açık issue açma. Yanıt hedefi 72 saat.
 
 ## Scope
 {NAME} ({TYPE_TR.get(TYPE, TYPE)}). Supported: default branch (`main`).
@@ -55,10 +57,10 @@ graceful acceptance of constructive feedback. Unacceptable: harassment,
 trolling, publishing others' private information.
 
 ## Enforcement
-Report unacceptable behavior to **{EMAIL}**. Maintainers will review and
+Report unacceptable behavior privately to the maintainer ({CONTACT}). Maintainers will review and
 respond. This Code adapts the [Contributor Covenant](https://www.contributor-covenant.org) v2.1.
 
-**TR:** Bu proje herkes için tacizsiz bir katılım ortamı taahhüt eder; ihlalleri {EMAIL} adresine bildir.
+**TR:** Bu proje herkes için tacizsiz bir katılım ortamı taahhüt eder; ihlalleri bakımcıya GitHub üzerinden özel olarak bildir ({CONTACT}).
 """))
 
 # ---- CONTRIBUTING.md
@@ -127,7 +129,7 @@ contact_links:
     url: https://github.com/metinduraktr-44/{NAME}/security/advisories/new
     about: Zafiyetleri private advisory ile bildir (issue açma).
   - name: İletişim / Contact
-    url: mailto:{EMAIL}
+    url: https://github.com/metinduraktr-44/{NAME}/issues/new/choose
     about: Genel sorular ve iş birliği.
 """))
 
@@ -161,7 +163,7 @@ if eco:
 # ---- FUNDING (yalnız sistem/OSS + --funding)
 if FUNDING:
     results.append(w_if_absent(os.path.join(gh, "FUNDING.yml"),
-                               f"github: [metinduraktr-44]\ncustom: [\"mailto:{EMAIL}\"]\n"))
+                               "github: [metinduraktr-44]\n"))
 
 for r in results:
     print(" ", r)
