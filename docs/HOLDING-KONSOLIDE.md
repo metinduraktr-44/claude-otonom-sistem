@@ -1,5 +1,5 @@
 # HOLDING KONSOLİDE RAPOR — metinduraktr-44 Portföyü
-> Üretim: 2026-12-24T07:09:49Z · Kaynak: data/holding.json · Mod: CANLI (API)
+> Üretim: 2026-12-25T07:09:33Z · Kaynak: data/holding.json · Mod: CANLI (API)
 
 ## Kurul
 | Rol | Görev |
@@ -14,8 +14,8 @@
 ## İş Birimleri
 | Birim | Repo | Segment | Alan | Gelir | Son commit | Açık issue |
 |---|---|---|---|---|---|---|
-| Holding HQ / OS | claude-otonom-sistem | os | Ortak standart, gözetim, jeneratörler | — | 2026-12-24 | 5 |
-| AdOps Agency | adops-agents | agency | Performans pazarlama & programatik | ✓ | 2026-12-24 | 603 |
+| Holding HQ / OS | claude-otonom-sistem | os | Ortak standart, gözetim, jeneratörler | — | 2026-12-25 | 5 |
+| AdOps Agency | adops-agents | agency | Performans pazarlama & programatik | ✓ | 2026-12-25 | 603 |
 | Tahmin Uzmanı | a-agency-tahmin-uzman- | agency | Spor/finans/danışmanlık forecast | ✓ | — | — |
 | Performer | performer-growth-hub | agency | Uygulama büyüme / app growth | ✓ | — | — |
 | Movéa (M-AIOS) | or-na.com | brand | Premium medikal scrubs DTC | ✓ | — | — |
