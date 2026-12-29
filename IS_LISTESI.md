@@ -1,6 +1,6 @@
 # IS_LISTESI — Holding Ajans
 > 2026-08-04T08:44:30Z · sahip: Group COO · kaynak: MASTER V2 FAZ3
-> Son koşum damgası: 2026-12-28T06:22:58Z
+> Son koşum damgası: 2026-12-29T06:16:13Z
 
 ## P0 (bugün)
 - [x] FAZ 0 üç üretici doğrula
