@@ -1002,3 +1002,4 @@
 - Ran read->distill->produce->validate->stamp. Generation: off.
 
 - [2027-01-01T06:07:54Z] aylik-kurul: iskelet üretildi (uretim/toplantilar/2027-01-01-aylik-kurul.md); K4 Cowork oturumu taslağı doldurur.
+- [2027-01-01T06:16:50Z] daily-agency: iskelet üretildi (uretim/gunluk/2027-01-01-ENG-APP.md); K4 Cowork oturumu taslağı doldurur.
