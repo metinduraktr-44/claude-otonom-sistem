@@ -461,3 +461,4 @@
 {"ts_start": "2026-12-30T06:15:47Z", "ts_end": "2026-12-30T06:15:47Z", "islem": "daily-agency", "departman": "INF-LOP", "cikti": "uretim/gunluk/2026-12-30-INF-LOP.md", "denetim": "RUN", "onceki_ogrenim_kullanildi": "evet (BILGI_TABANI.md okunur — K4 doldurur)"}
 {"ts_start":"2026-12-31T00:02:57Z","ts_end":"2026-12-31T00:02:57Z","islem":"nightly","denetim":"RUN"}
 {"ts_start": "2026-12-31T06:16:09Z", "ts_end": "2026-12-31T06:16:09Z", "islem": "daily-agency", "departman": "STR-INT", "cikti": "uretim/gunluk/2026-12-31-STR-INT.md", "denetim": "RUN", "onceki_ogrenim_kullanildi": "evet (BILGI_TABANI.md okunur — K4 doldurur)"}
+{"ts_start":"2027-01-01T00:03:16Z","ts_end":"2027-01-01T00:03:17Z","islem":"nightly","denetim":"RUN"}
