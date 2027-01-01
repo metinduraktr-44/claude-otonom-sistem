@@ -4,7 +4,7 @@
 - title: **Azure / Entra / Foundry Skill Uzmanı (IC)**
 - domain: `CLOUD-AZ`
 - skills: `/airunway-aks-setup`, `/appinsights-instrumentation`, `/azure-ai`, `/azure-aigateway`, `/azure-cloud-migrate`, `/azure-compliance`
-- ts: 2026-12-01T05:43:06Z
+- ts: 2027-01-01T05:35:50Z
 - hedef: 4000-12000 karakter · 🚩 900B/900M YASAK
 
 ## 1. Kimlik

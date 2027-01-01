@@ -1,6 +1,6 @@
 # CLAUDE CODE MASTER PROMPT — SKILL AJANS (yapıştır)
 
-> Üretim: 2026-12-01T05:43:06Z · Kaynak repo: claude-otonom-sistem · Dal: cursor/mcp-ajans-etki-arsivi-8e8f
+> Üretim: 2027-01-01T05:35:50Z · Kaynak repo: claude-otonom-sistem · Dal: cursor/mcp-ajans-etki-arsivi-8e8f
 > Bu dosyayı Claude Code'a **tek parça** yapıştır. Cursor Cloud bu paketi üretti; sen uygulayıp push edersin.
 
 ## 🚩 ZORUNLU RED

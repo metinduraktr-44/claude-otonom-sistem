@@ -4,7 +4,7 @@
 - title: **CockroachDB security/ops Skill Uzmanı (IC)**
 - domain: `SEC-CRDB`
 - skills: `/analyzing-range-distribution`, `/analyzing-schema-change-storage-risk`, `/auditing-table-statistics`, `/benchmarking-transaction-patterns`, `/cockroachdb-sql`, `/configuring-audit-logging`
-- ts: 2026-12-01T05:43:06Z
+- ts: 2027-01-01T05:35:50Z
 - hedef: 4000-12000 karakter · 🚩 900B/900M YASAK
 
 ## 1. Kimlik

@@ -1,5 +1,5 @@
 # Workflow — CockroachDB security/ops (`SEC-CRDB`)
-> 2026-12-01T05:43:06Z · skills=32
+> 2027-01-01T05:35:50Z · skills=32
 
 ## Amaç
 CockroachDB security/ops skill kümesini LLM ajans olarak 7×24 işlet.

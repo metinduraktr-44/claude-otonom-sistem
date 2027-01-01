@@ -4,7 +4,7 @@
 - title: **Apify / Firecrawl / Bright Data Skill Uzmanı (IC)**
 - domain: `WEB-APIFY`
 - skills: `/apify-actor-development`, `/apify-actorization`, `/apify-generate-output-schema`, `/apify-sdk-integration`, `/apify-ultimate-scraper`, `/bd-batch-scrape`
-- ts: 2026-12-01T05:43:06Z
+- ts: 2027-01-01T05:35:50Z
 - hedef: 4000-12000 karakter · 🚩 900B/900M YASAK
 
 ## 1. Kimlik

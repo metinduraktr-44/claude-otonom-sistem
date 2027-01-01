@@ -2,617 +2,617 @@
   "title": "Feature flags / Confidence Skill Uzmanı (IC)",
   "domain": "FEAT-CONF",
   "adet": 122,
-  "ts": "2026-12-01T05:43:06Z",
+  "ts": "2027-01-01T05:35:50Z",
   "items": [
     {
       "file": "strateji-01.md",
       "chars": 4103,
-      "sha256": "68316f936a84634d07f2cec4507d357b5e287b28afea13525208c7ef142e0e4a"
+      "sha256": "aa321f26142e89571275ab87e2628d65ef2b20fe9d09d2fa5804cfdbfe7119f7"
     },
     {
       "file": "strateji-02.md",
       "chars": 4103,
-      "sha256": "933747c60dc91f8f3e56b2057ba20840f90840584b0fdf23fe1a089a211ebad8"
+      "sha256": "9d0b926693c1ff8e27583f92fe3c1c6e76252f12e37eef233d89cfde2a4a693f"
     },
     {
       "file": "strateji-03.md",
       "chars": 4103,
-      "sha256": "bcc13376be71c3503c439c1a1c2281f26c72b25d213a66fca742b0970ab7afa0"
+      "sha256": "ee4473b9a7dd9744f2cb32726bf438f411530b78e8eba268d2e80209d8c97192"
     },
     {
       "file": "strateji-04.md",
       "chars": 4103,
-      "sha256": "22403f9d66dbe245207581464b386721ee327e4708c1d5c0dffaf3982876713e"
+      "sha256": "d66c73d5ef3312819a86c4d48ce61d2e81e1e9c06c369c07be5daad51aca4eb5"
     },
     {
       "file": "strateji-05.md",
       "chars": 4103,
-      "sha256": "7d7e1bb849d60d7d03671f1afb1d0d37f410c29e98bbb2cca98e2f7f9008945a"
+      "sha256": "7b24d2452dca5128aa016c94067aee9b6715b2fa4816a67ee232567d0ea0b66b"
     },
     {
       "file": "strateji-06.md",
       "chars": 4103,
-      "sha256": "eb12f036e4e9b51b2b23688abd7118122e6201f06ad3502d42d3861c0d9e34d2"
+      "sha256": "00f6612be3a7166318c47f1f65a85eb1f8ef4f5490f961f518725a9b493d45a1"
     },
     {
       "file": "strateji-07.md",
       "chars": 4103,
-      "sha256": "cdc190df51bf1a47836cc2253e281e0eedcffac942007d9ac8e3c6bde299561c"
+      "sha256": "04f6d7bec127aa5b499914cb155b3eab66dabb49e73d2733ce0d690b5efd10f6"
     },
     {
       "file": "strateji-08.md",
       "chars": 4103,
-      "sha256": "ed00d9d57624cd6b9f1927c912e74b3ab65a5c36e56fd89637c62572399e204f"
+      "sha256": "9d83a0763ab9215d2317bcdfacce938a2847f791dfbdca64ac13f67ab9a109c8"
     },
     {
       "file": "strateji-09.md",
       "chars": 4103,
-      "sha256": "afa7e412018b4336414dda1858bd4d68346d375d284f2030d44371579c98d0ba"
+      "sha256": "3d23148265ca29ed63d8e65d1d9de9bb10884a58a6b2d75d609e134a5f7c4e5d"
     },
     {
       "file": "strateji-10.md",
       "chars": 4103,
-      "sha256": "ffc8596e40cf7aa9634d3e691e6bdf66c0ba13d2b4e8a9087920b149730f818a"
+      "sha256": "c92c12aac908a7f726a23d499bd02001b9437d0b1df8984e40a153770c1faa36"
     },
     {
       "file": "strateji-11.md",
       "chars": 4103,
-      "sha256": "f3c598a45028f7e28533afed6b530ee8bb84d9cab726cd88933475d46450347f"
+      "sha256": "ab4b773e287da7e80c6a7296ff0eb660209c44b1f638e1d70662da2db4d74262"
     },
     {
       "file": "strateji-12.md",
       "chars": 4103,
-      "sha256": "1790ad029370fb03b8499936bfbaa1b3fdd22a95373ad3c0ea3f22ea76b27b9b"
+      "sha256": "884cb27aee52d5a600b0c138bc57ddd8a4f7e2b9ca64779a5ab6459a1868c688"
     },
     {
       "file": "strateji-13.md",
       "chars": 4103,
-      "sha256": "3df13a93e99226e5e1830362148e4b998c9d0629f14868c984a7c955f6bd0bc1"
+      "sha256": "2b76f6b000344ce8d680883f5b17f8df204d804bfcd9f2ae4f0751e4a775b92b"
     },
     {
       "file": "strateji-14.md",
       "chars": 4103,
-      "sha256": "1e82f3b95c7a17b1d93c3ada9d175b1eefbe358f9d8757bf0e9c3e1bf9ca4529"
+      "sha256": "4fc8d2e9eff5af43e6a48c59dc15452c85d5d82d519911425895c908b2dcc1f3"
     },
     {
       "file": "strateji-15.md",
       "chars": 4103,
-      "sha256": "d7131d13daf85b32769b49846569d85f24dac747046d38d6a84180fe78249473"
+      "sha256": "006de0427039c481d00973e47e3918ddba45c53dd5cbc26649223e80d2369920"
     },
     {
       "file": "strateji-16.md",
       "chars": 4103,
-      "sha256": "b913ced48f6e1b95770bb59e656c70a93a7dddff30e0809d093599360a49478e"
+      "sha256": "09f360fe812a1a7f01ea9b4cb8b9e8c61d9aeaf86898b48d4d2cfabdbd5f87e0"
     },
     {
       "file": "strateji-17.md",
       "chars": 4103,
-      "sha256": "752e3a011def2a167183801d15ba61e3c89ff84d040d31e12d1164169a5c7627"
+      "sha256": "8c959a8d255c09f4e8673c3ba2e043038278eddd38671e21d81c77ee8d0c0493"
     },
     {
       "file": "arastirma-01.md",
       "chars": 4023,
-      "sha256": "2c109785f12e2af95c384f8023f305b3f6b02e07b460647119fadafced79d873"
+      "sha256": "986f91fe3ee9c739d786565fee666faaf65846c19a0c71d7bf06452bf74609db"
     },
     {
       "file": "arastirma-02.md",
       "chars": 4023,
-      "sha256": "cd4e88046e58ab98c1fe682722d3099dce3b8fb4053aafae9216869c4b062c5d"
+      "sha256": "8b06f53da44a9add71c79589bba8e3eb7458457a7ca569bbf2645d1010b83775"
     },
     {
       "file": "arastirma-03.md",
       "chars": 4023,
-      "sha256": "1a1503e6bb18c3f1aec85449ae0ef53375152c5600d2792d950ed2ed1c39dfc6"
+      "sha256": "1415d421e0a375e2f0e267f428c1f57eac21098f57c60ad39ce9a57cc188a4e6"
     },
     {
       "file": "arastirma-04.md",
       "chars": 4023,
-      "sha256": "bfe0803340689d2c1ac89d8371848c58d7f2ae7559dc650d2c53af26a271877f"
+      "sha256": "9369879679c746e75d947b858139b51b5235e09f0b0eca697da8bca568319211"
     },
     {
       "file": "arastirma-05.md",
       "chars": 4023,
-      "sha256": "291c1fe4fd65c3567df61582abbe587f378062419ab0840ad3c3eadd4472a1b5"
+      "sha256": "690e653443177b8b58567e98b155c212884cb372373c645f00f00e322c3ad61b"
     },
     {
       "file": "arastirma-06.md",
       "chars": 4023,
-      "sha256": "640e83899d9b36af55725531920951316d8602b163daba2e5de4aeb483cc40e2"
+      "sha256": "c8cbdd14443bd43623de47c37b5f74609b90617c428e78d016976e43bf867b6e"
     },
     {
       "file": "arastirma-07.md",
       "chars": 4023,
-      "sha256": "f2032dc5d6646bf5195c091b3ae7e324ae64aac21b329d8cf0866f0739c88348"
+      "sha256": "ed51d4bb412e5b40a2eb4d7031d9137d9dc88e0d6a7231e54f3d8961db967af1"
     },
     {
       "file": "arastirma-08.md",
       "chars": 4023,
-      "sha256": "afc28f4b265908acb812609222dc702762ed3278a2bbda09f3c2e9cf50c1f068"
+      "sha256": "51ae1eb89600ce71f35fd6d593a053743f46cfa6024995eea2ad91aea04ed604"
     },
     {
       "file": "arastirma-09.md",
       "chars": 4023,
-      "sha256": "a3b3d15ac278f446fc6739d05405c09419654719bbd02274c09bbc9a275f38cb"
+      "sha256": "1cbfed04e3edf6461235db83fe854d9e64dfd5d41c2774a1ecb89663d82740b2"
     },
     {
       "file": "arastirma-10.md",
       "chars": 4023,
-      "sha256": "a0d19166df9c716fffc5a59246e9581af190423d4343585290cbefb82eadce66"
+      "sha256": "af6143b88f23036b1a52ebec79b3394d35340cb8fc577e85dcb95e2da117a2f5"
     },
     {
       "file": "arastirma-11.md",
       "chars": 4023,
-      "sha256": "0659c91375ef5bc65e85516728d47ab2335cc4c1353fa6f86571441c11d8c32d"
+      "sha256": "b7a72f309be14876c1e2c83716c69cfbbd7f1dff826000fe2a21a76e9ab5edac"
     },
     {
       "file": "arastirma-12.md",
       "chars": 4023,
-      "sha256": "ae67190bb3fcc6c11964bfcc74ef5aebd9d1c8f0f2323e4e41e1d4c9b6ade494"
+      "sha256": "6776226eb1e442e89177ac879bbfa8864dccea3597d1a884ded649e42ac553a2"
     },
     {
       "file": "arastirma-13.md",
       "chars": 4023,
-      "sha256": "772bc6a269d1f23fef09439fcc064d2d29131f4c5b912025251b497893a400a3"
+      "sha256": "39d8eaf0e55109a43e6c2f4759522dbeba8daa097e59e846b550c723961a6036"
     },
     {
       "file": "arastirma-14.md",
       "chars": 4023,
-      "sha256": "3c3f9e4ab052adad19932f573aa39fe0483540bf3a1c8d08cfd89e9787c10dd4"
+      "sha256": "27ac6534ca4fb9eb2d2d7949ae7a378e4b894b293ca0cbb553113a0e4ad4b7db"
     },
     {
       "file": "arastirma-15.md",
       "chars": 4023,
-      "sha256": "6b20b7209d7d2059f679a0b51c21240077b7af6365992a5e2681906447c9d7c6"
+      "sha256": "48739106db0cc7c8065f71d184cad15a5884add8782c1d8716352d5be167b512"
     },
     {
       "file": "arastirma-16.md",
       "chars": 4023,
-      "sha256": "76b629e3ec912aba074a5647fb19ab89b0cf2977ec87e59ef061f102df983ddd"
+      "sha256": "d6019efabb1600be96ffecd16d8a09932f40b88ac15027f651b6d30fe085f348"
     },
     {
       "file": "arastirma-17.md",
       "chars": 4023,
-      "sha256": "196a2e531d60638e7aaa183a3c67716758598a78f77318c058e910e2035862a4"
+      "sha256": "88642a309b89fc9eeaf4bedd1dc2f33df4633f4e9e43702b462abe7e0b512ee4"
     },
     {
       "file": "uretim-01.md",
       "chars": 4055,
-      "sha256": "8bd9f25d653b8fbef8f82e460032efc86887d06d390be8be6c44ad21eadc8795"
+      "sha256": "16d767b82e17cfdb97c4e2dac8bcd64a554f3ba43a0744a79267b1a9e5dd9b11"
     },
     {
       "file": "uretim-02.md",
       "chars": 4055,
-      "sha256": "16e7f89345f25ae8816c8628f4b95d8cd142cf6e6fdba6687b2b3f4448a7f552"
+      "sha256": "1437347aa9a815468d28832be6714afda42d19926b84543c50545650f220ca5b"
     },
     {
       "file": "uretim-03.md",
       "chars": 4055,
-      "sha256": "ee379598e638e3d600e5513b3a5d8d82b69cb2aba6e7a2498b653e47c6872086"
+      "sha256": "8ad27941594f245390d570f0634f0c244861ad4f191ed954aad81d031ef8835c"
     },
     {
       "file": "uretim-04.md",
       "chars": 4055,
-      "sha256": "8121452f912cee7ab23291c773383623e630a056a3e69e911ebaf2b43e5f4263"
+      "sha256": "a14105b29755d0bea82577e60b1768e569f1b6a5fe4b999201cb5d9be4360a56"
     },
     {
       "file": "uretim-05.md",
       "chars": 4055,
-      "sha256": "ad56b40e55dc7e926628e5c0c1b6d77b69f64db720738266e4d83df791f9bc8d"
+      "sha256": "003be68b3bca9f4e56429ab1115f1e840f2ad3fea7447126e535b278cab54344"
     },
     {
       "file": "uretim-06.md",
       "chars": 4055,
-      "sha256": "e32afa445354d7cd044df3ee2c18757f3fbadd550bea76ce873077cccb42978e"
+      "sha256": "d762f5277e077ce28a5d4b6c0211d0c2bca32c095f343747814e983d210ccff1"
     },
     {
       "file": "uretim-07.md",
       "chars": 4055,
-      "sha256": "f960b2836e9b2dc1a1f31e9d637849acf181e43a63ff0ad031eaff6fb4a27a81"
+      "sha256": "93a4732d353359c5064d4b710ab36f1219e8fe2c2de98ed5b52011d57e6b6540"
     },
     {
       "file": "uretim-08.md",
       "chars": 4055,
-      "sha256": "b56be048eeb4c01931f962a26e94f40d24444d38802b2812f3cbcd090a26eb42"
+      "sha256": "0d6e70a7f45c2066039ca4a611ff83234c58fa276421c11b4a3b471371dc62db"
     },
     {
       "file": "uretim-09.md",
       "chars": 4055,
-      "sha256": "51ecd4abafab0c7d3eef2687f662204319ee45196d358ef2096efe54a5730f57"
+      "sha256": "bef96b97ee252f3772b3093bb25188289da3214ca6051d6b5934eb3da18ec9a7"
     },
     {
       "file": "uretim-10.md",
       "chars": 4055,
-      "sha256": "ba5de357d2a5a1431d6d45dedb59e969a5a867dcfd11fcf2467e3ef76acdd344"
+      "sha256": "da5c187bd8d582237b98f6963dded7a8e06e368699b3dda5aa0bf390c03690cc"
     },
     {
       "file": "uretim-11.md",
       "chars": 4055,
-      "sha256": "c897183ad59587f411c061a9d463fbdf29ab20c2218f4e30fae8b134236e2cbd"
+      "sha256": "574a74baa3770578d157fa882cfe92e20043b472138123b7d49e00564bc49c1f"
     },
     {
       "file": "uretim-12.md",
       "chars": 4055,
-      "sha256": "82e5765605f37b3ae8bfec43a01b78c80c48cf1af6e143cbf683fc749afdac10"
+      "sha256": "b40ca0634cf70861bcb7803f89f4dc26450de12ea2b7ffca91477f68219a7921"
     },
     {
       "file": "uretim-13.md",
       "chars": 4055,
-      "sha256": "d98a1528d12f2294ff1fe3af8535fa5479c39369f1eeea1401c1cd06e592a146"
+      "sha256": "d91b353c634eefd9941dcf6e4508fa1615cf74226ce2c592a00b0c84ed9d6535"
     },
     {
       "file": "uretim-14.md",
       "chars": 4055,
-      "sha256": "c05e816687b7d4bda9a11b2359104b6830defe6f552b019ebdaafd458c47d7db"
+      "sha256": "5af4901f2029599c9d8d7701dedd883906377f7882eb885f8febfe1dad7852b2"
     },
     {
       "file": "uretim-15.md",
       "chars": 4055,
-      "sha256": "158b0193bd3cb51be8d6712bbcefb1b68e30773acb9731d9d6f543ff09c90c60"
+      "sha256": "0a7a117279e6368752fa34c5b1aee41827891eb5408ec9fcb63ef4db64e388b0"
     },
     {
       "file": "uretim-16.md",
       "chars": 4055,
-      "sha256": "5eda5f21e0e04eff50af18ea02a54e5d688b1c3d8dfa421e0da6af1412d7bdac"
+      "sha256": "c2de0ac437ef3fdb9a28a6368b8e5ced65f961e62c717d4999557aed46892124"
     },
     {
       "file": "uretim-17.md",
       "chars": 4055,
-      "sha256": "df66e5982d9d51dcd433d6c81b63b590d9eee936741fa54b59a204fbe2afb0b7"
+      "sha256": "dd972e0982c5154014d3c0df133524ba2d167f4ae7dd7f46cc7e974e1abaa763"
     },
     {
       "file": "denetim-01.md",
       "chars": 4085,
-      "sha256": "683187489cbf04a169676a3c933df223ffe121950bdbdacc565a5dfc88f66b73"
+      "sha256": "9b9c79fbf38e6e3da69bd45667b4b669ff5e6dfa32cf66fb63ad638df3f2f442"
     },
     {
       "file": "denetim-02.md",
       "chars": 4085,
-      "sha256": "f03ff17fa9e65b24a35739516344b0deabac5bf8c956ccfaac90d5fa83be217f"
+      "sha256": "a3008a1775eab69cb5fe723c9ba26ff8e1693753c6e9a65e5f235de99d8d4c54"
     },
     {
       "file": "denetim-03.md",
       "chars": 4085,
-      "sha256": "e394eabcad08af13ad9792857433f8ede4bab5eac2d0b31bb52257a7b6499f62"
+      "sha256": "5afb549c34262dd518b487158e94fbedd0fdc7ca5668f517ffb50f74080e2e94"
     },
     {
       "file": "denetim-04.md",
       "chars": 4085,
-      "sha256": "b3b82301c573d6eaf21beb31cde300b24013cef4f622061491e0a96be19f6986"
+      "sha256": "3e4e69fcd4133fa6446423e048609434dadc0495860642742f792cbd867cef9b"
     },
     {
       "file": "denetim-05.md",
       "chars": 4085,
-      "sha256": "8ec9480e7bb4cd60b9070dd6bfd8134a271b0dca6a2eb70846a5d6158c880e0c"
+      "sha256": "a0533131c650cff318b38e65a38d4e092dae3afc46602ed440a034af41206d21"
     },
     {
       "file": "denetim-06.md",
       "chars": 4085,
-      "sha256": "edaf0c4b6a6664ec6125cd7699fb963349f75891a1c015841e90f6881b0abb92"
+      "sha256": "5cd480e906eaf01764b1ac76f7998d506ba72d924485ce3e26493cad43d0f5a4"
     },
     {
       "file": "denetim-07.md",
       "chars": 4085,
-      "sha256": "9b260d110b394615a74c43d486199fa8dd064ba4ca14d31042c9946e1dcd1e68"
+      "sha256": "e4bab4f63c1e5aa9ccfbc2387d578f00567860e928debfbd81961329bd16fb1b"
     },
     {
       "file": "denetim-08.md",
       "chars": 4085,
-      "sha256": "21de25f8374d56411cedc0a3cc5654c6da8a2c4169bb9d2b11e113b2606f6098"
+      "sha256": "8ac26dd499ced420cfe39cd09db6ff8625b748c70927e36d5a504f97bb5646f5"
     },
     {
       "file": "denetim-09.md",
       "chars": 4085,
-      "sha256": "091f06e790d243b7fbf0b3357f012d1f1ce4bfe86a182da42e058d2fbbd0af06"
+      "sha256": "5da03fa2cdb1fb40ddc7a7e6e18c84f4214c6cb99adc9b1802afe0f104964cd6"
     },
     {
       "file": "denetim-10.md",
       "chars": 4085,
-      "sha256": "a0294ca8a86e672765efbe707ed30f830f0eacba1e89c706d1f7ba25049f7d4c"
+      "sha256": "5812ff3eee65d78b01bc53c2cd99117f711c18b40570f4c455cef969e1ac99e8"
     },
     {
       "file": "denetim-11.md",
       "chars": 4085,
-      "sha256": "0c111dc753b15621d8b614565251fd9339bedac770d460a5c9607504b5b07911"
+      "sha256": "fc9ccd51e34c8f4eac63a1611c9495e8a9607394d03f9f9fa9c960bb15bb7ca6"
     },
     {
       "file": "denetim-12.md",
       "chars": 4085,
-      "sha256": "5deeccb94f373805842c53679f915114adab5ac06967dc29fc603878c2f967b0"
+      "sha256": "9dc520abcbd9db6a503768d2c50ad0a6b7d4226dd69cb06066cc09b5d06fcead"
     },
     {
       "file": "denetim-13.md",
       "chars": 4085,
-      "sha256": "8723b6212dfc1a6371e740ab3d28a6bb84e46fe3b5c38886f02990b59eafdb3f"
+      "sha256": "5898dc0b01fa2ea9830b0ef058aefec70c9c889a6cfc200a14ab567f93671e1f"
     },
     {
       "file": "denetim-14.md",
       "chars": 4085,
-      "sha256": "b7841946a0ab59c82b775ec274781fa460142bc60a9e18d87a3246ca2c031367"
+      "sha256": "1fc302f06852e9d0bb93a50cc4d520bf7482ea4c264751fe8fa695efcee25fe4"
     },
     {
       "file": "denetim-15.md",
       "chars": 4085,
-      "sha256": "b2559a182b4c29967b28423a7803bd4d903e5b73fe5f5e06132ff9f9a50710d4"
+      "sha256": "cb2f620b278bc3cef679be0eca37cc974ef2841328888dcad21b86f4d8f5a644"
     },
     {
       "file": "denetim-16.md",
       "chars": 4085,
-      "sha256": "3e8ee8ecd9eac82aa9aeede248ba440fcdff2d0ed5145bec19d3f3824fba7dc6"
+      "sha256": "a277856b65dc34169ea976acc7166f2e00dc41422b851c6e41ccbd383b071b7c"
     },
     {
       "file": "denetim-17.md",
       "chars": 4085,
-      "sha256": "88026c2c3e0ab4f84c6d228732d71c4877f5be9f34b78cb8a4378daffc1e48ed"
+      "sha256": "0949f862928a31b4f0bd7ccad371932a4a5d867b3807b7a8d79c101fc64b0af0"
     },
     {
       "file": "operasyon-01.md",
       "chars": 4017,
-      "sha256": "9aa586590b1355ba19f3f703043d8849f1969f36e15a19c4c8bfe123ed182b85"
+      "sha256": "3e9cfd3abe59b35a6a8b1cd35cdbe3a3ddd52da4f81e6b3f035b3afd1d66e0e8"
     },
     {
       "file": "operasyon-02.md",
       "chars": 4017,
-      "sha256": "999b22f031118f2ace7327cae3719d2a4a73de50aa2052c498d0e2bd77d534b9"
+      "sha256": "584111461fbb57ab893d1456f2073988008586a81498ef1987aee87a53651966"
     },
     {
       "file": "operasyon-03.md",
       "chars": 4017,
-      "sha256": "43457f3e40760b39259dffc1bb1b682c8d2a35e6a861aed53e14fedc2260354f"
+      "sha256": "ef50cdabf152d6253d48cdcfab598c5be118586df37629b93d9a015df23f4ac7"
     },
     {
       "file": "operasyon-04.md",
       "chars": 4017,
-      "sha256": "4c9243944b5a82df81db0404475c0e601919fef3693e8e9337f92e3e96390c98"
+      "sha256": "59fdd3275b6d3e39ef92028d8aa0a1c287ab3d1d63b384cc42f4e100e097b04c"
     },
     {
       "file": "operasyon-05.md",
       "chars": 4017,
-      "sha256": "8c450c98a58450ef9b2355ccf93bf89be783fc12611444420568ccb0d341cc62"
+      "sha256": "524907179e6a5b4e0997ff0e67ed639a972ee9cebeb6198cb5807720fa00fe93"
     },
     {
       "file": "operasyon-06.md",
       "chars": 4017,
-      "sha256": "dcaba0a9261b0e01c2741dc03c7f73820e5ff2a46b8ba20e346786ace15c1942"
+      "sha256": "ff33f2894c012ada9ad6f24a738673db4a4228f271076b3096f616dc2802e845"
     },
     {
       "file": "operasyon-07.md",
       "chars": 4017,
-      "sha256": "f58e0c9f2b9e85d218001a39fd7b22783ebd035efe20c2838aea1ba26afddca5"
+      "sha256": "2f439159405fc595916d41172a7401c857a31f8aa481a1093799c2690dfbe7b1"
     },
     {
       "file": "operasyon-08.md",
       "chars": 4017,
-      "sha256": "188e316caf17ec4a601edf8b1bb7b1b905049d27c71b3b86c6fb7b9850cdda1e"
+      "sha256": "495dbaf3db5a81dbc0c7c7869d6cd003dfb2a0003b753bcd41ca69b548ccfa01"
     },
     {
       "file": "operasyon-09.md",
       "chars": 4017,
-      "sha256": "a8c34111f76fab58f9d70beafe7b3e1b33f551735bf4e50180ba547aa09f90ab"
+      "sha256": "6503055cd17542b1fbb6f7e8519fc09c7b59023a5143f54a24bd53dfcfd2c640"
     },
     {
       "file": "operasyon-10.md",
       "chars": 4017,
-      "sha256": "62cc3bc5e9a85a8c1c43837c520fa3379dfae3ce7dc26362f518a21b46efe919"
+      "sha256": "66dc31c3433943a8b9f3fe12b7dfacf9144b9d5fbb4a16caf6c8945a8d68ee41"
     },
     {
       "file": "operasyon-11.md",
       "chars": 4017,
-      "sha256": "3e2d4259b30788db1bc321a1e0559e2712f192456a0237b4c0853fa88ebaec00"
+      "sha256": "641741b2f8070fc4e6de2ec5ae1668ef260b13b00e71d66992c9d2ec4d80e01f"
     },
     {
       "file": "operasyon-12.md",
       "chars": 4017,
-      "sha256": "7335d8060fc1d46521659986b104bb86b78104b416f29fc2c533345a72d20d07"
+      "sha256": "2a5fe03bd431aada38a24adb471fd9137d75e2fb5b58564c35a432d4e8a820ce"
     },
     {
       "file": "operasyon-13.md",
       "chars": 4017,
-      "sha256": "b2f3c2379b0c03d9d90d55130c0037a03f357035694730c5f991620e1d9dbcaf"
+      "sha256": "f469f14ba332a8c1c82f5a86d68a2f69c0cdb8ee10773d9d99fdfed75d0e2344"
     },
     {
       "file": "operasyon-14.md",
       "chars": 4017,
-      "sha256": "f52cfbe3450a54991e428a68b00f86f8a3728fc10f1ea7a1b216e0181c0c5985"
+      "sha256": "198b48972688f9dc03d8ab655675b36d0e0559bee64a6205e0451f53c6bc1849"
     },
     {
       "file": "operasyon-15.md",
       "chars": 4017,
-      "sha256": "34b7f21874106791a3279dd7773b2e2e44b0509eec01ded49c2ef8a053cce639"
+      "sha256": "35442e8f643dff550acfc162153a9e04bfb2e739465df0d1bc43bea751695383"
     },
     {
       "file": "operasyon-16.md",
       "chars": 4017,
-      "sha256": "d9ce06af1b2b551c2a5e2b810d037bf8787965c35ab4a1bb93d8fc5feff99548"
+      "sha256": "c1a1be7c91e9bb65283ab7b2bcb07fc74b9e9dabf1d603438b0560219271b3f7"
     },
     {
       "file": "operasyon-17.md",
       "chars": 4017,
-      "sha256": "758b6083f4227000a81414083c883b2303b3d2175c3c29c4c0ab2f2b5420eac5"
+      "sha256": "cffaea75155e7a6387b98b9c2868ec3ec842e966e21057dd217cb00c7b9a26cc"
     },
     {
       "file": "gelir-01.md",
       "chars": 4031,
-      "sha256": "481f3d5e5664f36d6b777db216deb6e75c7b52c05aa09cf6008f4dca8a318022"
+      "sha256": "29d38eff11ef8e59481fa30fa5cfc02508e48d0bceb669f67fe4bfce1feb61b3"
     },
     {
       "file": "gelir-02.md",
       "chars": 4031,
-      "sha256": "31f7d3f8d520b13887f2bdd5e8e5ea8f78f72b1b3d78c6d4bffe7c29fe52f041"
+      "sha256": "4199972e1f28a80e2e93d0e2efcdcfd5ff12189bb5e730b3f035eb3877d9e2b4"
     },
     {
       "file": "gelir-03.md",
       "chars": 4031,
-      "sha256": "b0d877f827ba01366581b8e35d9eebbfb41f92269d007c220218f6aa27a4db81"
+      "sha256": "9e593661825e699e57493747c6027da7137defad1a3b2b0479996b739d320590"
     },
     {
       "file": "gelir-04.md",
       "chars": 4031,
-      "sha256": "d2ddd07d101ad2645a70d8e602507c25836ffe9280e31108d23853aef3083abc"
+      "sha256": "638299e1d512c3da27ed73ba27dda903cb2c5c35a4c9b2f542650e2a51f7289d"
     },
     {
       "file": "gelir-05.md",
       "chars": 4031,
-      "sha256": "58e255f67cb96e97d04dfb1fe4ab42e467df5b585c993c913c35d972b8ebe3a8"
+      "sha256": "b591d3364f806ac7c7465840311b457ece2fa730ec2e2afb2dbee593fc8b14e9"
     },
     {
       "file": "gelir-06.md",
       "chars": 4031,
-      "sha256": "8a7b80719959054cb175bd75e0b61730415301789f52cae56ce60ae8f9550ab6"
+      "sha256": "6ccc5e4d8f37d31f01fa8b85bbc853e709198ea2b31a96d4adf14339e7e75890"
     },
     {
       "file": "gelir-07.md",
       "chars": 4031,
-      "sha256": "fb798d57a76b8396669ec25373f0bc1b876ea2f533d43aebb931ac7b058d430d"
+      "sha256": "3cc2e800cc7ef5c738ae9d0eaae00d1f6d2b91916f46e53bf76f0be985178934"
     },
     {
       "file": "gelir-08.md",
       "chars": 4031,
-      "sha256": "bfee9e80c72867cdd1ca363ee83ef05d00dadc135aa0de5ec7f99b783d9144e2"
+      "sha256": "34c54aa6b8fb159400e0160bad9807917c2e589246526b34e1c1079540a1db86"
     },
     {
       "file": "gelir-09.md",
       "chars": 4031,
-      "sha256": "8b9ff47643fbae65f8aa3712a8ab483347769a0a6d1cb64d51c1941d80b2360e"
+      "sha256": "a614c1c184431492e9047549f0cf8aeba4cd201a824712b9d9e090c8974fa389"
     },
     {
       "file": "gelir-10.md",
       "chars": 4031,
-      "sha256": "4d322f28bb92ca4f485ec19afb79028dd09124b3f087ec6501ed931fa8785e6e"
+      "sha256": "baddc1eee96fb49835414a707c8d69ffae286ed9e640bec24e281c32dfeb522a"
     },
     {
       "file": "gelir-11.md",
       "chars": 4031,
-      "sha256": "cbe6efc10235b07e8191107a3d7f1a921017626511620e899cb77d2cbdbd9571"
+      "sha256": "1d1d84d5827bca89cbc5af494bf31af6080dca975823e7679c772e0a86bf0fc6"
     },
     {
       "file": "gelir-12.md",
       "chars": 4031,
-      "sha256": "201ca9aba43b3143e08efeacb91ff5eb026b120bea0e54b60c9d8b8b69fe02f3"
+      "sha256": "38e14c0d903a22fcc1efa5ea8af6ff70ce25ddddfec17c741a564f0862423ed5"
     },
     {
       "file": "gelir-13.md",
       "chars": 4031,
-      "sha256": "68d9a7d9a5243f3e5c37e8cdd7a302afc010e6e1852b4d7d3e185c75c830342a"
+      "sha256": "b2ebc714d4aea1528d9d9c7c46e6fd742efc5301adde817aa426a22ebdd33fc4"
     },
     {
       "file": "gelir-14.md",
       "chars": 4031,
-      "sha256": "77043b5458292fbcec1f4bb546d8cecc8d50d034807160dd34112b4cee34a924"
+      "sha256": "4917d149f49c511009129b074d74674643f67df4589013e17a1480a4b793ab47"
     },
     {
       "file": "gelir-15.md",
       "chars": 4031,
-      "sha256": "0250e66853fc964b703a94f0594cfb511b515e68365a20db3dfff8b7363975c9"
+      "sha256": "0d770bfd172349cf020234fc0487d6fb1e024b9d0f1b07aed4fd1e50d1a837bc"
     },
     {
       "file": "gelir-16.md",
       "chars": 4031,
-      "sha256": "4d19974de5f3068a9cec3357c6ee39bac8b951f74e2296f1ae16a679f0888217"
+      "sha256": "5fea76f506972863b66b9fb2422ebdaceb8cfb7c9bddbb53cd9c36f2203ba2a3"
     },
     {
       "file": "gelir-17.md",
       "chars": 4031,
-      "sha256": "be108b60997b9b01910c4717c2993b7befbf4f29f1c65dcc67bc31310f520f1f"
+      "sha256": "bdf45976d42a9eb86bdd50fc0483c166ea3d7cd463471e59bf668ef194c52e0e"
     },
     {
       "file": "iletisim-01.md",
       "chars": 4103,
-      "sha256": "334377ed73e9220a5faf422e52a2d2c0bd5b719224d1e7bf602d23aa7d4bbaf0"
+      "sha256": "4bece681564556e34762010c3d7e53546899f9922e09d4c545d113ebbc55a7c1"
     },
     {
       "file": "iletisim-02.md",
       "chars": 4103,
-      "sha256": "9b6c6ff693a72d590d0a78d54ea9ea2834bc6f5e93f60f20dee4741c487cb8f0"
+      "sha256": "973127aec1f8bd056a0b233fea05ce30c62b9da2f4fbe961878a53da93c8dfca"
     },
     {
       "file": "iletisim-03.md",
       "chars": 4103,
-      "sha256": "0ec9fe29256abbda645da77cb8abff91699c289913423856455ae48b8b37d974"
+      "sha256": "512b631131e89bddff834c5ceaed5f53b4eb7ccecee58959263ccd3d8f75b2f8"
     },
     {
       "file": "iletisim-04.md",
       "chars": 4103,
-      "sha256": "d17086fd3d9c95896973a3774155e2b2ecbc22239a8d16d37098e4542892cff6"
+      "sha256": "104b30787ce0dab9f351bd6b6667e44c3a84a1d40e4139f00297c46f2da2fdd4"
     },
     {
       "file": "iletisim-05.md",
       "chars": 4103,
-      "sha256": "6e26258d9c8eed937ad153442f9419bf9197bcc5c8564d20980b20ca1a7bd36a"
+      "sha256": "1e97e27f66625bc7b94c3a61a394866f15bdf822d5e38baed0c35d0cee0baac4"
     },
     {
       "file": "iletisim-06.md",
       "chars": 4103,
-      "sha256": "f6de0fb57aad9e84c1416fc2ee94eeee218c57f7bf40d123dc2243b8d20255b8"
+      "sha256": "9c21abb772b688783cf8b7ba0926767075b2d0b0020c35490f675ee8661e7937"
     },
     {
       "file": "iletisim-07.md",
       "chars": 4103,
-      "sha256": "8ea6689381a9ae5e122b5fb82d8369f5db77c171b132267dd9875c018b1f6aee"
+      "sha256": "e5ec96e0fe54066192c185673cbfa1dd8b5bac389c3412ae7f42e4ad3d2c8d75"
     },
     {
       "file": "iletisim-08.md",
       "chars": 4103,
-      "sha256": "9af0e912b7acf1efe6ac1a9817f3d734086eeb4c03f4db1cb82df0defd94d6c4"
+      "sha256": "3cf08240feb13b3d19fa3e0e8cd0ab492eb705867cc6a844569d0d90dfee2890"
     },
     {
       "file": "iletisim-09.md",
       "chars": 4103,
-      "sha256": "d9fc07e5b6fcf3d8a0bec19bfea07b7ab2ea9ed49fef7a65cf7980c5d42184f7"
+      "sha256": "0d030f2e99b2b9bbb896ef224b68bede0cfae89e49eec5e28f091b29a54fb4c8"
     },
     {
       "file": "iletisim-10.md",
       "chars": 4103,
-      "sha256": "fd122344b4d0de2bf7eaad6eb30a2463b71d123079c2958cb4be34571daa5479"
+      "sha256": "e992e15390c430539662ba75833a46ecfe632c88c966ed669e4e7ed46a648b18"
     },
     {
       "file": "iletisim-11.md",
       "chars": 4103,
-      "sha256": "89c73280e56eba4609129103a203d17a4de3c14eddbbd6c7528dd6fc8777318a"
+      "sha256": "21268f9b2eda92d7a8faaa1a189550bab317d87fdba9c960e61b55a70545e4d0"
     },
     {
       "file": "iletisim-12.md",
       "chars": 4103,
-      "sha256": "d658fb85becadf0b65b3f2f34992eb2edd22826589577be9f6ede720bce68a36"
+      "sha256": "2d03d158b211f0eaefc5f9c0b4a9bb5f1f7ede4089ffefa085afbadb54734f69"
     },
     {
       "file": "iletisim-13.md",
       "chars": 4103,
-      "sha256": "508378f36bcfedda0bdeb3334ecd38e4298a35f948a59499d999a3025b5dfd86"
+      "sha256": "ce6f850a9d1bae33ad03da24e9be78135ece03bd7cdb825bffc4d8871363867a"
     },
     {
       "file": "iletisim-14.md",
       "chars": 4103,
-      "sha256": "be10c113c6668c11a662b66dec00e4eb054986a42067f969b4be6662d0cd61a1"
+      "sha256": "4c007f5134c56bab6c9d90e0998981953efa44b222536e2e9d9e78ff25226fb8"
     },
     {
       "file": "iletisim-15.md",
       "chars": 4103,
-      "sha256": "09f9f1e6208b942b54f75a46c79558363ab406356c304f9a00564dac08e1fbe7"
+      "sha256": "0797e53c2d42bae94ac10f521f223852acb628f611b8edd8652ab71e1c5a5be7"
     },
     {
       "file": "iletisim-16.md",
       "chars": 4103,
-      "sha256": "f8dd7f71784433e57adf63d8267e239d561135c4549b4fe0ab617b38d8587ec2"
+      "sha256": "d3cf665bfeb503f100c735ff18b45e6dfb3b06e6c3c3213a680d7b9a563f005c"
     },
     {
       "file": "iletisim-17.md",
       "chars": 4103,
-      "sha256": "9e2a3a8229270b31602eefb67770554caaaf336beb27eed64872aa2bf50f2dc3"
+      "sha256": "00c458018ea06bcca9afb6e9df1c972f48502a88fc803fb4260ca98d14cb1cfc"
     },
     {
       "file": "ozel-01.md",
       "chars": 4100,
-      "sha256": "7e64876cbc03af4acdadbad79b1466d4441977cd33ae05948470c66c69074f71"
+      "sha256": "d8156bbc18f58711de6136de166baf382534e240a9bb9cd11ed8b6fde79cc3fd"
     },
     {
       "file": "ozel-02.md",
       "chars": 4100,
-      "sha256": "9a22a8805dd42247e331f47a443846531b141d96e0d67fc5f1a3b9dd52b5a137"
+      "sha256": "cbda3366e22880c3fdc3c9253adcd5bbe6c7a542d791521e15f36db713c32b4c"
     },
     {
       "file": "ozel-03.md",
       "chars": 4072,
-      "sha256": "c01d3b5e47e8b53f444098d59943f51d013346697ec0b55db92c2e71ec7f3b40"
+      "sha256": "99b02c334f78d8010d23113739b2c25f0846c1b3c6a2d6969ae0ace986a10cb1"
     }
   ]
 }

@@ -1,5 +1,5 @@
 # Workflow — Cursor meta skills (`META-CURSOR`)
-> 2026-12-01T05:43:06Z · skills=17
+> 2027-01-01T05:35:50Z · skills=17
 
 ## Amaç
 Cursor meta skills skill kümesini LLM ajans olarak 7×24 işlet.

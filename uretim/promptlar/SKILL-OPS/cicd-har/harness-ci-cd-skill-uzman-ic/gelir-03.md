@@ -4,7 +4,7 @@
 - title: **Harness CI/CD Skill Uzmanı (IC)**
 - domain: `CICD-HAR`
 - skills: `/analyze-costs`, `/audit-report`, `/create-agent`, `/create-agent-template`, `/create-connector`, `/create-environment`
-- ts: 2026-12-01T05:43:06Z
+- ts: 2027-01-01T05:35:50Z
 - hedef: 4000-12000 karakter · 🚩 900B/900M YASAK
 
 ## 1. Kimlik

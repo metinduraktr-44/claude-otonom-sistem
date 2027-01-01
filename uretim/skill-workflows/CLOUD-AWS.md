@@ -1,5 +1,5 @@
 # Workflow — AWS serverless (`CLOUD-AWS`)
-> 2026-12-01T05:43:06Z · skills=16
+> 2027-01-01T05:35:50Z · skills=16
 
 ## Amaç
 AWS serverless skill kümesini LLM ajans olarak 7×24 işlet.

@@ -1,5 +1,5 @@
 # Workflow — Harness CI/CD (`CICD-HAR`)
-> 2026-12-01T05:43:06Z · skills=28
+> 2027-01-01T05:35:50Z · skills=28
 
 ## Amaç
 Harness CI/CD skill kümesini LLM ajans olarak 7×24 işlet.

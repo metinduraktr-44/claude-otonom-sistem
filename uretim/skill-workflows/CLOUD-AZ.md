@@ -1,5 +1,5 @@
 # Workflow — Azure / Entra / Foundry (`CLOUD-AZ`)
-> 2026-12-01T05:43:06Z · skills=27
+> 2027-01-01T05:35:50Z · skills=27
 
 ## Amaç
 Azure / Entra / Foundry skill kümesini LLM ajans olarak 7×24 işlet.

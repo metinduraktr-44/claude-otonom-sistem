@@ -1,5 +1,5 @@
 # SKILL AJANS 7×24 ROADMAP
-> 2026-12-01T05:43:06Z
+> 2027-01-01T05:35:50Z
 
 ## Günlük
 - 06:00Z skill sağlık (dry-run smoke, auth durumu)

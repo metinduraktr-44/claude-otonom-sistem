@@ -1,5 +1,5 @@
 # Workflow — Prisma (`ORM-PRISMA`)
-> 2026-12-01T05:43:06Z · skills=34
+> 2027-01-01T05:35:50Z · skills=34
 
 ## Amaç
 Prisma skill kümesini LLM ajans olarak 7×24 işlet.
