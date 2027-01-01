@@ -1,5 +1,5 @@
 # MCP HİYERARŞİSİ — mekanizma & katmanlar
-> Üretim: 2027-01-01T05:35:50Z · katalog=93 · canlı=81 · toplam=174
+> Üretim: 2027-01-01T06:07:54Z · katalog=93 · canlı=81 · toplam=174
 
 ## 🚩 Kapsam notu
 900M karakterlik prompt üretimi reddedildi. Bu belge MCP envanteri + iş akışı katmanlarıdır.

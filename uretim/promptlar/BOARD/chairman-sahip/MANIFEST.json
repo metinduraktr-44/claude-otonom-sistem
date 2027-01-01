@@ -2,739 +2,739 @@
   "rol": "Chairman / Sahip",
   "dept": "BOARD",
   "adet": 122,
-  "ts": "2027-01-01T05:35:50Z",
+  "ts": "2027-01-01T06:07:54Z",
   "items": [
     {
       "id": "BOARD::chairman-sahip::strateji-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-01.md",
-      "chars": 4029,
-      "sha256": "f8443aafbbae000095f95ba7f5d8dd328cd44de4be57e2b59acf2ee10561676c"
+      "chars": 4027,
+      "sha256": "3c12c66a697c762ccc8be29562835c93f808454ee3154969c68ae8e47cc584df"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-02.md",
-      "chars": 4029,
-      "sha256": "597642bf79b0eb8ceb9870c1c5df100e6033265e549c98c3c244fb148db679a6"
+      "chars": 4027,
+      "sha256": "8332324f033ffaa0f24f616b4b75f654b90b25aa30cf0bcd10bf3360ca9bf5dd"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-03.md",
-      "chars": 4029,
-      "sha256": "e1da6ac52ec4bc28ddef7296b45dacb9c2eef318b8c5b8f28060e6007d7f5615"
+      "chars": 4027,
+      "sha256": "7fa8b1fdb6ce12df3c6322636b215be160cbb4c3d1e62a8cc89975305cab363e"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-04",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-04.md",
-      "chars": 4029,
-      "sha256": "82480edaafddd0d2b8f5979b5bbd8da2de3698efb069659b90aae0d0a175a7fa"
+      "chars": 4027,
+      "sha256": "329952e39852f5d343ae47af9baa0535393379c2d732a85ac2c58f1897b66692"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-05",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-05.md",
-      "chars": 4029,
-      "sha256": "fb147427554a350b7686fac3008a967f5c911dfc34ed6384a753cb4770da0f3c"
+      "chars": 4027,
+      "sha256": "353cd91f74f29ce2a6c12543094661f7fc0fb29e1d6b80f0b72b267eeee866b2"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-06",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-06.md",
-      "chars": 4029,
-      "sha256": "b02204ceb92dca547a9900438d033c8794d79b9ea4213c458073e7751f924503"
+      "chars": 4027,
+      "sha256": "31351e1e6371263ecc822c28cecee90c31bdd7682fadf91b163661a26b11629c"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-07",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-07.md",
-      "chars": 4029,
-      "sha256": "dc00983f5bf1d6619e6a8870ce5eff98c40303703487d3417cc4de214c1526f2"
+      "chars": 4027,
+      "sha256": "d6b881936ae4d1de5e9171c2feb5595c53b6d7d9002b21c851123cf14b547cb3"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-08",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-08.md",
-      "chars": 4029,
-      "sha256": "1d3f6e37e2060f43e5d757eb60713f3bcf91866475cec08895461f93ecceb4e8"
+      "chars": 4027,
+      "sha256": "f576544a5e5ea85c3743c1d356861740debc26df4a4f1255e963b318ffc68ca8"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-09",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-09.md",
-      "chars": 4029,
-      "sha256": "780dcde4c0c56fbc46c4396fe987b25ead273fd71e8fea17b2f77a564f0f208e"
+      "chars": 4027,
+      "sha256": "474cfe3fbe52b8a0b04141b26eaa019b727f98ea9f6d69910fb5b0a5bc32c759"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-10",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-10.md",
-      "chars": 4031,
-      "sha256": "4b450ad49af6ce7e82e2c0aa1232863ea1f8dd6aaf0690b2e8b55ea013db0b12"
+      "chars": 4029,
+      "sha256": "fd55f2689341b21ac983af10867bac879efd4122ee38f02a6b26fd98a74a3637"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-11",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-11.md",
-      "chars": 4031,
-      "sha256": "b936354a82e3ddeb2ad2f6834e1bad1e6fea8ba9f3b2958c2197e518360bf948"
+      "chars": 4029,
+      "sha256": "0428d8a6b2b9dee7f451964865741a1c25d44ae0f62aefb470178066eb9cb034"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-12",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-12.md",
-      "chars": 4031,
-      "sha256": "180c9fadfcac4bbed7567361b01ace15dd74203f83a82243c2cf25ffabe750a8"
+      "chars": 4029,
+      "sha256": "4b3f48b3c5123d8433bd9512912aa8ffa2ee296da8afca2615e594271b18c941"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-13",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-13.md",
-      "chars": 4031,
-      "sha256": "b72427e6127d54167860a6880fb91a2ba786a390ec1f3680fac1a91f7309cc2b"
+      "chars": 4029,
+      "sha256": "43a3b7d6375a22827daa5a2f19728127d5a4e7280721d429383faa0ab0cab88c"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-14",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-14.md",
-      "chars": 4031,
-      "sha256": "45ab5332988324f4ca43dbce5da04463a50b3a2fc4aa39d7578e3110569bd4d5"
+      "chars": 4029,
+      "sha256": "c70c86cafc0a5dcd99fb164753ca7151e03430c2447609742ec9134db5f9e466"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-15",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-15.md",
-      "chars": 4031,
-      "sha256": "17eda736d6f7cb65781a44479deb255dd9fa00ade7a850ed3f7b3b50da04c5fa"
+      "chars": 4029,
+      "sha256": "3e83b1f56aab1437abd56040e8797a60e9cc093e7f2457e10684cbf2901c205f"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-16",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-16.md",
-      "chars": 4031,
-      "sha256": "5dc0dfa2ce22197331c7a5fa3d2770cabca42b802dc333bf3d68801c621f83c0"
+      "chars": 4029,
+      "sha256": "202ca902ab2888e83fc5de80e05e399186a575be2f1e63a6f9e74cc4a6560aa7"
     },
     {
       "id": "BOARD::chairman-sahip::strateji-17",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__strateji-17.md",
-      "chars": 4031,
-      "sha256": "a82e41244b2d78d9ecaba2644a77e7103fab1303dbdae528a6deff260972709f"
+      "chars": 4029,
+      "sha256": "b0bc0de8fb58c2d57ee862c8b5e2562c5c39ece6a90f8f086167e47c918d12a7"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-01.md",
-      "chars": 4024,
-      "sha256": "f30154c13f4be2dcd40cb5d87c65f21e14d2ba7c68bb8aa66a9c12a4fa0ff6f9"
+      "chars": 4022,
+      "sha256": "f866cd8764fc8419de20e043bb63b6b3a697578b407dd10b93a7f9377b1e55db"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-02.md",
-      "chars": 4024,
-      "sha256": "7c40c6f8a92e65938d44ca02465bc90f379dcccbb5c5f07fd9d0cc2eff09e202"
+      "chars": 4022,
+      "sha256": "ccea8876c58c1310caaf7f37d71763f6c7f2a471e175bc9d6e48227c52f9f238"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-03.md",
-      "chars": 4024,
-      "sha256": "d32093d658eae8140924355e51978d0586e7731050cd799bb89480b4205e27cb"
+      "chars": 4022,
+      "sha256": "67f1dda46d174a8d3aca126d9ccf1313c20234b5f03fbebc39a0c85180e664bb"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-04",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-04.md",
-      "chars": 4024,
-      "sha256": "bb9cb51da4315fa64723e90a81ec1ecabd59d2bddd73ac485f8071cf037c04ad"
+      "chars": 4022,
+      "sha256": "77c050ab6b67b500fd8592146fa5e1db534222f387200d739a5400db96a7bc94"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-05",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-05.md",
-      "chars": 4024,
-      "sha256": "2113e332f4e5037a196717ade9df3feda9674ecbc5d391532504e1b9ee3a7980"
+      "chars": 4022,
+      "sha256": "b836c656d44788ee13496b0598c643018022968c47561b3388865d9502ebcda1"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-06",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-06.md",
-      "chars": 4024,
-      "sha256": "d98444d1016baa659242cf9b9c5255089a7bfb2f9d615981895e19ca9f23a3a5"
+      "chars": 4022,
+      "sha256": "08c9a225aaf98305cf1b0f306088c6009e1bdc8636e5d746bc8eb07eee45a2f7"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-07",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-07.md",
-      "chars": 4024,
-      "sha256": "57649723f697401095c738c4b4919c72d7e38b2f09ccf7493c945344cbb1061e"
+      "chars": 4022,
+      "sha256": "10fa892d307e9675f1586c2bccd78e1119bab0ae4a9b4057f56253f967aec3dc"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-08",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-08.md",
-      "chars": 4024,
-      "sha256": "4d312970e4e9310a93585d6d470dc9765997cc5fa3c84a3ddb4d8c66431328ef"
+      "chars": 4022,
+      "sha256": "3c27150c9e06ebea8d58e03962819c55c2df510d1d2781f4385ead44c3e4c6f6"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-09",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-09.md",
-      "chars": 4024,
-      "sha256": "ce0e2a117eefddc7dc6fb8c5f6d678e4248e1f4da8bacb805ad60e61eb346aab"
+      "chars": 4022,
+      "sha256": "ed005af8e968b42c7a2be426a26eab47a1324f2567d92272fe0d0e0b16c3f6bc"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-10",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-10.md",
-      "chars": 4026,
-      "sha256": "3393c0588784748a5196592f007c65c3a161b6b03455a1e3c727a1239d1798e6"
+      "chars": 4024,
+      "sha256": "bd96017a12b7218a60fa278cc4c18a036168ac4e8e734654ce91c76a5a596500"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-11",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-11.md",
-      "chars": 4026,
-      "sha256": "16110a7280f483a24a9152faa592e63a127b106e51485ccc8c9f799149f785fa"
+      "chars": 4024,
+      "sha256": "2532293d1fe8677193b5d05b2fdfe7764462c388e471ebb410ce27f0dc9d8dac"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-12",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-12.md",
-      "chars": 4026,
-      "sha256": "a5ce6bd70f0f79971915b1e3c1e0ba148d8e1077b0e9d802c156410284e827cc"
+      "chars": 4024,
+      "sha256": "fd2e62c97a11bd98ba881df79d5472380f79c710398dec2004434e9411c1a66d"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-13",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-13.md",
-      "chars": 4026,
-      "sha256": "3028f942568d526e95c1d43bc42eb4cec346bedbaee55d07a8940158f2cbddd3"
+      "chars": 4024,
+      "sha256": "1451a62c940189ae473867e5f351b87defd1ac29abfd71becb048f9a6823195f"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-14",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-14.md",
-      "chars": 4026,
-      "sha256": "93d2fa559cab7abc9886fd753a4b5909ea89f3d85fc91d704d91f64c9fb69676"
+      "chars": 4024,
+      "sha256": "b035cc604fee121ad345885f8ed58004c217ab6ed496ed8aff25e698d9220037"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-15",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-15.md",
-      "chars": 4026,
-      "sha256": "7187757fbe10a32d1489dd28260953e0550025246965fa7123af2f9af08f902d"
+      "chars": 4024,
+      "sha256": "8ace41752a46678c508c02c1408d85d8c980fba51bda55dd80fca212bfed7f30"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-16",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-16.md",
-      "chars": 4026,
-      "sha256": "e94720bfa9bcfc345421cf261d2a894ff4997e8bf8940525470184d558d390a7"
+      "chars": 4024,
+      "sha256": "c8d18bf0d0d426a7592954930f7a332b74963464c5324d511a9f0033a0756035"
     },
     {
       "id": "BOARD::chairman-sahip::arastirma-17",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__arastirma-17.md",
-      "chars": 4026,
-      "sha256": "735813f31f64c75fb14595efea1e3fc6bc7b4814db0f4b985a8f895b52056fc5"
+      "chars": 4024,
+      "sha256": "5aa358cd54bdb78670e4c255c04af469eca8ce205fdcabdb7f090a796068727b"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-01.md",
-      "chars": 4002,
-      "sha256": "8632b380299c8c18366b2f791076bfa1cb948da7ca39e2543ff77fe3d07c54a8"
+      "chars": 4000,
+      "sha256": "3f10271a234adf618da68e6b615e620937bc4aefc2f81d25d3c0185ed271874b"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-02.md",
-      "chars": 4002,
-      "sha256": "3e756aee5a3be0e2e5ad65acf19a96c7796ab3b7f73a4ab0096a1989e1dd8c07"
+      "chars": 4000,
+      "sha256": "818655fbbd1d2946c0ea822c994e68ecb4826dc639c979ff69abe217931958a0"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-03.md",
-      "chars": 4002,
-      "sha256": "4cb737231ccfa29ef1f74b1b72ed3770107842c3b2270f6ca38d1c22f6d94d90"
+      "chars": 4000,
+      "sha256": "e592457a4cdf828cf0a7ad033d3a5ddefc814b313656cd03171b02967899ddb4"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-04",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-04.md",
-      "chars": 4002,
-      "sha256": "c367a104d2fa57e466f24dc9746d14416b6fff5f4beaeca202d0b852be320ed1"
+      "chars": 4000,
+      "sha256": "f4fedb456f13e8739e3bbacceffd39fa72bc250532d80a5534a5143a64697a1a"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-05",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-05.md",
-      "chars": 4002,
-      "sha256": "db7bec8f7543dc6120b940e7f45745bd6b1b1daacec0912c6e370318750cee53"
+      "chars": 4000,
+      "sha256": "b9ebe51e03b8922bf5a85169ff98aabf936ea732530638f5148cf782fb68a08b"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-06",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-06.md",
-      "chars": 4002,
-      "sha256": "2d232a094df7cb98b4fda3f70edfb62abe8a2b46e50453873f62396ca6ba732b"
+      "chars": 4000,
+      "sha256": "7565c7af00da138d4012ef90de8a22dbdc2ac51206abdcb9cd2fe2450c3c36f4"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-07",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-07.md",
-      "chars": 4002,
-      "sha256": "0ed65da3d87f5678bc19056539cb61cf3ce830a21c351b82aa962e5b20d693a2"
+      "chars": 4000,
+      "sha256": "7195429dac7aa7f9e08cfd952ec820a7e44c9910263abbe4d281cbf2f046497e"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-08",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-08.md",
-      "chars": 4002,
-      "sha256": "d969eea367ed8f9a551aa9648906edfd28c1f1f4d424d67b9428eb2467ae6d25"
+      "chars": 4000,
+      "sha256": "54c231123ca81c2c33f37c963d36dbcd37370cec556fa53fb6c54474f7e10356"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-09",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-09.md",
-      "chars": 4002,
-      "sha256": "f9295f17a17b613f0a9112e2cedf0cd2d7c42daaa367b72e7c2ef0e37f3b7e32"
+      "chars": 4000,
+      "sha256": "c79108e0121884ba5df3b1abc9b5edb6b960f906687de9bea10a8a9a2f4cce21"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-10",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-10.md",
-      "chars": 4004,
-      "sha256": "e4261f02b4f985ece8b5383e4e4c93e51c01cb83f99ede8e8ea429f5c1bda557"
+      "chars": 4002,
+      "sha256": "28fbcf4cf86fcaa1520a2bdc33c3d372c16f80121ba2bee8f8bad9800884a093"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-11",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-11.md",
-      "chars": 4004,
-      "sha256": "951eb6d44322d42e7b7f390046e9992d9511244a14d4b7ae4405f294494ecab9"
+      "chars": 4002,
+      "sha256": "ea655e375be8a23889e79a84a8582fa350d7d009953ca5420dd59ef902f657f7"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-12",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-12.md",
-      "chars": 4004,
-      "sha256": "fffc526a552ec4ddd4f08a33d400c7a39f4afc5c23a9fc7d7816ccd48499301d"
+      "chars": 4002,
+      "sha256": "f5176866dc5d4dd2310de6bd5c1d210b838a16fc0e24a4cca13b92dc2d356165"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-13",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-13.md",
-      "chars": 4004,
-      "sha256": "5ded124162d9d2ddb9d61f7b97d73f9e769436252bfc2ccf81ea3647e72af455"
+      "chars": 4002,
+      "sha256": "cb1a6e4a13000a691fd191abfad2252c74f958c1fd3b2db3bc5aa1d21d806cc5"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-14",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-14.md",
-      "chars": 4004,
-      "sha256": "17bef7f51833c2d744fc34d2ee97f23ab390785bd069f4c44db4405887115bf1"
+      "chars": 4002,
+      "sha256": "bc2bf2a998b6605c57a4c9e7c8bbcf5e1a8a785116b5e18fb33995d0ebebb43a"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-15",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-15.md",
-      "chars": 4004,
-      "sha256": "10a4881ed17dd76184f6c561afee0f07fee66ebe4f3106f16fdd497fba87913d"
+      "chars": 4002,
+      "sha256": "71db3e124707557401ff89d4b0a389ad47b69af8627f71e78fda50925756766b"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-16",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-16.md",
-      "chars": 4004,
-      "sha256": "fde16b829d43ceb7962a884336fbd6879adb1110190fb4885ca256a8cd8c3e73"
+      "chars": 4002,
+      "sha256": "088405224c9a51f3b000a425983e5cb7eb3c721249d5f00d9d7e2a9e068eb1d9"
     },
     {
       "id": "BOARD::chairman-sahip::uretim-17",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__uretim-17.md",
-      "chars": 4004,
-      "sha256": "fa563c1db963625af245bf364ae309e666e4ffd4dadbb73377dd645bf3c74d8b"
+      "chars": 4002,
+      "sha256": "7f74952f4b57e68d2dcaf9dc3a8bf794a9714396947fff915a01e2e13e0837aa"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-01.md",
-      "chars": 4007,
-      "sha256": "2577d9a24900d8620462266ee2ca0d79445f4e565603011b1b21cca290cf2d4a"
+      "chars": 4005,
+      "sha256": "c5aa0d081e53177548b67e6282ffea99c41af2355bccc5eb6c7a9ecdce7bbf9e"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-02.md",
-      "chars": 4007,
-      "sha256": "f306bf28b813eae45db69b5844a0ad5793ebc7aff740528ee4910f022a3426af"
+      "chars": 4005,
+      "sha256": "5c0b14823e96e3ecddb7ede972ba76b4581c172fa396f6c031556c920b520e47"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-03.md",
-      "chars": 4007,
-      "sha256": "cde177f7d25d18a6ce5d433233fa7a3a5bc750577098ff19f3d9e196cabda108"
+      "chars": 4005,
+      "sha256": "ed080e6dcaa801747da673c0dce08b93466bcd736e689b18bf49c92332bd3bbb"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-04",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-04.md",
-      "chars": 4007,
-      "sha256": "59fbd4d7b7117d541d6215c918b090c05f60bd1ef6d5efd66df149befc65dbea"
+      "chars": 4005,
+      "sha256": "ab4f0b188a7a39d28749cac6afbc728669ae3b8ea22b207731760717378c2203"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-05",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-05.md",
-      "chars": 4007,
-      "sha256": "989b2e553fba9070f1f775873ab2cf28927e10a0531dc8ee62658d3e0e1c92be"
+      "chars": 4005,
+      "sha256": "d9dba583075b9634f9f26822882ef4497681a15835074bec198adba358558469"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-06",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-06.md",
-      "chars": 4007,
-      "sha256": "22ddf1a6384c2680275b18902c5ed9a69c441b53ead2ccbd7697542a93611325"
+      "chars": 4005,
+      "sha256": "f3270b7ebbadcfff1e2d97251c069b4153daaad7b162532ac31c69ab7d221850"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-07",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-07.md",
-      "chars": 4007,
-      "sha256": "91c01321a1196a55112a5173497f000e9ad708434193b07753c38a2cdc3605e3"
+      "chars": 4005,
+      "sha256": "41d47a0a8271073fa0704620fcbdac171cf7e20d61ab7361a6bdf0734efdb4e8"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-08",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-08.md",
-      "chars": 4007,
-      "sha256": "9c7b0449c6eb474d1cd5d35d5457378c155881a4f4f2444e63f253db93ab2120"
+      "chars": 4005,
+      "sha256": "5825de14f536978e781bf8072f9dd627882e79db4c6548a05a0f158ec7a5944d"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-09",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-09.md",
-      "chars": 4007,
-      "sha256": "8a697ebfd55e4c833f49866209649320359937c8e28c723482b8ad9f679b3bae"
+      "chars": 4005,
+      "sha256": "310e3173f05ac919169768a459fb55dfebfd3f3fc991828b7d80907e65703426"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-10",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-10.md",
-      "chars": 4009,
-      "sha256": "8b0f74977d3ad8593ddbd1ce1bc1b2f217e0369db2577b1060491a7584e21868"
+      "chars": 4007,
+      "sha256": "84dcc8627bc35ca9d31d1ff957e2966a85c02f89586ba2bfd9c9eef8d125e5b6"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-11",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-11.md",
-      "chars": 4009,
-      "sha256": "7740d2856c5622821bbb899c632138722ba1ad3097600b360a40f2c3649baa84"
+      "chars": 4007,
+      "sha256": "7f49c66240c4df808170d4c1723ada927b5ec7e9dd04278a3e6914d3e7e94f81"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-12",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-12.md",
-      "chars": 4009,
-      "sha256": "0afd8c812707c985b3ac2d22fcd5fe2e74cb737f803463609b03267d4ecab135"
+      "chars": 4007,
+      "sha256": "4e7b8f3c89985eece2064ea95762a8a9c0d4bf527dfba277047cea82ec341d1c"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-13",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-13.md",
-      "chars": 4009,
-      "sha256": "7de086d552ed61d8779dad94fde8ed1ebb41d7945b468cf2396e960cd8104a25"
+      "chars": 4007,
+      "sha256": "4c99a030820815ddd44738539e87fdb42bfdfef445273de738e989ee166a8785"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-14",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-14.md",
-      "chars": 4009,
-      "sha256": "faf1a9a13789e24c48156300b5f469346e89556cc37a7aabf9bdabc052dd162a"
+      "chars": 4007,
+      "sha256": "9b50105a0de38d90e7c7bd2ec5491fee6814763d8663f2569e384697b9b6a1a0"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-15",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-15.md",
-      "chars": 4009,
-      "sha256": "2c7d602f13ba1bc5cd840659829d18d43319c5ff71626f7bbda33dac9b2c937d"
+      "chars": 4007,
+      "sha256": "8e13ffb877ea832ad26d1e40c59113259b10635155ae56575b2a7925ae2c4490"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-16",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-16.md",
-      "chars": 4009,
-      "sha256": "af754f420e342af864b5c01ea35a9bf9c53f0694ce876b8ff2c342f84eb36b43"
+      "chars": 4007,
+      "sha256": "9a6bead83db386ea84c1c0ffbe195fa513ff68821fb92800bb84404e00563db8"
     },
     {
       "id": "BOARD::chairman-sahip::denetim-17",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__denetim-17.md",
-      "chars": 4009,
-      "sha256": "5bf982c91a2ebe9b896f98689202034ed97a55cd625b9ac0ced1f1f361aa5b79"
+      "chars": 4007,
+      "sha256": "1e2cb027b713225636c14ee12d06b93378a4068caa8e776bccbb83d5079344d6"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-01.md",
-      "chars": 4025,
-      "sha256": "458474c965026dfa4e427dedf075cfd82d199a3e58f03f4d18f11b9e8a8dab70"
+      "chars": 4023,
+      "sha256": "bf63c727e0da2ef2d3aeacb5059474815d24a70089d4a490c1c9a7f55f778eb9"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-02.md",
-      "chars": 4025,
-      "sha256": "9ba84a423a927360d78acc8dc19dec1a388df82c45142f3a5d4e0da95d018147"
+      "chars": 4023,
+      "sha256": "a78d0a8656a187e0bbbc7cb0deca5ce32902889cdf6e7035e31384f8ffaf7571"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-03.md",
-      "chars": 4025,
-      "sha256": "43865bb9ecfd2f0bf8e60d2355c80d70cc44cb1b161a5f5ab4586c86c3bdb142"
+      "chars": 4023,
+      "sha256": "dceba97155deec36e4391f1149a1c37d326bf78033e7ef2a18e93c6b64efde3d"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-04",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-04.md",
-      "chars": 4025,
-      "sha256": "ae1f4a0ccc15e379d99573393b08bc75c105c7b8dccafc26d71a6db0d1ced8d3"
+      "chars": 4023,
+      "sha256": "f5d13ec010252a36b8b2750d10d862ff8677c633205d2c3f7daadb5b3f95279e"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-05",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-05.md",
-      "chars": 4025,
-      "sha256": "10b900d1fe9d47c35f18262074860281a55ceaa1417a16cea0cd1784ac669149"
+      "chars": 4023,
+      "sha256": "4f174f5a5f83bef8ccc4de0bd6f658b27ecea73899a170f9fe7e118088f41888"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-06",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-06.md",
-      "chars": 4025,
-      "sha256": "9f22fc00053922925f9718cb039ad4e1ff42c465bcc9c2cbc96601a3a2a8796c"
+      "chars": 4023,
+      "sha256": "2d405a42850878292072f89c8975979a53c3e94b0d4cd3f6e4851004a50732e5"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-07",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-07.md",
-      "chars": 4025,
-      "sha256": "85bf03b4f92b2755a744d41a16770148370e3859f0646f06387d9c5834828bb0"
+      "chars": 4023,
+      "sha256": "1be0e5f53279746f02d635a257e11988e9c9105d12e615990bff00ee566e9ffa"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-08",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-08.md",
-      "chars": 4025,
-      "sha256": "3920feedee78ce338326fc4013eca49253a5b1ef05fd16de2b6e7dd417c9f707"
+      "chars": 4023,
+      "sha256": "a8b35a845d959f3fd087238f3cb029a6b2dbbcbf5103aad472da992cc9fd5477"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-09",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-09.md",
-      "chars": 4025,
-      "sha256": "bbd4ba111df55bb1d34c0fc8f12ff60c6f77c30a5d372e46fcc5e8095f321798"
+      "chars": 4023,
+      "sha256": "105d2da151d36777768a95f7c18cf3a38b69a75023435538286d0257a2a16612"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-10",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-10.md",
-      "chars": 4027,
-      "sha256": "0e647a05917954190d99c8cca302db27f0ded1d90fb3cc13e5c4cd1e5b202fc6"
+      "chars": 4025,
+      "sha256": "8d838734b80e0d73cb57164bcf41f775afeaf1c9d16ce3ec615f3b86a6a2eedf"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-11",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-11.md",
-      "chars": 4027,
-      "sha256": "c926ac949595b3052971b309f6d2cba1ad5e58f89950161449c3da875b2ff602"
+      "chars": 4025,
+      "sha256": "7ff2b3e7a62e77159e9e19094c57a34cb104adb12f4bece8bf10d85d4d658d0f"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-12",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-12.md",
-      "chars": 4027,
-      "sha256": "927d9f7a9e2d21443259c2c93ce9f7dc2a6a50390923b120a4749074b348efdb"
+      "chars": 4025,
+      "sha256": "102d45b353300625409a9ab8be81792521e6f964602dc876e27a4211138af09b"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-13",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-13.md",
-      "chars": 4027,
-      "sha256": "5e0ba4dd957d069eada841aae9e0c4c168e25b866191b94b001018c717772903"
+      "chars": 4025,
+      "sha256": "d1a5dd762f6849ddadcb0d9e1b88e96c3d524442e317b9178874686326aca899"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-14",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-14.md",
-      "chars": 4027,
-      "sha256": "60e3972c4e0d8d00fb70ea9bb067c50049924f8c4e9331be650ac4ee0983e0cb"
+      "chars": 4025,
+      "sha256": "188b43421120b22c4aae5a74db0c42389859377bcbfc3caec538f138b468407d"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-15",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-15.md",
-      "chars": 4027,
-      "sha256": "58cf35df35ed4aed8d26a32a523ee24ec147f626e60a536443a81f0f41c9abde"
+      "chars": 4025,
+      "sha256": "55fd1e187dbbe1c26829608f495fda50a31bb58566fbf2252daa782114e74301"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-16",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-16.md",
-      "chars": 4027,
-      "sha256": "feeacbf5af5f46045d29e112f19dd84ed3b13bba4579f34f28f877c807c216e4"
+      "chars": 4025,
+      "sha256": "8f523d84729ff91d62c4de9d9d4a138a5f167ecac903ded4394f10f4027da070"
     },
     {
       "id": "BOARD::chairman-sahip::operasyon-17",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__operasyon-17.md",
-      "chars": 4027,
-      "sha256": "f5785e5d9e1fca359418ddec378d36d1877b7b346d3d6096880a6e463fefc6fc"
+      "chars": 4025,
+      "sha256": "cadf7f03da85e7be2346dad570b37cffe206144bf2fe36a7ef86554316bca727"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-01.md",
-      "chars": 4226,
-      "sha256": "c6ad1df53a87ab7fc19b4bcc9e3e0004551e988b7eb9b51b79f74d3394fcae98"
+      "chars": 4224,
+      "sha256": "97ef75a568a6f00ff5451dd7d6ad839da223e72d944dbd95d54cdd8cb854b4dd"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-02.md",
-      "chars": 4226,
-      "sha256": "f4f9c94ed31789c5181e46a63a98547fee8e3e9b7b6af428bf0c3502b4d010cd"
+      "chars": 4224,
+      "sha256": "2eba06752967c8949b10b08dd07773e96b40d79bc826bb23fe8eb568a7eded5b"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-03.md",
-      "chars": 4226,
-      "sha256": "1fa57932ee3b5e5a2ceb9be37270b9de058841831de60c8c3498f519f0156ced"
+      "chars": 4224,
+      "sha256": "5f8ffbf6623c7e61d12529fa89e0d1d4c3e048ed9110d9fea7c202bc3c01fde8"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-04",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-04.md",
-      "chars": 4226,
-      "sha256": "14e252ac0e77722cc70042eacfa8795de2ddf158603e70b664e731d65b301d18"
+      "chars": 4224,
+      "sha256": "4746a9f866cdd34b3b352725506b26920e4c4327393042f77d64a6238f94ce49"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-05",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-05.md",
-      "chars": 4226,
-      "sha256": "b32b80502d979ecd000273d05a43a4865594c29f83d0040111c653f869511d22"
+      "chars": 4224,
+      "sha256": "ccc95e02717d6caa872fa1434473097e0c2350f867611822cc3cb34347edbdaf"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-06",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-06.md",
-      "chars": 4226,
-      "sha256": "6b4c52de191fb1450e188551b523ce56946da2cd4243d14bf1d9ff1392d39086"
+      "chars": 4224,
+      "sha256": "466bf698662f17f9aae1b10de88e6d874e08db0e753928ff5b6a7163958e1b03"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-07",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-07.md",
-      "chars": 4226,
-      "sha256": "10bc7df3f8a8c0988963b0e5015cc11cda5b743d0fb7c97734c0d72799143500"
+      "chars": 4224,
+      "sha256": "cf2ad5f2b53eecc85006f5fb75386508c984c4d5b2cec9803d8854872771a754"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-08",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-08.md",
-      "chars": 4226,
-      "sha256": "df96c366e43532ace7db06d0b2b0a39951919b7025af4392b513f8fe3af562ae"
+      "chars": 4224,
+      "sha256": "969c871d21d32ccd2f5aa739e06324dc384e83ea8761eb15edfc830d04921d2c"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-09",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-09.md",
-      "chars": 4226,
-      "sha256": "7275367628c61c726f45e26b43cd7f4b0f44be50e4005cf9f7c3ace7434488b1"
+      "chars": 4224,
+      "sha256": "60836f84dfbdd81c5c206c312f52c09eab643a71da3d7fd46e30c3831b50da99"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-10",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-10.md",
-      "chars": 4229,
-      "sha256": "dbfea8ef35e10ba68fc7bf2b8c080100d9d7de98985aac792a295312fdebe88a"
+      "chars": 4227,
+      "sha256": "bd233e35cf103fd5fc5016c9a15e3a3712a8fce30ef2f198dd3b4e5a15054230"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-11",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-11.md",
-      "chars": 4229,
-      "sha256": "850c0c48184a89a61ace23c4bf0ae8cbe061ee4155fa3fda9062f783599e2a3e"
+      "chars": 4227,
+      "sha256": "e6aa0ce8f61dcb0d0f571582086b65da605f13a3aa94b44a931c8b0e1d5597f2"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-12",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-12.md",
-      "chars": 4229,
-      "sha256": "ecc3ffa3ef11e3aa53ea0c804ddff07e3b5b320ffab7e4fd0caded38d9128b4c"
+      "chars": 4227,
+      "sha256": "e5ce3122681f4659138cea2f28d93f7ba365cdd9b5c324993d354d09c59cba2a"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-13",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-13.md",
-      "chars": 4229,
-      "sha256": "774e75b95d54aa2ba857e85967d9bab20e99235eb5ccefb55ce08f8eb24e6512"
+      "chars": 4227,
+      "sha256": "eff42a427dce09b44c60f0447306079ce8191922094c1b12db1609ec5c048356"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-14",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-14.md",
-      "chars": 4229,
-      "sha256": "b2f3904d65fe4c29123240a3f0c1caa4068a0a5819e6d225aa058b1f1136f2c5"
+      "chars": 4227,
+      "sha256": "5403884f4e87053452e63847e84c48dc105c836d73c8b8c1d217ca7da6f14b8c"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-15",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-15.md",
-      "chars": 4229,
-      "sha256": "407eef51dc886b971c3ab9cedbac26fbbdac928bddbf9a00d040b9e7819a3b03"
+      "chars": 4227,
+      "sha256": "f00f3c9b8c7a0d711d7ad9c15d71a199929772b6794076fb98773c9fef6afa8b"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-16",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-16.md",
-      "chars": 4229,
-      "sha256": "4cd78912a420fa33c499047391d45f84861658c48ededa3c59b1d37c435b7218"
+      "chars": 4227,
+      "sha256": "6e74f1017f22c1685a8888f5e95cfaf20c792e9bfc9ff826f327bb0702fe6a71"
     },
     {
       "id": "BOARD::chairman-sahip::gelir-17",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__gelir-17.md",
-      "chars": 4229,
-      "sha256": "3a3aef9df7f6b9dc7367b251996768b9c9a0c185e4565e9d8322948a17c5cccc"
+      "chars": 4227,
+      "sha256": "0117d8985d2cd40a88f809fd5590a2316011eb8ab1d6d072f494e505dd1c70e8"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-01.md",
-      "chars": 4019,
-      "sha256": "06f4fcc54c4b79c8828d5a9fccb426fbbf98a0cbb1595dec80e781058ec48b43"
+      "chars": 4017,
+      "sha256": "a73541144fe1600be4b7b4263c470a4001628da6e1d3cd28bf915876edd69f63"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-02.md",
-      "chars": 4019,
-      "sha256": "3f328a6e750a6457abda42220cfb57c3c20670a9e7f885a05b27074c26e3a48a"
+      "chars": 4017,
+      "sha256": "556001f33242aeb3cd5e30a9b0dc042dc8c15c7305766b342438799c876d5f3a"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-03.md",
-      "chars": 4019,
-      "sha256": "fd2f1a6c858b3c67edad296f58b55352ae0f6e3f0386716b7875c18ac9769b48"
+      "chars": 4017,
+      "sha256": "3ec390d589068076cc77ba99ab007ca9330e568c02259cc5a497039e82d78a3f"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-04",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-04.md",
-      "chars": 4019,
-      "sha256": "14e15a4bceab66205788d39e4d328ebfcaf2bbac8a7424f1a4939d23017e3e14"
+      "chars": 4017,
+      "sha256": "14eac0784c4ca0d684ca48e27be34a5cd0838203be8ae57f499d1ff1c88aa011"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-05",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-05.md",
-      "chars": 4019,
-      "sha256": "33cf5556151443703a8b1e4f3d641e31f3699b2760575200aeddff4833a71b3e"
+      "chars": 4017,
+      "sha256": "c64684d02041c57dee12c508676793511faa4023f93a806effa8b80403311db9"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-06",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-06.md",
-      "chars": 4019,
-      "sha256": "620d1059829ac219d36ededd57be6e97e6bb4f58adb7d7a2ffd682b9c4fb64f2"
+      "chars": 4017,
+      "sha256": "30174057918b51fcf995b86f88880c246560cd950140d47a76e31bcaae6e5520"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-07",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-07.md",
-      "chars": 4019,
-      "sha256": "2a93fd69a3f927258e684c1db4b77b744f91dd001a8b1097ccc4ed873343f446"
+      "chars": 4017,
+      "sha256": "46587363deebe6c6ed2da9adaa06263dea3652666fbaa89c6b95051ab2aacbda"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-08",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-08.md",
-      "chars": 4019,
-      "sha256": "209d858ecf548f10ee5937cf061859a09f62c4d893841a584cd407c4f75700a0"
+      "chars": 4017,
+      "sha256": "de836dbb03483ba9b3c1e95e347a08a1a63cebb02d404571eeb89e89064ff132"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-09",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-09.md",
-      "chars": 4019,
-      "sha256": "8681e8c4275a2a5a28e6ac9165c158673b4d1eceedcdaa07f796c39318584849"
+      "chars": 4017,
+      "sha256": "8a7b18b0ab90a0f37f11136537e3664dabe7a3a101f7de4e2b23416a3d14fdae"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-10",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-10.md",
-      "chars": 4021,
-      "sha256": "0c2c3bf29491ffef692d9157ef72442e8c3c0458081f257aa0f37e39aa571e80"
+      "chars": 4019,
+      "sha256": "20ce9b5d47982009cc71fc81e016d6f9fad047ab8fd8fc74dc2b2ab9ed77ee02"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-11",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-11.md",
-      "chars": 4021,
-      "sha256": "9c06db84bb9a1ce51f82355ac2ab942d6e66e45e5cb75d08271baeb7bf10ec2a"
+      "chars": 4019,
+      "sha256": "c30bc9a2dc8f67674171b2b90589488897226cd95f11999196fce93825a217a0"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-12",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-12.md",
-      "chars": 4021,
-      "sha256": "1133d5f8847871e06880c495cb92643aa4ab8cf0670ba3afdaa377b8cf95a916"
+      "chars": 4019,
+      "sha256": "5def017a1e71c17ac05afc919b10f8d41b980cf819b74cba391c12438eda6b86"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-13",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-13.md",
-      "chars": 4021,
-      "sha256": "58b53aa2e32be1da321781b2ecfb141d1372bc2b0cbaafab76787b06dc9ef170"
+      "chars": 4019,
+      "sha256": "7883dc4aac75ccee350ebebb4ab6814f6dbcab87ad611136779372e92c8941b4"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-14",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-14.md",
-      "chars": 4021,
-      "sha256": "3187c2a579060c10396db94c4ba32b63502e141b4d3b36d2efc12efbe7a348d9"
+      "chars": 4019,
+      "sha256": "cb5de40a1c67d98aaf22fbc9cc1e19b996172b03bbcfcbfc1220318ec6e72624"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-15",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-15.md",
-      "chars": 4021,
-      "sha256": "2f1b9a94fef6ff8744b9c24bd7ecbbe23b05b2671af25eed06601a98fe7fdd5b"
+      "chars": 4019,
+      "sha256": "6faa896f2d463b4352c22ac2ff5105c1a09c1ffccf11c8d5573632e62b4eb46c"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-16",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-16.md",
-      "chars": 4021,
-      "sha256": "c7a8e243cdeb411986612cadf01c178e1f5029acaac4f7b97212ededa904f966"
+      "chars": 4019,
+      "sha256": "474773ee62c8474efab258b933448c057f7d8812106470745b3534ca8bec94ca"
     },
     {
       "id": "BOARD::chairman-sahip::iletisim-17",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__iletisim-17.md",
-      "chars": 4021,
-      "sha256": "a0a1c361bbb54b0e6ed105fb5cb262aa68f71611b6ee8ebbf11b99ff9147f048"
+      "chars": 4019,
+      "sha256": "e5e25ff9dc3d2ce289b9a8f18fa0d8d3d52eabc0c276f45b70aa8628969a2752"
     },
     {
       "id": "BOARD::chairman-sahip::ozel-01",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__ozel-01.md",
-      "chars": 4217,
-      "sha256": "a6eb6cc2a2b648a4bb5312f6b4c932903cf3bfc0999a95a16cce8ea2234fc2ac"
+      "chars": 4215,
+      "sha256": "e0aa2e83f4d1e567fca86cf4594394746b587c35a65f24326375861dc1e3717b"
     },
     {
       "id": "BOARD::chairman-sahip::ozel-02",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__ozel-02.md",
-      "chars": 4229,
-      "sha256": "da43c1682236dd39150be1f985b5d9bec915a2609e292d9b757d15409b007ab2"
+      "chars": 4227,
+      "sha256": "153591a677569cfa28404529165549bf661c24a1ed1f930a6e4f6fbca47e66eb"
     },
     {
       "id": "BOARD::chairman-sahip::ozel-03",
       "path": "uretim/promptlar/BOARD/chairman-sahip/BOARD__chairman-sahip__ozel-03.md",
-      "chars": 4201,
-      "sha256": "3cb45ce37c5e6ed5fb20a927d8914a56f8a3acbb77c9fdb028258eb0b1caaa6d"
+      "chars": 4199,
+      "sha256": "02a202e84d147599fce411be4f340c261a78828b531203a3cbe476996efaf012"
     }
   ]
 }

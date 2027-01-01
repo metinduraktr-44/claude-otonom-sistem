@@ -2,739 +2,739 @@
   "rol": "Bağlayıcı (Connector) Uzmanı",
   "dept": "INF-MCP",
   "adet": 122,
-  "ts": "2027-01-01T05:35:50Z",
+  "ts": "2027-01-01T06:07:54Z",
   "items": [
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-01.md",
-      "chars": 4162,
-      "sha256": "331c6773e0683c5b77818c2f4c6c7eac9f1ed3164158b9a348bc53463d400988"
+      "chars": 4160,
+      "sha256": "e85e831f237061fd70b0f3ce5d97942db06730c0a2a8d56d79513735c5e77826"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-02.md",
-      "chars": 4162,
-      "sha256": "7a0d7ed78bafda0868d03d70ae9f0706b9d62f1fa62cd8dae683ebefff88219d"
+      "chars": 4160,
+      "sha256": "04c64891b230e8993d230d170a376fd02ddb73ec938d9f6454e8c4839ee8cada"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-03.md",
-      "chars": 4162,
-      "sha256": "88d7bd21dfdec511fb3c2e81e6e2d781d021680d787650849dc78bf6948b86dc"
+      "chars": 4160,
+      "sha256": "26a445085932f0618b5b7842fc4ed8a80533c83ec146494c93e0bef11f8264a1"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-04",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-04.md",
-      "chars": 4162,
-      "sha256": "7d871b3a8cba9f4da327d6702973ca8fdd4aee5cbc5c3774ac39fb64a011ca86"
+      "chars": 4160,
+      "sha256": "68d1ca6cc06fdcfb1b009f8fd36411e64ac667cd6d378d1fb5088c6aeda1a3f0"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-05",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-05.md",
-      "chars": 4162,
-      "sha256": "c7457fc1e15bbe0a99f99a13ee01087a02747f60335f05f964cf9ee79293f18f"
+      "chars": 4160,
+      "sha256": "bf0273f1c08ab21215b51b7aaf507281409bba68136d1b1cce28799113be1665"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-06",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-06.md",
-      "chars": 4162,
-      "sha256": "f5e08a57ed846d4f56d0e3db8f00b474e097547c631f96643a4c9cc29f37d18c"
+      "chars": 4160,
+      "sha256": "1f2f06a5776fb764e3ccee485a9c64a0b7448399b76941e63f38310ddcc9433b"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-07",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-07.md",
-      "chars": 4162,
-      "sha256": "9c7e807469f0d89d61cb06340de88c8784e9a19ddf82ca5cd88c626e6ba5269e"
+      "chars": 4160,
+      "sha256": "af4533f2a629e63059bb45cb16ce3cc624f66e24ef31b4d81199349fe93dbc1e"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-08",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-08.md",
-      "chars": 4162,
-      "sha256": "3f7a93d702c9656f792164bb9713994b5e427390746f8df224c6ccf58ac0b2cd"
+      "chars": 4160,
+      "sha256": "cfb71f3df26f9d4d1fd3180d0657962d8f14a8da298d09afda07286d0d10430a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-09",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-09.md",
-      "chars": 4162,
-      "sha256": "a854af5075ff9423f78cdf7e307839154186edffbd017d5a816c1939d628a92b"
+      "chars": 4160,
+      "sha256": "b806a6f9c9cf726fc8107ef97e4d5fa07d8c25e6091f74453bda9f96bdbf33ec"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-10",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-10.md",
-      "chars": 4164,
-      "sha256": "7a0a0ba407ad52b16860d87f0ac67cae002be46e6fe06b90c94e6909f9dbb687"
+      "chars": 4162,
+      "sha256": "11e5ebf0fe16778d5553d7428764c5ea3bc9ef8ee8ec613c60766016c7c9f8b7"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-11",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-11.md",
-      "chars": 4164,
-      "sha256": "03e9726a206a6bc43540347da8e45a785e3414c6a2c418295b4733246f9ce83f"
+      "chars": 4162,
+      "sha256": "3f74ee163679ad304d94e81ecae4e0e5e43f23ce445805bb395879878390b31a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-12",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-12.md",
-      "chars": 4164,
-      "sha256": "901f11af4f4210ef4eff9ebe16e1ef53334cacefe62e65c6d30425323603ec12"
+      "chars": 4162,
+      "sha256": "c907260c1f5553b34ff80c6bc698a57168b83937fa7f6c38f21b943a1fa1c5af"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-13",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-13.md",
-      "chars": 4164,
-      "sha256": "0cf185f42041392d49305f7e14c507994fe0371cfc198750ca53e37e266801c8"
+      "chars": 4162,
+      "sha256": "916847c188fc3dcaf84513d08e61a9f01c40ddf76dad758100205def1fb23f76"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-14",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-14.md",
-      "chars": 4164,
-      "sha256": "8acfef9241df8841dff427dc10d2dc16dfb33d3d72b1dc503f6b519046f21bb7"
+      "chars": 4162,
+      "sha256": "915a39df8eb32c71e4b64511238becda95e2c719f77a89678c84dd9db71ec4a8"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-15",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-15.md",
-      "chars": 4164,
-      "sha256": "20febb635794ec822c7ff4a137c400e77b1338d2fe3eb6e9df26ca9895224421"
+      "chars": 4162,
+      "sha256": "c3b95aacde6c8cf1a2d552c27365cc7db483629ac9b92bf7c9a910a906598450"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-16",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-16.md",
-      "chars": 4164,
-      "sha256": "955288f0b4e1009964b23c2995a8523cd3bcefadce35800b036ea5ddab96a236"
+      "chars": 4162,
+      "sha256": "e0bd4aef94159b32e2eefa4be9c69f1ff4895e064d9727ca73b14c16d1f0e0b0"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::strateji-17",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__strateji-17.md",
-      "chars": 4164,
-      "sha256": "94e4995c5b4bb61aa2d89aa5c96bc27d3253d7c99306bdb26797d671362f9a48"
+      "chars": 4162,
+      "sha256": "1f2bff7ee98d4b4482395ec083c5908541e39d3139e3d195ebe185134529ad57"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-01.md",
-      "chars": 4157,
-      "sha256": "aba09755829fa550c55845cd00b36ae571128b9bfa0ae5cd28d5a0abffbda922"
+      "chars": 4155,
+      "sha256": "5927b5c2e5c84d32c97d6a5f0f186441c0e1261e27e15a20b4175164917801ae"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-02.md",
-      "chars": 4157,
-      "sha256": "018b829d760eb3c1a9aac823a89321a70e3edb76a1aa56ae55ac5b45bc3e0e05"
+      "chars": 4155,
+      "sha256": "baa5f40ad1b0a82e9eb53f42a6e435d5a2ef4b3dcaa21b71edd87fa70f91e2d6"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-03.md",
-      "chars": 4157,
-      "sha256": "086e0a5d8d58a953419845867bcf0081427274bb9e155dad9ea247cae801ff35"
+      "chars": 4155,
+      "sha256": "21e2e54163e1f67a0fbd77ecdb29013b0a0945c9a67c97a51d28d6e5267c9486"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-04",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-04.md",
-      "chars": 4157,
-      "sha256": "974e9145bf0e217de0b6618b10782d403c8215dbbd72cbfee1cea3f824ad434b"
+      "chars": 4155,
+      "sha256": "8858de2cb3ac334fd63925cdc1e725f6a22695434a130cff2359f8981b6d5b19"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-05",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-05.md",
-      "chars": 4157,
-      "sha256": "37fb9e635781a4d14367b325beeeed9202b06580972a04245e0830f0b23cc30c"
+      "chars": 4155,
+      "sha256": "d55c92392ca52ce727a368ccd9e37b0a215087750c00339e0e9796ba7a0ae5aa"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-06",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-06.md",
-      "chars": 4157,
-      "sha256": "81ffdb9b6aeb754dee6dc6173f61b79056acf4440332e583e640d7a86112867b"
+      "chars": 4155,
+      "sha256": "c7de166d93efc2b548f80bd984a6ad46a823471fc6b6eeacf7e03bc021be24d8"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-07",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-07.md",
-      "chars": 4157,
-      "sha256": "e1b7cad34f1893a391a777f017ea2bf86ff418134de996400012f8242b312afe"
+      "chars": 4155,
+      "sha256": "35970090c07656cdeca49e2fa5433e01c3cd142b8594cd096d13754242a52e87"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-08",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-08.md",
-      "chars": 4157,
-      "sha256": "6c56c7979e2b8507c24d52b49622ec731966f41769a3245763f8d1c61828bff2"
+      "chars": 4155,
+      "sha256": "967acca710765111342912d981d3db98a5192a81a6e17891cdb09e708f157729"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-09",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-09.md",
-      "chars": 4157,
-      "sha256": "c0dbbb2eb4b0023fbbb1f7af4291fb585fb4f94845c64a8fbc74edc86d110579"
+      "chars": 4155,
+      "sha256": "80b8f0d4206e178ebadfaf38f87094dedce074fd4887a9c13aa7a984fafd61e5"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-10",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-10.md",
-      "chars": 4159,
-      "sha256": "15db16ea54ff4565e4ad48551598942d2cc036c41e78036934380b67bf64df0e"
+      "chars": 4157,
+      "sha256": "e45b73cb1524a765b3dc0080ccefb4afc86a11082aaf90e7eb938e7053fc9771"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-11",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-11.md",
-      "chars": 4159,
-      "sha256": "c6ae48243ed908ad617ab900a0220665cf5e9c3429d2b35612caccae86d89670"
+      "chars": 4157,
+      "sha256": "f0030e6369fa5026035a4079b04e688e2994ecc430e087fe69df94cb20d00a6e"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-12",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-12.md",
-      "chars": 4159,
-      "sha256": "c5295b0eb3b4a4daa5ea858fba1ad1a8f89aeb15d11f5a28ac4f2a38b8c032d9"
+      "chars": 4157,
+      "sha256": "0cb4f49e792ba6d9b4f15feeac9cc551749383725c3ef5ea932920be6cd13aa9"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-13",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-13.md",
-      "chars": 4159,
-      "sha256": "14557ff15b88ff4bba7faeee12d75a25f3b8cc55b11f2c8c12585965b279001b"
+      "chars": 4157,
+      "sha256": "9a3cd27c8687cb8e252c40ae79a21ced35592d87122c4e04f187e012e15163b5"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-14",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-14.md",
-      "chars": 4159,
-      "sha256": "0e4adc85fc076f7425c575d818eb484a1f0ebecef032497af3b5b6417a388a40"
+      "chars": 4157,
+      "sha256": "b7512a4ab6e0960e26500aa71266a349143e13449f9705c3a7f06a06d79810fc"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-15",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-15.md",
-      "chars": 4159,
-      "sha256": "2a32057ccef1279f8c3f4d424506a93231f8f412b30a9237ef9c814e24bdd605"
+      "chars": 4157,
+      "sha256": "8612669c0e7f85f558457ea971c8bebc59a7a3a00677a749b7709c373a2ffd0e"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-16",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-16.md",
-      "chars": 4159,
-      "sha256": "84e342fdd972df4b03188ba27ee587f05f25e8df10e97435a8943b8da20c7060"
+      "chars": 4157,
+      "sha256": "aad988a2de92b88bfdc1b61d0a1c928bde97b8d31d63ed448e7a319c09bbb467"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::arastirma-17",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__arastirma-17.md",
-      "chars": 4159,
-      "sha256": "bd64fc6c0fba5e2303e384b51053ef692d28dabc8dc246d5b456378d42e15cb6"
+      "chars": 4157,
+      "sha256": "4d76401a2bb837d38070946cee573242cde9f4c3c184a28f420adf9a86663a5f"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-01.md",
-      "chars": 4135,
-      "sha256": "a34296302965dab532094592f6705aa943f42b1286a80c9eb64b16d26436ffcd"
+      "chars": 4133,
+      "sha256": "af8340c430815816ee04eef44369bb45298cfcea4d6c390b695fdda41fa02864"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-02.md",
-      "chars": 4135,
-      "sha256": "836bee9e4b35eac1b2a52dd8458f7061d7c2ffed0a529a86968ca28cd956d39b"
+      "chars": 4133,
+      "sha256": "9016716a1c68217b59be1ab4df2c392dd32754b6dbcec7739cb2876888aee162"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-03.md",
-      "chars": 4135,
-      "sha256": "ce638cc37534f89e748e6c2ccb7349260364e859b0a1cba807c259c4cf78c35a"
+      "chars": 4133,
+      "sha256": "41c1bcb35e55da8d68cb7dafe4cad3e2aeb2ad317b0a8970cba5932e304d4564"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-04",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-04.md",
-      "chars": 4135,
-      "sha256": "18669944452a18f2ec175dbf2bff20206fb4955ba47e0da07d52123e03a42f1f"
+      "chars": 4133,
+      "sha256": "48b56938f1356b505e1405a1d8612c14538093bed5a4eeb7695ddeb76f128953"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-05",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-05.md",
-      "chars": 4135,
-      "sha256": "b6cfa5c4910a37599ea8c445a0e4ff7e5bab3aced58f902cd740cb9860cc6604"
+      "chars": 4133,
+      "sha256": "244a758e3f5fcff6edcc0794c3adedad2ab8becc9497da37b4382ecf38fd3058"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-06",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-06.md",
-      "chars": 4135,
-      "sha256": "81402c4461c7ce20b4ff9f1d140343787a003be06a99cd39c7eb080181a235af"
+      "chars": 4133,
+      "sha256": "59a6e8d37d3aed7338f3462161248f304c8dabc65ade9d503fea853f0782587d"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-07",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-07.md",
-      "chars": 4135,
-      "sha256": "350e7158eec92e0f7a05a5f8981d37f4b352f61beac0eea8fcf8a070fc7f9bef"
+      "chars": 4133,
+      "sha256": "7eec21f4691c112c3df3f188087bb78cb5b2347ab849be6e58ccd75dd96de226"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-08",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-08.md",
-      "chars": 4135,
-      "sha256": "5b955c95213c6e888908a756f6f2cbc8f5c524a75c774cbbfaf5363d9b9b50af"
+      "chars": 4133,
+      "sha256": "97b578c8f52be4783f2685cf54e24b4f7d32ceb924410faa88f252bf43c2297f"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-09",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-09.md",
-      "chars": 4135,
-      "sha256": "0dc10751946ecd17ec6743e49cb193d99d858a6e60ac5ea13c23865a82899667"
+      "chars": 4133,
+      "sha256": "9359a27501f4e8923cf08898b7ee59fab29b139107601e473504005da1a0c16c"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-10",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-10.md",
-      "chars": 4137,
-      "sha256": "ba1cf5696f94c9dfeae87f8586b84be16d2efc055207dceffd15451a1d9b6c30"
+      "chars": 4135,
+      "sha256": "af682222c5a23bfabc1b4c601823e2b3fe8290594a40ef9d7f0b48fa828b3ee6"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-11",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-11.md",
-      "chars": 4137,
-      "sha256": "f4ff57c51358b93cf16e7b01713698a9c4c81a95845bdef724ac15f1d6e1143a"
+      "chars": 4135,
+      "sha256": "89681dcbe1763e4b9fd9e99bd462abb51913d10de984de07542dca0b620991f0"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-12",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-12.md",
-      "chars": 4137,
-      "sha256": "bda348902527a95168d61b61e1042e5b24ba64170516db6b2950c83ab46ab4a4"
+      "chars": 4135,
+      "sha256": "8de25951685a01283e6a240e938f20b88128d8ebf4ac79d8143f4216038ac98b"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-13",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-13.md",
-      "chars": 4137,
-      "sha256": "9a7a93a0b384ade9387a2a0a0c928c1f5affd9b0a22e63b3f845b343c73a0c27"
+      "chars": 4135,
+      "sha256": "b9e57628c1393d527777c2ce94c8c8ae81b6141aca37d52f238ffeec5c20cd27"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-14",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-14.md",
-      "chars": 4137,
-      "sha256": "4114604f50015e5865e8f6163bfbbff6b26dad18a1244a9403909a285ee2169c"
+      "chars": 4135,
+      "sha256": "c87847ba10c9788b6ed758b406e9677ed7865b85a23282348d025687ec4875a0"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-15",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-15.md",
-      "chars": 4137,
-      "sha256": "17a4b973b52a0cba6d5961c6874fc67ef309fde0949fa3e94d8659a2c4c5e1d7"
+      "chars": 4135,
+      "sha256": "a6f6b2bf755fc04b53be8be45284255e9f881b9e66f485971f32b2cf82f43855"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-16",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-16.md",
-      "chars": 4137,
-      "sha256": "1bea438cc4c40e583252b3adb2458542cf5fa4ee3977dc61533f04d8f1be77fd"
+      "chars": 4135,
+      "sha256": "977e3212db629a08accba4a9c7c98f0d1d3a2306c87fa8044e1d4e56fec750e9"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::uretim-17",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__uretim-17.md",
-      "chars": 4137,
-      "sha256": "6322c7ea0cfa755a2667b8eb68f1fc32089159566f89aaec3b11966a5aa96802"
+      "chars": 4135,
+      "sha256": "eb8ed2ed1f6b3b67639e936a4ed076efe3690ff2351180f0398373c0ef47558b"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-01.md",
-      "chars": 4140,
-      "sha256": "dcc9c22a11414bc7b9dadfc10c49d6e7ab88719c3a5613a296b5af223e8e2640"
+      "chars": 4138,
+      "sha256": "c8de6811d0c2458f5933f58bdec0daa9832642b323a2f34bcb9fea5ce8177095"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-02.md",
-      "chars": 4140,
-      "sha256": "f21c81c7fec3acd7c48ab1a17639d9c7b984ce229e5a24955b8e0245822c475c"
+      "chars": 4138,
+      "sha256": "0cfc43fee2e8818264d6eb939011be7760c14e7ff74bfdec188b67954e797d20"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-03.md",
-      "chars": 4140,
-      "sha256": "cf0dacc1789b245b33b09baf0971081756787039c90ca2d2db17e04f69e23390"
+      "chars": 4138,
+      "sha256": "9ea621fb89fea99c0cf1be024930a498e989c71bad363b9ae859f515fcab8e21"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-04",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-04.md",
-      "chars": 4140,
-      "sha256": "bc343fd20c3695ecd2b8a078162c844ad79a1c5d70fc2326abf11261374d9119"
+      "chars": 4138,
+      "sha256": "5663b4772546f05f712c6193ea37bfade892693ac3320dc8c979c626e66a58bf"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-05",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-05.md",
-      "chars": 4140,
-      "sha256": "ab0b9117c0a973d7e96b93ec7873d6fe915d140ca75f04f4908bae121a0f5592"
+      "chars": 4138,
+      "sha256": "ed688f0da603addfa1b7a048316ff86458813535df3e336d89324a65aefae3f6"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-06",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-06.md",
-      "chars": 4140,
-      "sha256": "768fc5627d0f8bb07e1613730796ce50b40b6868e510175206231a2ea8599c89"
+      "chars": 4138,
+      "sha256": "fb555af7c95f6fcd79b99a0f1560bceb43922987efe1ce48d6329f12e790ddfc"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-07",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-07.md",
-      "chars": 4140,
-      "sha256": "7656e2f4b4dcac36ed91a38c77e189c33e765a4a69fbbd0631af1aada15b1a53"
+      "chars": 4138,
+      "sha256": "61ca78674a7e458eddbd46139cf6436febb3c8a3ee5ff64db59715df6bcafab8"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-08",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-08.md",
-      "chars": 4140,
-      "sha256": "9e7b6ae7b41ed004b03a134a1375b5272e6fe0cc8f793176bb688b4af8074072"
+      "chars": 4138,
+      "sha256": "f8f85b616b82486cd6ad06ba590e301b261620ad807007598044927722a47267"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-09",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-09.md",
-      "chars": 4140,
-      "sha256": "3f1893fa807e50aefdb3b27b24b97c895210f22034908cf6b9d3fbc1f4d58088"
+      "chars": 4138,
+      "sha256": "7574a3b9603722dd0cf34e2977d23a941e8bb749d64509f623602fbf99ad39a1"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-10",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-10.md",
-      "chars": 4142,
-      "sha256": "ee1a87db2f042025f297a04a6120d9fbf28749152fb3992255c03f3176524e03"
+      "chars": 4140,
+      "sha256": "9be33084ce560541e2a4fe9ec7ea54f8bd6fc4447f866510d939c65f4bb771cd"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-11",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-11.md",
-      "chars": 4142,
-      "sha256": "e2c77bb26fdeb32cec5ecb43fda9438685cc0ae74c7808a23b1a29fe5d4a0f39"
+      "chars": 4140,
+      "sha256": "9976683a7b854083a5b9ee9bea8f43d8e6f89d7585da9fad965cfc18a5309741"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-12",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-12.md",
-      "chars": 4142,
-      "sha256": "e0c936cff859285abb3a5795aae96b13b11e8497fa938301e55c92adc6e1ec9a"
+      "chars": 4140,
+      "sha256": "041a27e8fc48c1990140a971bd5543abe515cb74c2741358aaee9bde3a1f2b09"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-13",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-13.md",
-      "chars": 4142,
-      "sha256": "3b3562c179602e2023dd713ef649049058e1d8752c8c08103f69e841aaf678ff"
+      "chars": 4140,
+      "sha256": "458e6dc3cf5feb34a1487b37f8fab0f1da94e409cd672f17d04c971b32fcb665"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-14",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-14.md",
-      "chars": 4142,
-      "sha256": "4787ace9353f653aedc085a1a0cac731cdc4dc3e37a19fff5b66e9462f02401b"
+      "chars": 4140,
+      "sha256": "6693831b0fbba81eedcc523b8eb25c6c71bebdd9b73487c0eef6b8aa01402b21"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-15",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-15.md",
-      "chars": 4142,
-      "sha256": "9878472f2801d01ba7d774790d4c712d30c941a1f1f9e710632dff4e7f10c516"
+      "chars": 4140,
+      "sha256": "6b8eb973da7456132bf7efe4989179524eaa8e1e7a715c3baa638aa4db2bf49e"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-16",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-16.md",
-      "chars": 4142,
-      "sha256": "7e96ba1e1b7750eeece43c7e96e598e31296ba34830f850d3566e904aa1ad0b7"
+      "chars": 4140,
+      "sha256": "b7d83e307aaba14d4e72e810269b50f15fb802446f0d18f474842e356c748a2a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::denetim-17",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__denetim-17.md",
-      "chars": 4142,
-      "sha256": "ab9102935955374cd3ee2a141a8ecfbe39c5389d4a246e844f6e418bbda7b09c"
+      "chars": 4140,
+      "sha256": "b8910018002be02816d75fc0030518e1bcd3e6917034c85ea9f52b88e580c704"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-01.md",
-      "chars": 4158,
-      "sha256": "bf607f95dc0719c9abd0ce77f905bc75dde619937b444f155d173c1e7fedc696"
+      "chars": 4156,
+      "sha256": "63cc427024e5b741a2555f4c22013f56f138c6a4c8b03cc44a1e2e6a3728bdcb"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-02.md",
-      "chars": 4158,
-      "sha256": "3f646e6ac38ade333786e0201910cc993fc1c765eb73989b097fb79890c46d0f"
+      "chars": 4156,
+      "sha256": "d1cede53aff579d7e115c81023e1318ea53e05881527cdcb26c77a4e2b6798d5"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-03.md",
-      "chars": 4158,
-      "sha256": "7afc313b3c74cba906074d5e7f1a4ede289dbe05c8b7fb714146fc051aacc51f"
+      "chars": 4156,
+      "sha256": "9916b47cc03c4cf1e55ff20dfa33b444b446eb5423cd985b0e10b03a34852c2e"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-04",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-04.md",
-      "chars": 4158,
-      "sha256": "5f9c24096c3c22240d34fc7e07b806cef06bc8514f34468c00898d498e7c9061"
+      "chars": 4156,
+      "sha256": "472ac3f549d14c09eee4e7525c9047e7dd1e582d00b756dc2e32a607b7a9bf1a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-05",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-05.md",
-      "chars": 4158,
-      "sha256": "4fcb6004e5000c8c9b306649eeccd3662c93459033968cf5e7ecd4ed89c67b67"
+      "chars": 4156,
+      "sha256": "eeec10d26715de5188de012a1986d211369cd12bb35efe7aabc50fa4fde18c31"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-06",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-06.md",
-      "chars": 4158,
-      "sha256": "ab26f3f952905bfcf783c9ce9491ad0f437d6dddee5ef904459381650d6430fb"
+      "chars": 4156,
+      "sha256": "fd30c0ac6b34ebc56b8518b3a83942778ae268249a69f4955b0abc73a6b8fcc1"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-07",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-07.md",
-      "chars": 4158,
-      "sha256": "d2caaa8a4158c8d6b1fe4299fce6917b0921d1cc967f1c2f6766fcb9ec7dfb44"
+      "chars": 4156,
+      "sha256": "0513c8a4d0e1601df5324882c857dcd0f64673346d09e7b255981703486c1842"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-08",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-08.md",
-      "chars": 4158,
-      "sha256": "1a2ec398e706cb411935423bffce22cad250946e26aca55346ee6f3659d353a4"
+      "chars": 4156,
+      "sha256": "64321e19ba8f154e74c513b6aba090f5a692836bcccb83221bc7ab2500a34bc2"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-09",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-09.md",
-      "chars": 4158,
-      "sha256": "d14666c21d67a0c4b299a4058f84775edd735c27fe76690dd4bac59bad0cd814"
+      "chars": 4156,
+      "sha256": "22be3a67b40e86d6a819060a3664778ec36298425354f29a31ba79623934ab25"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-10",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-10.md",
-      "chars": 4160,
-      "sha256": "cd59f789314dc3cb50935ec79f7a078da6be0fb21ee14ee9f7598fbcecd2cfb0"
+      "chars": 4158,
+      "sha256": "ac71163b05fee0f4fd0230656f1b37151fa66a38ef0f3ca9d474004dff181963"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-11",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-11.md",
-      "chars": 4160,
-      "sha256": "30c203742a310b47b0f0c5fd2028fa169d92fd4272306b9dde4f1983952e62d1"
+      "chars": 4158,
+      "sha256": "7425cdaf45f45661bf5047ccb541e5edcb42b49ea2eb18585d9242b45e75fe51"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-12",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-12.md",
-      "chars": 4160,
-      "sha256": "9cea1e9679ed7dc068ae0106ae80fb350b5eea0c24ecdb0b4d550630e76b5a42"
+      "chars": 4158,
+      "sha256": "97629fcd4738ddae10b252e25eddb9ebece40badd17c416cbb96ec7a89d2ea90"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-13",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-13.md",
-      "chars": 4160,
-      "sha256": "696a88b0014d6fe3734633e569ab1ae7ba881d86a7d14231301913dae20e7c5a"
+      "chars": 4158,
+      "sha256": "1fec45a6a894e557e10478c4cb7ea7ac405b1a5f57c63bdc4a9900cf7f54eb8a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-14",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-14.md",
-      "chars": 4160,
-      "sha256": "c1f2edb5252edd2a026e28369d98f067b5ae16a3d4faebdb2929502f2d7de6d9"
+      "chars": 4158,
+      "sha256": "cecb3f908d57228c0d05d812be9bcb21ef1d4928134f1c124f150fbe003a5a7d"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-15",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-15.md",
-      "chars": 4160,
-      "sha256": "f844afdc805c170da6592f2d7a6e16107ac450434086a70699a82dd760f6ba9c"
+      "chars": 4158,
+      "sha256": "c8da3b6316d3931e0884675c32305828802a52e7719329e9d9ad72d3a33de058"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-16",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-16.md",
-      "chars": 4160,
-      "sha256": "1b130f6b1e64ff98668ee4c1a1c06c21522d4cc7013638d61dd3d8a1e42877c5"
+      "chars": 4158,
+      "sha256": "fcdf283bc0cae6b974f49bd1ced4e2a1f28009752f1dde323635edaee0d9903a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::operasyon-17",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__operasyon-17.md",
-      "chars": 4160,
-      "sha256": "b3bf48a5c842a752a82ee2f0bd5a2660f933716f3f90fc50c4ea8bafc69ad5c7"
+      "chars": 4158,
+      "sha256": "a1a48e2c0684a8ea69969901fc2d6a36c5f1483028ba9f138ff4cf99e9b1f3c9"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-01.md",
-      "chars": 4119,
-      "sha256": "7f7e9798f186ef4935ff9849d9a8064ed28ec5502c18f8b876749111c53d0946"
+      "chars": 4117,
+      "sha256": "03c4604edda3b085ab918a57f31951733df98b9bc27b3bf60de1e862312c7cc4"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-02.md",
-      "chars": 4119,
-      "sha256": "b7eca294397b748357eb87f573fced3c3395a6543bdeb3121c868dcbe840f4d7"
+      "chars": 4117,
+      "sha256": "c50d7075ed59c2634c10e1ebf45eec86ca62cf68c2107b60c42638253703be89"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-03.md",
-      "chars": 4119,
-      "sha256": "70a73f1851a4f10421e62134f8495fe5164e56844b94f41aeb193ae5046533b3"
+      "chars": 4117,
+      "sha256": "d5b7bf3e5e0b64a4db2b3599fd31f438cd1efa9ec38e6e7ee06c086d157b5bcd"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-04",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-04.md",
-      "chars": 4119,
-      "sha256": "09a783a63b60a8d68374b652515c9da84017271aba7af2bb455fca3abc47fa81"
+      "chars": 4117,
+      "sha256": "27949b3d25603ed4d52025c5929bf6d86b907f3fc64b6601ea8cf43e68d01588"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-05",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-05.md",
-      "chars": 4119,
-      "sha256": "bce61dae0fc07d700413510df000d02cd754588769c600d044e029f2da773e97"
+      "chars": 4117,
+      "sha256": "c9b40b362720a5f212aeeb33278a4e422205c882b3649b1a36acce0b211dbb2e"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-06",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-06.md",
-      "chars": 4119,
-      "sha256": "d44da7f639c49e11270036439f743904a7a8d74f287f2062cceccccf79047fe2"
+      "chars": 4117,
+      "sha256": "d66a64824239076f20fbd8b9c599c5a2c626d167899bb14e1118822cdd2d240b"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-07",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-07.md",
-      "chars": 4119,
-      "sha256": "958543a786ad43a95f908850aff6c24aca16de56ee4a215890cb7325e8caa21b"
+      "chars": 4117,
+      "sha256": "81b4cf3ed1d432af3c7f8b45a385c60b7aa16c23a0538b0b0b4d19efaf246daf"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-08",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-08.md",
-      "chars": 4119,
-      "sha256": "36339f6e1bd5d1aace4f5a8668583a97028b7b9511366971a732b81c2f5c7cd3"
+      "chars": 4117,
+      "sha256": "9a96da6b83cf938351d9ce4eab3a6f7b749b9d771387317536f70e208520fdce"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-09",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-09.md",
-      "chars": 4119,
-      "sha256": "0d6d64063db8d1cfc5375f774f9abfaa745492a6e8cfa1fdbccbe441515e4ab0"
+      "chars": 4117,
+      "sha256": "6200d72c085d10cfdaa9d16ef5618f6a1a5ddef43577a138a93fb2ccccc72455"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-10",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-10.md",
-      "chars": 4121,
-      "sha256": "465aeed17191675dd6835253f1dda21e9115e031524132198c39187f8a8e46fa"
+      "chars": 4119,
+      "sha256": "7788dd5fc1e50c7e672cb3623993c600f52fcd24171fd1d59bbbb130ef9bfe4a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-11",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-11.md",
-      "chars": 4121,
-      "sha256": "9dd15bb525a0e888f3350a1988953033bf895a30d1198976969678f2c02d05c2"
+      "chars": 4119,
+      "sha256": "ed2297d9e45a856cc6b6f9b1612ac7e72b363d7fd28898ad7f4df7207308677d"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-12",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-12.md",
-      "chars": 4121,
-      "sha256": "17d4c2def7745000ff5d073b3827567544b3d0566ca8350594aa960a78c5de41"
+      "chars": 4119,
+      "sha256": "6c896c4d0180363507ae6d0dc541a00a578af3fd2404ebb40675af1ba4df9007"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-13",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-13.md",
-      "chars": 4121,
-      "sha256": "9aa2a736d852db5539f85c24e64067152b25064b6ac08806e490be706f3d768a"
+      "chars": 4119,
+      "sha256": "d7e7bdcf51003faab686db7be7ebd2bc576cc7680540b44f3b0fa194a3a8c493"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-14",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-14.md",
-      "chars": 4121,
-      "sha256": "19fcdeec519954af7365af7f6cadf24363fc5b44655a83a490eb9d8ab35faf7a"
+      "chars": 4119,
+      "sha256": "f125599d03d54210630fd2df2dfd5daeb9ce79e2915feb3938383058f063bb74"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-15",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-15.md",
-      "chars": 4121,
-      "sha256": "8727ff2317163171a1eeb495f5f9a87ef9552642415b02e37516d7bf3cb4e326"
+      "chars": 4119,
+      "sha256": "8b513bc7382af461635e4f274ecf5f88f9d7f78d4443968e36daeb6fdbb8fb8a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-16",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-16.md",
-      "chars": 4121,
-      "sha256": "60dfa3be0eb1c85fb630a74d5486a9d7bb98016112003cb708a8a2dbb40102ea"
+      "chars": 4119,
+      "sha256": "f3decf3a750e310111ed83560f0c72ba2cc2530ad5807b3fa45794074b15ac7b"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::gelir-17",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__gelir-17.md",
-      "chars": 4121,
-      "sha256": "e52a20798abc88b2bdbfa677ef4bca5db77707cc3c15d9aa3100ccc3b6cda608"
+      "chars": 4119,
+      "sha256": "e7d52c849858502b66fd1dd3a4b2e2580fe54464e5525cb818547d39a6a7cb47"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-01.md",
-      "chars": 4152,
-      "sha256": "5e2c7264c384e6fe1b7e7f429fa4539ff205a24c4c29d198e6f715fafe57d603"
+      "chars": 4150,
+      "sha256": "13eb23c3c8b91ebac8c2f0b7bde565f291bfe104e93b423637a6bbac680acf3b"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-02.md",
-      "chars": 4152,
-      "sha256": "af8fa9190a7e65ab20219052ab9b155cf4ab85bc20cf99f94f3d6ef16b1aee08"
+      "chars": 4150,
+      "sha256": "e07676c004379b75c1a21f8af425318b1207ceb35c3bdfbc9c886b327fc5487d"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-03.md",
-      "chars": 4152,
-      "sha256": "398d7e0e3b8003d5a52b1646074ca2db7924be7a202b096bdfe852db1b92b974"
+      "chars": 4150,
+      "sha256": "929f829ec56f8caddb6cee9fafd06569b1fd585391db8ba1b7044ede4606f0d5"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-04",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-04.md",
-      "chars": 4152,
-      "sha256": "c242222f694b7daee9aa78291695aa652fa21de6e60224332960641b15b15601"
+      "chars": 4150,
+      "sha256": "135a20812e391320be1c627448f126c09054cc148be83f66984bb92f4e0d0428"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-05",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-05.md",
-      "chars": 4152,
-      "sha256": "860998f5d695c33b70e0ce97034a533b56b3c90d63a8f19e3f331bedc920636b"
+      "chars": 4150,
+      "sha256": "622d264f572fb5a98aca7d824ca36000c67d8b5ffbd2f3973c09e0a83652fee6"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-06",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-06.md",
-      "chars": 4152,
-      "sha256": "041d428140c7a44807e56ba5ccf08b3c8b8385ab2e74d69e38c8bc132fe2d7e6"
+      "chars": 4150,
+      "sha256": "e12d99fa3ab5e7b436eb35c8fb606f874558b04ec5b34fc8156bbbcd8fabf904"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-07",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-07.md",
-      "chars": 4152,
-      "sha256": "c9bbdd19e6d5a04f09d120251503bec6c49e335ff560cd96486f881281eac235"
+      "chars": 4150,
+      "sha256": "a102d97d97d162ef0c4a53895a0fa784bedb56a6508c5571d0e45ef4d1aa8585"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-08",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-08.md",
-      "chars": 4152,
-      "sha256": "63ad776140378e92877ae0efe26947d20c46d55e04464d32fff062f79b7e6807"
+      "chars": 4150,
+      "sha256": "58093ef0e5871b0a2fffcb7e38a45c61b5d3048b22c7866b6ab5296a93c6fab5"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-09",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-09.md",
-      "chars": 4152,
-      "sha256": "91cc190f4c95c16c5403a0c0fa82ce17595f85111bf361f73021eaa70541bb4d"
+      "chars": 4150,
+      "sha256": "c1cb1eb636914081e77ddffe6d0ebb0eba9759cd6c94b5dcdf94ad01ae5577e1"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-10",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-10.md",
-      "chars": 4154,
-      "sha256": "0b97bb0d7e85d3fbb0c8a60401653d45818969c56567a362b7b6689552c4fef6"
+      "chars": 4152,
+      "sha256": "e17398d75c948d75759726a1bf677b490ab2833c8aa5c7a0f33d0bfc16edfeea"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-11",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-11.md",
-      "chars": 4154,
-      "sha256": "8a5a8ad801043bed1d61479357f9d1d29e154f5e141d2639445e757982a72b7a"
+      "chars": 4152,
+      "sha256": "5d47071e2286a51b717fb4740ed96090e792a687c73ffaee6175dba8f51c5ea5"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-12",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-12.md",
-      "chars": 4154,
-      "sha256": "f87f094b0ce3b2b42909eb879b5d9920355019c57629450ecacd33bc20b1af40"
+      "chars": 4152,
+      "sha256": "e227d8fba55980925103120d926646b7982b48ad3537aeea6f7fd7a59e2873bd"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-13",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-13.md",
-      "chars": 4154,
-      "sha256": "8f6a50dff7e3d3fe74fa360565489ebf74f21f64bd48f8bb5be782803e47d07d"
+      "chars": 4152,
+      "sha256": "a2f92980f89c946bb5961b50a88970ca5da6e2d45c388e911ab21269414ffd2a"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-14",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-14.md",
-      "chars": 4154,
-      "sha256": "a1c3c6dcd585e3e2aab3c3d1544e6aef2cde822f4faecbe362c89186fba76dd1"
+      "chars": 4152,
+      "sha256": "8c9d9baa6dddba2e277f67c6f011d862ae37cb183ef386e760faa9ce05ca8728"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-15",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-15.md",
-      "chars": 4154,
-      "sha256": "5ec1f84362dbe9cb5ec9d24f5a35a86d26b81d28614a1f6862ab457575aeddfd"
+      "chars": 4152,
+      "sha256": "aa631b92b1517be188e91f4a934b24b1bde149039135505481045f1a8b0aac02"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-16",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-16.md",
-      "chars": 4154,
-      "sha256": "9f4cd0dc94981d4c70834a5299140a83019f074e99cffa35a5b4284023871726"
+      "chars": 4152,
+      "sha256": "742939fe14dc671232523f472a38d131f3f34b00c434e891d116e70569d564f7"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::iletisim-17",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__iletisim-17.md",
-      "chars": 4154,
-      "sha256": "86d1db78162cc9a105609d033cb53f7f5b3dc073a7e4015374fe66636d87f586"
+      "chars": 4152,
+      "sha256": "2ba9fa6e82b750fd372ec493b605b9cf5683b1687fe9621119952f5ba99d1ef8"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::ozel-01",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__ozel-01.md",
-      "chars": 4112,
-      "sha256": "12b719baa427710851b4617528d3d58880d2639f17f9e3495318f843acb34d5a"
+      "chars": 4110,
+      "sha256": "4dfaed75b14f76ef0db3f1c9586558fb5f59dbb5e1dabe1692a153384e1126ca"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::ozel-02",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__ozel-02.md",
-      "chars": 4124,
-      "sha256": "fddac25c537a8c480c77cf4c26b936c75a89d3de26fdb57cf502b870cfa90d89"
+      "chars": 4122,
+      "sha256": "51cad5b44541eb48729abe6d3c138ba43e3b9d5344a7a08f5242574e2f8aea46"
     },
     {
       "id": "INF-MCP::bağlayıcı-connector-uzmanı::ozel-03",
       "path": "uretim/promptlar/INF-MCP/bağlayıcı-connector-uzmanı/INF-MCP__bağlayıcı-connector-uzmanı__ozel-03.md",
-      "chars": 4096,
-      "sha256": "3bf8b814755db038af53ce013ea907653f720378d1c60d9ad139d3c03ba1ebf2"
+      "chars": 4094,
+      "sha256": "7787f0c8e3d33fa6a8c3da4be02a276a06946d711e3b03fea7c143fbfffb78b7"
     }
   ]
 }

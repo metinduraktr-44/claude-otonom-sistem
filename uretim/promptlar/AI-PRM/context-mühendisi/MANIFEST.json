@@ -2,739 +2,739 @@
   "rol": "Context Mühendisi",
   "dept": "AI-PRM",
   "adet": 122,
-  "ts": "2027-01-01T05:35:50Z",
+  "ts": "2027-01-01T06:07:54Z",
   "items": [
     {
       "id": "AI-PRM::context-mühendisi::strateji-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-01.md",
-      "chars": 4032,
-      "sha256": "e49f511822c2345aaf020d090f199048e064f6c315e79eec996ed20b2f175a81"
+      "chars": 4036,
+      "sha256": "a858d179478aa2012095564083d386c435986f30180a78be78d6132473907276"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-02.md",
-      "chars": 4032,
-      "sha256": "ba939c528c8aae079232b382af95e823bf74149a4cb8f4a9d08ebe86d50dc457"
+      "chars": 4036,
+      "sha256": "e46153e8245abf174b5d27ae51a727c24553e7f3539eea6b520548b79c87c921"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-03.md",
-      "chars": 4032,
-      "sha256": "c7fdc54d67431bf256399528ab61404e4a827f9c575b760ce572a11fbb9217c4"
+      "chars": 4036,
+      "sha256": "0f1ff079e062a147d56f1f0bd730477c891df8ad2facf408d4ec66bc4ebcf9f8"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-04",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-04.md",
-      "chars": 4032,
-      "sha256": "797c4631352b69e658e2d0d4ed105cece06c519bcf1dc2dac26bcbce9103f903"
+      "chars": 4036,
+      "sha256": "b64c2c8183df93c7a0cbf0a817ed0a7bb848d544a66339e98eeb9153b32a1bef"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-05",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-05.md",
-      "chars": 4032,
-      "sha256": "8d979ea6966643fd0ecc5923a861b9d9e94191dd9748fa4c3c3049af0f89b072"
+      "chars": 4036,
+      "sha256": "1c00c7eb2f73587fadc8493ff3afeeeb2957ea81bd6be716562a9dbbb9bfbdc0"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-06",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-06.md",
-      "chars": 4032,
-      "sha256": "3675af865be80d65a23b690c0ebe01427878320a01ab9722b8f076dcba0b0380"
+      "chars": 4036,
+      "sha256": "ef218e0b1451684dca6055314e7ba170f07238b31781f6aabea0225a528c5b2a"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-07",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-07.md",
-      "chars": 4032,
-      "sha256": "d86af222eaecabddcb8010c590cac26f8a34769b94d2b62a81597e1edbc1f83c"
+      "chars": 4036,
+      "sha256": "75d67d056eabc73b1ea70f16ac3e666b3eec688c57ae1e238af3dce707af5329"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-08",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-08.md",
-      "chars": 4032,
-      "sha256": "dfa34cc4fe99a88ff9327d060ebe52d1f1ba3a9a25c8abf7ce022543abbcace7"
+      "chars": 4036,
+      "sha256": "ff9137d81654eb78c2cbb63ef793687f8027c57242367fe712a41716c0d0e26d"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-09",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-09.md",
-      "chars": 4032,
-      "sha256": "a56453c4c9f55017d0f67a33f237af9998fd07e70f287a1ec77cb6ea265dab16"
+      "chars": 4036,
+      "sha256": "5dcf094186a600dc8abe555279a97596d96392dc7ed9010167f2103bb8ebcae1"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-10",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-10.md",
-      "chars": 4034,
-      "sha256": "93f77ff5fb1fd3371474c8ea15477b015f004063bb6f8892817c59528b7b627a"
+      "chars": 4038,
+      "sha256": "e2fc666b45e2299546ce65108843bafd93377d94bf9115af052fa896ef0575b4"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-11",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-11.md",
-      "chars": 4034,
-      "sha256": "3b63009239aa31a663b908026b533805240212cb635125912fb65c8e626b0381"
+      "chars": 4038,
+      "sha256": "74ca10dd7460681908d2d693f87c0f92d03cf0853cadb4f36215849b6658fb04"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-12",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-12.md",
-      "chars": 4034,
-      "sha256": "5b07dbc58ad460b066b6166fb5261c75c76c15a238aa275f998640cd248dfee9"
+      "chars": 4038,
+      "sha256": "3a5e520d4cd7fafec83c50f3a1f9542888b2e8fde525a5a8214c377c37e3f99a"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-13",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-13.md",
-      "chars": 4034,
-      "sha256": "ba3d7884d94699ce009eea6896e7c74094f84048a44c16f67cfbf26f2cc5e8bf"
+      "chars": 4038,
+      "sha256": "0bd371e9dddb50141cd8fb3a47fb156c623144c7729761a021a301996b4c6a81"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-14",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-14.md",
-      "chars": 4034,
-      "sha256": "949d1d736f6f84ab5494bff9159f64c62ba27571c2492b8768a95ea4dd7825bc"
+      "chars": 4038,
+      "sha256": "0a7a65ff85735ece8e0d3af3f5517ec34a12e4e0c1a4938c6a96f9a82cb2d6ad"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-15",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-15.md",
-      "chars": 4034,
-      "sha256": "298f7755cfc0d460ada8f5ed8e2d052393293dc42d0300ab1b53a8bc6eb8ebea"
+      "chars": 4038,
+      "sha256": "a13dce3f30159ca4dd27fddd63bb3ea0b5f1bf07e1d93f1a57a1f3ad9de39938"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-16",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-16.md",
-      "chars": 4034,
-      "sha256": "6b07cbce6611ab1c611d1622bc8c60e164760711a60fa53b09deb4fc43ca8bef"
+      "chars": 4038,
+      "sha256": "b83ffe3ed51ac2edfa3396a61b7f0283a09619bf01fe60b1aadd84ecec2ec783"
     },
     {
       "id": "AI-PRM::context-mühendisi::strateji-17",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__strateji-17.md",
-      "chars": 4034,
-      "sha256": "b711a2f390b09bdbb5fb32b0c2ed71459c3cd86a4bd5664c00a0965b7cd06277"
+      "chars": 4038,
+      "sha256": "318fea6d5ad3237b5759a1fb74d79e1f78cf5fe7c996e86d9696310a92e79479"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-01.md",
-      "chars": 4027,
-      "sha256": "335bb8c4bb46a4690f0c595a1231053c6bd0353dc0a190d8218c777531d1dcdf"
+      "chars": 4031,
+      "sha256": "b76cebdf83f26e8763ad99f4ca4eac78b057a370b619703b85d1c7c6798b79c4"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-02.md",
-      "chars": 4027,
-      "sha256": "e4aa5e3fe4f122cddc7ab21d8b659ae6643949e26f2b3c52a4f251ab52c0d3a1"
+      "chars": 4031,
+      "sha256": "6e9672933a25a0a552795ebd5f127fb9669de5edb0ecbcc0b6db667913cb6f4c"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-03.md",
-      "chars": 4027,
-      "sha256": "bdbf915be77d24822f7585906eed9bf69e8423fa265469836bc3191bd38a813c"
+      "chars": 4031,
+      "sha256": "8ad4d5cd50785788ca1ea6f2caa5c893e063bd27f45f2b9a1e6886b259fbfb57"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-04",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-04.md",
-      "chars": 4027,
-      "sha256": "c09b8b8b60d46a8b0929441753923f3f37c69df6e593e2270dc6afd44b044504"
+      "chars": 4031,
+      "sha256": "7bec1ba96c829e3d2d0e1fa04caec8ce47258d58b5c0abb2929a1bd4db886f2b"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-05",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-05.md",
-      "chars": 4027,
-      "sha256": "30dffb42aec5765cf3fdd71b45c632d9933b3d0c8151b6b49a2a78d70e4ab296"
+      "chars": 4031,
+      "sha256": "75651d58b32bcbc18dfff10e165fa008661d3f49e45ed36d2b98e9590d9ac619"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-06",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-06.md",
-      "chars": 4027,
-      "sha256": "5254af623fbd1b76d5bb6dcb7e2ed8d3b153c37d92e610f35aa2ce99fc34b5f9"
+      "chars": 4031,
+      "sha256": "791862ab0cd41ad3b798af2ecbc43c65c290a548b5d0c5c8c41d201125c872d3"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-07",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-07.md",
-      "chars": 4027,
-      "sha256": "4649e6744dfa0dd81d4f672bf62579842ffdae87b8f6779c88108636f800199d"
+      "chars": 4031,
+      "sha256": "e1c9a21c5ed992ed840b292e4d7a39e99c6e4dbe65c0ff8b900639e02e43ae63"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-08",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-08.md",
-      "chars": 4027,
-      "sha256": "1bb6ed12ea4fab3f130a834503cd9ddfc69d07515c8d60aec6824c5f211b615a"
+      "chars": 4031,
+      "sha256": "d01fa25d27f277e0ce3999e9e795cc6f6d424ae74cd0029510f5e3f8579d437f"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-09",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-09.md",
-      "chars": 4027,
-      "sha256": "e221a722f68b2d2e603e904557368445f737d0b7bb1e26e999daef783f86bea0"
+      "chars": 4031,
+      "sha256": "fa08d7d8b972602801bf94057c70090b02d38fe6bc897a770008af3aee204a94"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-10",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-10.md",
-      "chars": 4029,
-      "sha256": "d05642cb362e9140b073aac23740560981696c2696fec7373440f569619f0f9d"
+      "chars": 4033,
+      "sha256": "78c8edce6fc2d8623f7bc81654298bf00fffd149a18a00b7038e83fdf87d8d8b"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-11",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-11.md",
-      "chars": 4029,
-      "sha256": "8a6358b1798a6f3e3df4eb7d8c91693bb38b380d1fd0709e83eea6070febf49f"
+      "chars": 4033,
+      "sha256": "75338a79c0874460d3b0ba18092117266a775c69ef1ac7634cab6544881b43d9"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-12",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-12.md",
-      "chars": 4029,
-      "sha256": "b7d762796aa03f01b28a7149ab3a0d2933335e99042e5abb1105c35513f86196"
+      "chars": 4033,
+      "sha256": "d63ea072bf005be509da098cfcdb6159650749f114d0080befd53144d649583c"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-13",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-13.md",
-      "chars": 4029,
-      "sha256": "f55a9fb5c8850293f067d8c1c0a949d764961a018155f2d71f943cf9658ee139"
+      "chars": 4033,
+      "sha256": "aea7e4f115a5d38c28b352a1e6191317557a0f467ea1872cac4c5a7608dd55e2"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-14",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-14.md",
-      "chars": 4029,
-      "sha256": "3aa3fde07397539bb59f11477bd8b4a8b3fe93f6e9ca934401af7eae0e76fadd"
+      "chars": 4033,
+      "sha256": "cf2fc5e21ac2983671e8c87242c7785910d2d3f50aeb30d8b038f0d273efe2ae"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-15",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-15.md",
-      "chars": 4029,
-      "sha256": "6d4a628ac8be818bd2120c03e0ac8a99755432f78832cb03a80b4f6c1bfc5d53"
+      "chars": 4033,
+      "sha256": "ee2e6279408b712b3d3ecde2aa37af17b765d36c5b5af2e5775e782d4a5c6ce5"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-16",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-16.md",
-      "chars": 4029,
-      "sha256": "c2da2fa0285380ebd0643a28c2814e4bfb17d01d90fea411aa315a1196885485"
+      "chars": 4033,
+      "sha256": "1139e4e53934f22773fa1feaa9c4f8be6144b7f244ea89eee20eef92099f0595"
     },
     {
       "id": "AI-PRM::context-mühendisi::arastirma-17",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__arastirma-17.md",
-      "chars": 4029,
-      "sha256": "74c85baa19b2b09b112497d758bd40eef3817fc9c7fc262715b0266d933385ac"
+      "chars": 4033,
+      "sha256": "258c629ba01131216e1f821eef65dc30df0c3da8d540db109ac3ec1c98c14c36"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-01.md",
-      "chars": 4005,
-      "sha256": "97349ee526091e1739cbb10cddb76cad92e1e8245ec50c3ae4bae583a07c609f"
+      "chars": 4009,
+      "sha256": "8aa666317de8c628ff854b9937c677e194e17d22b33355eef201a3f221bc36a3"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-02.md",
-      "chars": 4005,
-      "sha256": "53c2ea09d56034d5d5eecd4dd42b718b3845f3519c7207b06c4a85690ae32ab0"
+      "chars": 4009,
+      "sha256": "7e53563beacfef940da230b8db57e99749629b64d0a3f96c65820fe3cd50c007"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-03.md",
-      "chars": 4005,
-      "sha256": "c1fdcf6bf3230bc361ced5246b37b6814834033c06c102c02ba434b8c33fe87e"
+      "chars": 4009,
+      "sha256": "5815723a0a7f4f5ece2b8645387f5c4bfe43fae45ce17d0762637b523e95af2e"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-04",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-04.md",
-      "chars": 4005,
-      "sha256": "5c48ce735fdd0f4db1eb75518d045bc05758930e351ee6f4440b2274780ebe52"
+      "chars": 4009,
+      "sha256": "70acee32e759f1bc023c9c3f8d062c81ec3dd31cadf59efc33446c59f71091f3"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-05",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-05.md",
-      "chars": 4005,
-      "sha256": "1bba8c3eed8b282309a8e4b56a9a8c47069809a992b89d7927b8c2272848de82"
+      "chars": 4009,
+      "sha256": "012df62c9d31699c49e0a82a4fc13698c8d41686920fdf11e1e54b35eedfdadc"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-06",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-06.md",
-      "chars": 4005,
-      "sha256": "8eb9d7a8fdb22203c1b06b89e802bcb93a29857179e9a8c8cf44bb50bcf44bc8"
+      "chars": 4009,
+      "sha256": "be92aa206f1ea00a925005d2188baa97bc432fbe0e2d306205cf01d99022bfac"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-07",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-07.md",
-      "chars": 4005,
-      "sha256": "99fa52af692f5e779cbdf7b9769587a34bb432e478c162485696b3628e08e513"
+      "chars": 4009,
+      "sha256": "6c50c9a8b96291f99b24749a3d61fd2ac10e6c572a2fb4e0a3c67952b6fe2eb6"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-08",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-08.md",
-      "chars": 4005,
-      "sha256": "63f3f207b3130937bcac5e0c1d772972ce04298e40368b279de941110f9422cd"
+      "chars": 4009,
+      "sha256": "afa5e881641d722a15d2b5e6209dd00e0362074bc13280633787364beea0be76"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-09",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-09.md",
-      "chars": 4005,
-      "sha256": "08298ed6e2283bc48fc1a0b172e1353b9f2f9f21c84391bd2ba1be3b2dcc6d4f"
+      "chars": 4009,
+      "sha256": "49c94e705b30db5eb9038b4267f5d4d932662735fb8ab86bddaa6895257c432b"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-10",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-10.md",
-      "chars": 4007,
-      "sha256": "c163f11e7ae019c0bd8ca871e51355d1b5c82c24c613432220d3bab5e81e33ff"
+      "chars": 4011,
+      "sha256": "2fa104917cd0fae62e1c27d80c8a6419f08c21cc551f4fb4de258c48c4c872e7"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-11",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-11.md",
-      "chars": 4007,
-      "sha256": "18565b268a29321f66aa412cd1911caba08afbc37f8d071a4e1e43527b37b8a5"
+      "chars": 4011,
+      "sha256": "e0d7d468021e76e914a6a45b65f62643c0c5639026d414382e16ba3addfca61c"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-12",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-12.md",
-      "chars": 4007,
-      "sha256": "1b54edd36fabc9e2c4460210282c6192b1c08c426e6e5b3984dbb8885a5df4b4"
+      "chars": 4011,
+      "sha256": "d81920fe15e59c3495c7611dbb3ebb82ac3dec3c6c2341bc96e2f0a8cd28f337"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-13",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-13.md",
-      "chars": 4007,
-      "sha256": "0a6b6d4bcf02e4cb5d7c41de3709858e0b49aa4147e315037da6b1a369f004c6"
+      "chars": 4011,
+      "sha256": "0f6b057666e78ecc4aa2eb3feb4813dbebf43ef8d38105e082aead7dc77422a2"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-14",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-14.md",
-      "chars": 4007,
-      "sha256": "13ab8a1996250457c14b9ca070c5993214f9328b38fbd980ccfc50361ced4de0"
+      "chars": 4011,
+      "sha256": "2b5c6858c6af7658d9444a1e99b1d8adc465669e7f3257cd7260e38780364d0d"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-15",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-15.md",
-      "chars": 4007,
-      "sha256": "18ec4c19e593851a74a3cca180711611e2ac5d5bd3d9f81f63a3cddbc7531513"
+      "chars": 4011,
+      "sha256": "5d13269c3de0f2908e41a4353e675f5b38d4b70767a7a31d07f259ae39b5f376"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-16",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-16.md",
-      "chars": 4007,
-      "sha256": "dee519b778853d96da1ba0dfca65e49435a040a3ce5e7466e2858613c64ff9dd"
+      "chars": 4011,
+      "sha256": "f65f46979f3bc3a8453020cff40451b65460fd5340fc6bd42d90cd121ee3b4e7"
     },
     {
       "id": "AI-PRM::context-mühendisi::uretim-17",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__uretim-17.md",
-      "chars": 4007,
-      "sha256": "45d97fe5fb2d24a0f1beccade2349db13160cc901eb443e0e88e17d018906072"
+      "chars": 4011,
+      "sha256": "089e9f638c95d3ad390670d84be08714976fbf6edca28e5b2b85cf0ccd16fcd9"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-01.md",
-      "chars": 4010,
-      "sha256": "bcf10bc3b4a0fbe74742da8ffc1b0ada14b1eaa01da857b6a94dbb8917437a93"
+      "chars": 4014,
+      "sha256": "2d64b7012ce9f83e4d3bf0fda22d5874dafe999cfad5d70e8e1a49c6abf20429"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-02.md",
-      "chars": 4010,
-      "sha256": "ea095668688df1db804cc22980f54ef0974d812abf78a43a012de27b172e5b0e"
+      "chars": 4014,
+      "sha256": "067ae7075b0ab10e11430f629b0dd236847c64fba6635e06f1d4749893c766c2"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-03.md",
-      "chars": 4010,
-      "sha256": "cd7188f91dea064955892b41aaa4ae7242043f1da8f5649a5cb90d815ddb2a25"
+      "chars": 4014,
+      "sha256": "76403a1ad714c1e973e2eef24b47e5d637ab1b45c1a97ec8c3015d6b18980687"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-04",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-04.md",
-      "chars": 4010,
-      "sha256": "0944b2a19e68ab5461e5a2ea2f953f471d44c81471d2aa4c78ad1f0735bc3441"
+      "chars": 4014,
+      "sha256": "680c7c6196e84ea0a8d0a4662e4aa632f04e7aa3d122d3da47c625a1b04b4581"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-05",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-05.md",
-      "chars": 4010,
-      "sha256": "f8cdadd914896e404763891fc844d5faefe267b7db4c59030d9090307d0efb52"
+      "chars": 4014,
+      "sha256": "c3d9bdb3bc3fdb6a033ebad421ee418cb4ff273affd9e71a227b5dfa1a5e78f1"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-06",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-06.md",
-      "chars": 4010,
-      "sha256": "b347c2e1266e7e7d7ed38584372d5b08547efee4a2c21bf6d44675bdfd0818af"
+      "chars": 4014,
+      "sha256": "afe5ab597c6cd3a9108d2626fe08cd2151dbfded9a45b2eafc197023d54a7a17"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-07",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-07.md",
-      "chars": 4010,
-      "sha256": "471ad59dd9616d88cfe1bd3d54d9cd6350b9449b080a529afef4e3a1dbbe28ac"
+      "chars": 4014,
+      "sha256": "a39f3038a8018d44ef416b283f58646c31863538e72308dfe14a5f215bff975e"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-08",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-08.md",
-      "chars": 4010,
-      "sha256": "614a4b78430b64370ccb31eed05dcb9163244018d936d8732bce5a010be1b91b"
+      "chars": 4014,
+      "sha256": "429f180e4da8f8bfd1550e1f7a2433b0ca2850653bccb8b78e130f482edf2217"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-09",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-09.md",
-      "chars": 4010,
-      "sha256": "3f29d7a444050c87b1d418eef039f1004c61106b45ad50be541b95e096fd9d97"
+      "chars": 4014,
+      "sha256": "7a1eb5b87f490cdc7aa3bfb22b7c55f347d00a06a5d52f1e6eba8309c54d127c"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-10",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-10.md",
-      "chars": 4012,
-      "sha256": "0824657bae2456e6e9fc08ec9ec1bc4752b3145f04d6314483c6665cca75cb50"
+      "chars": 4016,
+      "sha256": "119bfe443d364752e392c3b2555bfb7f915302ddb28fb54711b7b6479d7c7212"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-11",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-11.md",
-      "chars": 4012,
-      "sha256": "6df812e6a2ea8e2a7a5622e61f3561e6bd4dcf8a95e4101949c087ba4f9dddaf"
+      "chars": 4016,
+      "sha256": "e279e70951ce6602a923b1c1c840ddd211b411c65c03889dfccbe615f8412832"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-12",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-12.md",
-      "chars": 4012,
-      "sha256": "c6a95a5ee0d4ec99c5b2d5f816f18181f09a33dc77f814e2379a5b5f0a38ad9f"
+      "chars": 4016,
+      "sha256": "a7e785a29fe6fff617699b0b1c2c951efec534067dcdf1b0b0e36fa9af8b11a4"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-13",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-13.md",
-      "chars": 4012,
-      "sha256": "97f89949934b2796b7c0dba477519c2aadcc550b00edfddd403d98805fc90052"
+      "chars": 4016,
+      "sha256": "5fa21db92be9c8f024a0965a2050631ced1457ddd8c5c7efaa176be5818cc797"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-14",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-14.md",
-      "chars": 4012,
-      "sha256": "0318ec2a78e44eb73ba494558313f594dd1cb81e684250328c891bce0d396c5d"
+      "chars": 4016,
+      "sha256": "345ec9c964e1e88c0125eb6796cd21748a83b8783e936ad66b29a291220e03e4"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-15",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-15.md",
-      "chars": 4012,
-      "sha256": "4774d1558ad72df4d84a1bba3fcfddaae9f876ff0a061be8d81e3691536a3a12"
+      "chars": 4016,
+      "sha256": "1cecc2a7eb8def24627af4d47f4862f24dac1aef1fd328e8a6cecaa5f3432352"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-16",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-16.md",
-      "chars": 4012,
-      "sha256": "7520ac420c232076a1266296adc983557092c20a70bb832d1712b486d5b14c82"
+      "chars": 4016,
+      "sha256": "b5094b7dea27b406dfe8053e51f2f1f3bcda3b6d073ce84a7285b05341a6be21"
     },
     {
       "id": "AI-PRM::context-mühendisi::denetim-17",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__denetim-17.md",
-      "chars": 4012,
-      "sha256": "4d3aee85ad838e7b461abae0acfa5db505934ef99c5e888ac092ed539a6cad56"
+      "chars": 4016,
+      "sha256": "c20c9bb9df9b86fe5e091ec20b682bccabe228f71b9a527c8a914af3053e6858"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-01.md",
-      "chars": 4028,
-      "sha256": "6675fba7fa006e7a9b58c0e5a711bcc8db1b33c89ee2fa1df4788fa9a67ea11c"
+      "chars": 4032,
+      "sha256": "a11aee5d49103c7245100ea77e29f870f560c322e89828a8cf6b7270b25e8bf5"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-02.md",
-      "chars": 4028,
-      "sha256": "29f47586aab6e8f748ea0602ba5272eb2736d6dd9ad3a8b10f4f5c484e7c63cd"
+      "chars": 4032,
+      "sha256": "33718027e2bdca9401d552fb8ed7627a39b9d2c10039397b0076065654ee0c38"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-03.md",
-      "chars": 4028,
-      "sha256": "d14266cb43b983df59ba695abf3338064607a036135597f9efceecd1a84fcee0"
+      "chars": 4032,
+      "sha256": "d45b516c4044955913101dc64430f367d33c904742ed66fe2a0df9543bed2521"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-04",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-04.md",
-      "chars": 4028,
-      "sha256": "5c8869d90317486ad63d8a8e3dc2c1952bda1759c279104a30593951dbf93dee"
+      "chars": 4032,
+      "sha256": "8ed740def017bf64487d85165d647e5616d71de6e0e24bb2a456c450e4d0545f"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-05",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-05.md",
-      "chars": 4028,
-      "sha256": "138c51597537a20528eb2005ff1b63a7cdcd9cd616d459649ce7d6ec295c4efa"
+      "chars": 4032,
+      "sha256": "aab54e13794ee24ecf22ab4f9cf3d3e6d06a56e9e8cf53ffc10ef92f3875b4dc"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-06",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-06.md",
-      "chars": 4028,
-      "sha256": "26c8ca9c6fde2eafba024f4bbf2b196f4d91b7caa806c577be5d1b187d85103f"
+      "chars": 4032,
+      "sha256": "e3c5133022faf1337a7758a659128e190e2ab1afb542fb2bfe47d46b11328ad0"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-07",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-07.md",
-      "chars": 4028,
-      "sha256": "adeb9868f8005db0b3b84c5e32ab0b7acb6cc98483a5e662191857417e3052be"
+      "chars": 4032,
+      "sha256": "f8175992cc3894111fd647d94d891f8d56c4f9d5ba463027e8ac1f931b91a101"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-08",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-08.md",
-      "chars": 4028,
-      "sha256": "f80de2b3c381fc16b3e8d33d695c2384049f6504d011c36b5abbe4bbf9ba27a4"
+      "chars": 4032,
+      "sha256": "c352f15cbefb1cda9db0546b17fe052ab1d1fb9961271246c2c009f741c51708"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-09",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-09.md",
-      "chars": 4028,
-      "sha256": "267dd658e271e9edae288676b3fdb8365f579966ad36977aecd3e8376abf1e4d"
+      "chars": 4032,
+      "sha256": "fde1c7fd99fae13aabb70b333b18c603fb2d3e26710a41ebef44c3a1b8f17ca8"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-10",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-10.md",
-      "chars": 4030,
-      "sha256": "b4c8c61b71667db9796f76d0b8260d2d2908f2baec7a47cfe007ad094149a1f7"
+      "chars": 4034,
+      "sha256": "da3c95ea1f26fcdcc16a120baf99742bf604e52149a9a5f71b1fce764931c86d"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-11",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-11.md",
-      "chars": 4030,
-      "sha256": "996c8bda82c8fee3297f515f9675292b4f05d9bd9ac9814ea36a3f8514cd26f1"
+      "chars": 4034,
+      "sha256": "7c00e369f7901f98ea45f53c593306f6254bea2d63ce74a00d55cb8b636e65be"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-12",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-12.md",
-      "chars": 4030,
-      "sha256": "8ec76773e1d1297e8871edc62586b29987ee97e1a53f29a43658cf8349fc4429"
+      "chars": 4034,
+      "sha256": "910010fd1cff3c36f3e2c6bf11510098f1947eb30629f4d03999efe617e55f56"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-13",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-13.md",
-      "chars": 4030,
-      "sha256": "fa4204aed7acbc523971c43e243721f697a958c6c372fc1ddb592c059880cabc"
+      "chars": 4034,
+      "sha256": "7be1af4241ff98fce5b24789288ed32c7bb0a7d05d3860d8fa5834d8387f6d50"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-14",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-14.md",
-      "chars": 4030,
-      "sha256": "bb89cc3b0b9ffb41807a2db1afbdb8140482271175c17a73407fbd12d7a0ea38"
+      "chars": 4034,
+      "sha256": "d98d81c9a053c696b21c2853ab112a3f043e70d1fc4260f38ff5ad2a6a84459b"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-15",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-15.md",
-      "chars": 4030,
-      "sha256": "b72e4f987519e42582fdf6156b3e624674455bd5d1332988efbccf9aca29c512"
+      "chars": 4034,
+      "sha256": "c6ee19d29be457714705be9ec6bad05ae337e70ac4129fbc145cb95a94a83dd5"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-16",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-16.md",
-      "chars": 4030,
-      "sha256": "305ec75352c21ba2ba5183377811b3f2d75cd4e3e499df92b80a5b3765a197dd"
+      "chars": 4034,
+      "sha256": "6133fc62195462e0705b4b40a87d141620de70e18194f8736874f139a3adf8d1"
     },
     {
       "id": "AI-PRM::context-mühendisi::operasyon-17",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__operasyon-17.md",
-      "chars": 4030,
-      "sha256": "fbee30dacb343a38ecb349e5ea7e30363150ee38c2b74bf2f7d8bf25a71127a4"
+      "chars": 4034,
+      "sha256": "9e06bbb248df9bd32272414065532d357547a8b4da9d9f4452e6349d80ad10f6"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-01.md",
-      "chars": 4237,
-      "sha256": "fd7e901138e7a20a431dbfdc87fa3d9f3a0a8e01285b7ba8ee8fbbd612804c6b"
+      "chars": 4241,
+      "sha256": "27bf6743b4ecc446c24cb9eb51515a933c6e786973889f8e3973a35d9cf7648a"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-02.md",
-      "chars": 4237,
-      "sha256": "b0e337b437a5c6d0a4a5642cce0c5a6a3ee0dca25cf5d25d8ac01e7f832fad2f"
+      "chars": 4241,
+      "sha256": "faec8e8dd349380cf9924200112465683ee29dc5167492454a3cee76af20d4f1"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-03.md",
-      "chars": 4237,
-      "sha256": "57d16f0855e10f412dc91874fedbfb429d4a2e940b5a596a47791c4b1075f28c"
+      "chars": 4241,
+      "sha256": "9e595cb0218c700fd7f335148024bc8afb081b06f887862ea33285e6c86f6c18"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-04",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-04.md",
-      "chars": 4237,
-      "sha256": "325603947454d58908f61ca0895879d7ee0d937630d8a1b784ae423fe8951a54"
+      "chars": 4241,
+      "sha256": "d7032c1ee229a33a9952a9a73b5c501ac4aafc9d143791fba59cdb68bacd54bc"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-05",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-05.md",
-      "chars": 4237,
-      "sha256": "c9f00f668378bdfcdc77ad7052e800719d28e150ab4e3ab11eec7db1e979a76c"
+      "chars": 4241,
+      "sha256": "1593e2211d57e6ebc5f9b4f9d3083a20bc51f704a18a6c7e8714d882534a33c8"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-06",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-06.md",
-      "chars": 4237,
-      "sha256": "48c74f76ddb4010a7085de47fa103993243f5933dc40c5b79693f561824b7186"
+      "chars": 4241,
+      "sha256": "824ddf2e8d8ad1f73d70db5fd777b535ca5e9956d8efee5aac4ab9845993cd3d"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-07",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-07.md",
-      "chars": 4237,
-      "sha256": "1c167d2e49cf43110371d5250e663dc93c34eae116246b2634b89ec77fa89131"
+      "chars": 4241,
+      "sha256": "9a10062e33fb3d74b54081a3c8e1c4eb340026c804087b74d1d5dd2c38e3ef93"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-08",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-08.md",
-      "chars": 4237,
-      "sha256": "abbdcaa4035f44a5b06733b422be9eb826d46ad6ee57bb58a24466b9e64cc471"
+      "chars": 4241,
+      "sha256": "5f39f093694a94331b3f6c6b9acf0dd807e42151097fd1409f1b787d34f94a05"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-09",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-09.md",
-      "chars": 4237,
-      "sha256": "4f564c4268b101f9d31a71a182bb142976405de16ad40bcfeeda16fc76a4a9a2"
+      "chars": 4241,
+      "sha256": "d2615cda5d3488f8320271e7106dce68a7f5bcf8f955cc4bfc29e286365f1528"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-10",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-10.md",
-      "chars": 4240,
-      "sha256": "23f94fdca2f68c85ea2ac61a189b36cddeaa1c5fb8d06b0b1ab290c41473ae8d"
+      "chars": 4244,
+      "sha256": "986b1e206bbd2f0c0907d9c49da3a554d258fcfd22d71e03dadb5f3cf528bc2d"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-11",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-11.md",
-      "chars": 4240,
-      "sha256": "caabfd2fb0b8b5bee1c7b22c6557035d99e69ea98f5782e8b138f2ec21c19feb"
+      "chars": 4244,
+      "sha256": "d9fe56ae97e411a9475848c963905d68d998808c680d728d7cce4413819643ca"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-12",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-12.md",
-      "chars": 4240,
-      "sha256": "7de7ab5912105349730506dcb2163d0c1673d899c713b1c77920202cc2eb6e1e"
+      "chars": 4244,
+      "sha256": "e5dfec6ba900ffc0215b1aade89224c17d4c5a5387e01dd3a3a6d9cf7da03974"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-13",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-13.md",
-      "chars": 4240,
-      "sha256": "9ea2f71e8db3a1cce60b58af43d741c174e69b5d719b30193b2f818656af92ee"
+      "chars": 4244,
+      "sha256": "8bcca0b33ab30d1f127e03c08080441f309f236ad483d2cad9c2ebca6b3250b7"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-14",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-14.md",
-      "chars": 4240,
-      "sha256": "a76b6efa9b7c85cfafa4b4d9cb96ef90e15a0baaec8a917d03d603c8cace4088"
+      "chars": 4244,
+      "sha256": "566a86f51054d1da7658fd9441f5692dc1d768af97774992a189849de0c7a46f"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-15",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-15.md",
-      "chars": 4240,
-      "sha256": "0d6db18e7d3a9cff17c82e312f35635a2de244be22396834b1cd424de224527b"
+      "chars": 4244,
+      "sha256": "0492f109f6b56fde190f85e2d1cec0bb84bb1c5604009934892f6a11886b5513"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-16",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-16.md",
-      "chars": 4240,
-      "sha256": "81e623d9f39adcd6792c9d26b511bee4355e4f0a518ea556d743f564d5dee076"
+      "chars": 4244,
+      "sha256": "4f4a66c0a10cae08049745efd3d1bdd56a62e05ee79dda975136801ac8898452"
     },
     {
       "id": "AI-PRM::context-mühendisi::gelir-17",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__gelir-17.md",
-      "chars": 4240,
-      "sha256": "cf90e8e96eb8bd9565d211b7317fa56a8df6ed5db8eb67666208a056b143007c"
+      "chars": 4244,
+      "sha256": "bebe73ed5527df9aa803714281cf017405286f15ccbc57845ae1806efc2f30e6"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-01.md",
-      "chars": 4022,
-      "sha256": "83c640b0b88fbdedd9cafb1a2cb663c887544a6e1f1c4f8f6d3a2f3029a9cb46"
+      "chars": 4026,
+      "sha256": "5c8807ce0764164f5a27ec792b3d8f8acfe2f2c3b5881e1cdcafea916075230d"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-02.md",
-      "chars": 4022,
-      "sha256": "b04d5266b2e2e9fb8d8f3d0b9e8eac73e6bc1bcdfeb832c0774d3e6cc0d5b054"
+      "chars": 4026,
+      "sha256": "62e3fad8d767d6a6616a0c02e6506ae7dc22300f7f78dc33da0ff6c92a48555c"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-03.md",
-      "chars": 4022,
-      "sha256": "81835f63d6d3e3ee9aaa90bf8ee90343c609424482cf3bcac2abbc2c54040e64"
+      "chars": 4026,
+      "sha256": "b62710664404a0987a7fd615c87e412cb2f9b9fee330f011862102670311da71"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-04",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-04.md",
-      "chars": 4022,
-      "sha256": "846625a7268924880ab057ab6fd20b5f798da1c26829de1766cdaa64a09ade42"
+      "chars": 4026,
+      "sha256": "d1e634ddee23f15d560ff3b51be5c650f6da7345722f9b31709f5597eb0b18a0"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-05",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-05.md",
-      "chars": 4022,
-      "sha256": "3aee3cab787daaa1120e7daaafd35fd47db01e301f28c726e2046ad91cfee36d"
+      "chars": 4026,
+      "sha256": "07f21b5768084baf9fd88e3506c03f4131ec52fc77711ed6e6daa36be020bf5e"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-06",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-06.md",
-      "chars": 4022,
-      "sha256": "93b735bc97044d4ef04354e5dbc8754d9c1399e18e35b8d0ab21176176cbe8da"
+      "chars": 4026,
+      "sha256": "bac8bb49bbd592317f4f210a34558632d277bba589ac3b595689803234b5b6c2"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-07",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-07.md",
-      "chars": 4022,
-      "sha256": "7aa61731679eb7a47f612532cb59c4a3712e119fe09e3ea590cdd3e84e136a5d"
+      "chars": 4026,
+      "sha256": "df5a9da2911aec83aec13ca6b28cb56a6673668e8ee4773608cc365a90d5d5bb"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-08",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-08.md",
-      "chars": 4022,
-      "sha256": "a5ef8c75fc455196e12ef104dc493229c3540757e40532e819585a8522d7cc91"
+      "chars": 4026,
+      "sha256": "0f7416bd208e33393bf7836162b8bc0b0b57e18735a1fce2b94994b51bee15c2"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-09",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-09.md",
-      "chars": 4022,
-      "sha256": "23800dfdb631e27c1ff232487f69f5c6e693d946bc8cd9c4e9c2b69bf977d996"
+      "chars": 4026,
+      "sha256": "65caf3bd5b8b36013951ee31c906a8f1e2e145cd951f5a52ada874a0b53c5799"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-10",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-10.md",
-      "chars": 4024,
-      "sha256": "2e6ef7512c1714c0d24ad26156985288839596cc759c4bf1ef1e4434d0e2309d"
+      "chars": 4028,
+      "sha256": "68fce493581b0697bd1bb32deb2b767dc160f934866bc72d734fd5489c351f0b"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-11",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-11.md",
-      "chars": 4024,
-      "sha256": "97ab4d18700b3ff65555509422eeb33180384ae3762354448d184270b77d550c"
+      "chars": 4028,
+      "sha256": "34da97b7e853e38d41da48439a6268eefddcd21b242b977b1b79576a529b0d2a"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-12",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-12.md",
-      "chars": 4024,
-      "sha256": "5c5cff9b4369be4c02978be59a526ae8839f1f8f602dd77e009c94a1a9392d29"
+      "chars": 4028,
+      "sha256": "07acc6fa4cc9fe10fdd8c8e9e81656ca199d81659a6ab92e0e757255f4decdf6"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-13",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-13.md",
-      "chars": 4024,
-      "sha256": "feb970584ece2d75a335c61a10669dad5524d034a509ad7ceb0fa4aa8d3d3bc7"
+      "chars": 4028,
+      "sha256": "22277d67323d24d8650e0656d000b5ffe8e3543a2780f9dea0854b8020dfb04b"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-14",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-14.md",
-      "chars": 4024,
-      "sha256": "b35a9dfff4b880e7b56d5f49120834c76b6d708a8b3c72978324582f2784f933"
+      "chars": 4028,
+      "sha256": "16a75e1a26e6e62cce9990e24a51f7fc6a951df85ee0cb7b7321714a8cfd65f2"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-15",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-15.md",
-      "chars": 4024,
-      "sha256": "34a47912c3ea0dabc4d202cafe747fd312a6974baee950743e4e5e934f818144"
+      "chars": 4028,
+      "sha256": "75aa54a1f177a1b2dc2bd9796f640fad187504c70b2495b75653f75e80ad5f07"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-16",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-16.md",
-      "chars": 4024,
-      "sha256": "503bd3a799309453868ea0b81500e028ad906672c3262a7fe8e698c12ef354d2"
+      "chars": 4028,
+      "sha256": "b96a1b21781239e1f20f40fb5acc50ffb89eab3a0fec3384e5d211b4ef9458a6"
     },
     {
       "id": "AI-PRM::context-mühendisi::iletisim-17",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__iletisim-17.md",
-      "chars": 4024,
-      "sha256": "4b121fdd8bc34a18d7a119ef6f59f9ae8c9ada1983338bd6a7c742fca304b779"
+      "chars": 4028,
+      "sha256": "e0683cab31ab0151053f171756fcf47280aac897ad00aefcde497c80dfa9d8ab"
     },
     {
       "id": "AI-PRM::context-mühendisi::ozel-01",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__ozel-01.md",
-      "chars": 4228,
-      "sha256": "3bdf66d417b2b8e55872add320375cddcdab23522bb48cfb9e1398e39a61769c"
+      "chars": 4232,
+      "sha256": "830d59966716c827221442fc4fe70f0fd9801b78114b1f4e5fc0c26036dacd8c"
     },
     {
       "id": "AI-PRM::context-mühendisi::ozel-02",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__ozel-02.md",
-      "chars": 4240,
-      "sha256": "4dea6b81b677a9f4a9e661c242954bb789fee348dbb6e25ddf5cc7bba0902576"
+      "chars": 4244,
+      "sha256": "26ed85d801f838448ce5ae07c31d21b7cd31a2ac692c7223095c7f53c8f3f302"
     },
     {
       "id": "AI-PRM::context-mühendisi::ozel-03",
       "path": "uretim/promptlar/AI-PRM/context-mühendisi/AI-PRM__context-mühendisi__ozel-03.md",
-      "chars": 4212,
-      "sha256": "e0cb4566b7b1a69fe817aa9e656ff49d67c4fe7c6f4e9e339bfe32b1c6bbb87a"
+      "chars": 4216,
+      "sha256": "99a4d00ef706de954831b61110e3d0f3891f2941c89b31d1f2a2a336fe1dfa4f"
     }
   ]
 }

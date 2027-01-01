@@ -113,6 +113,10 @@
 - Gelir motoru kararı: hedef iş = CLAUDE OTONOM SİSTEM'in kendisi (bileşen kütüphanesi ürünleştirme). Mevcut 5 iş (Tahmin Uzmanı, VESTRA, İBB Kültür AŞ, Movéa, Response DGA) pilot iç müşteri — dogfooding. Detay: GELIR_MOTORU.md.
 
 <!-- SONRAKİ GİRİŞLER BURAYA — en yeni en üstte -->
+## 2027-01-01T06:07:54Z — MCP×etki×prompt motoru
+- MCP=174; tech=141; cult=116; org_roles=104; prompts_index=12688
+- 🚩 900M karakter/prompt reddedildi (K-017 emsali); 122×(4–12KiB) sözleşme.
+
 ## 2027-01-01T05:35:50Z — MCP×etki×prompt motoru
 - MCP=174; tech=141; cult=116; org_roles=104; prompts_index=12688
 - 🚩 900M karakter/prompt reddedildi (K-017 emsali); 122×(4–12KiB) sözleşme.
@@ -996,3 +1000,5 @@
 - [2026-12-31T06:16:09Z] daily-agency: iskelet üretildi (uretim/gunluk/2026-12-31-STR-INT.md); K4 Cowork oturumu taslağı doldurur.
 ## 2027-01-01T00:03:17Z — nightly run
 - Ran read->distill->produce->validate->stamp. Generation: off.
+
+- [2027-01-01T06:07:54Z] aylik-kurul: iskelet üretildi (uretim/toplantilar/2027-01-01-aylik-kurul.md); K4 Cowork oturumu taslağı doldurur.

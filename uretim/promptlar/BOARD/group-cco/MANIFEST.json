@@ -2,739 +2,739 @@
   "rol": "Group CCO",
   "dept": "BOARD",
   "adet": 122,
-  "ts": "2027-01-01T05:35:50Z",
+  "ts": "2027-01-01T06:07:54Z",
   "items": [
     {
       "id": "BOARD::group-cco::strateji-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-01.md",
-      "chars": 4191,
-      "sha256": "6ba18ceea3a51845c241b6dbf1337c9ad9fa3e392f50fc3fe0d3f7429409ccf5"
+      "chars": 4190,
+      "sha256": "28db175f6d6fd492327f4a1526631d5119aaa5f07fdf9aa3b57d86239c9d42f0"
     },
     {
       "id": "BOARD::group-cco::strateji-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-02.md",
-      "chars": 4191,
-      "sha256": "6292864399a5c86072f1b63de7bcc3dfbea2fc64cd72e0ee3e0984c68db9fd07"
+      "chars": 4190,
+      "sha256": "2495d6bcd646d94508e9924d0136ed408f82b2e0fac19207054062397268cd22"
     },
     {
       "id": "BOARD::group-cco::strateji-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-03.md",
-      "chars": 4191,
-      "sha256": "db72a2277eee7c63b77984431b2d7072ff5be3dd74807881a73bdec8ba59aad4"
+      "chars": 4190,
+      "sha256": "5003b245060d28803fe6f47ccda3a7c457a24dd76f823009404ec1e76c227d34"
     },
     {
       "id": "BOARD::group-cco::strateji-04",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-04.md",
-      "chars": 4191,
-      "sha256": "64d85c80be6b74a972e028a464b00e126912a67ac612f9b60f13c41f32ecfca4"
+      "chars": 4190,
+      "sha256": "760ed019df57af31c0650f1d0ea07251cf53a8c3d76e1ef83da0d7843c427c9a"
     },
     {
       "id": "BOARD::group-cco::strateji-05",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-05.md",
-      "chars": 4191,
-      "sha256": "e404c7af1fa37b29735b1b7c333ea6306cde53504713069b97b508e632b7dc4d"
+      "chars": 4190,
+      "sha256": "be489c77b686558d34c26425a18e8e5b069fbac5efa127b59991b9815066b081"
     },
     {
       "id": "BOARD::group-cco::strateji-06",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-06.md",
-      "chars": 4191,
-      "sha256": "cdcc569a5332c8a5bf12d3e6f4565b989b2e13d8702f30f60e845306639b8d97"
+      "chars": 4190,
+      "sha256": "70e29cf5e7f84ba02701ef59a36f0b861aacbee856f601e2cbbaa19fa9eee4b7"
     },
     {
       "id": "BOARD::group-cco::strateji-07",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-07.md",
-      "chars": 4191,
-      "sha256": "f33b492ea8f8ddb7ad6aeafd6942317e4a2f05e9287b14f7f2222dfe4f4cc03e"
+      "chars": 4190,
+      "sha256": "32ebb870b78b50c86ed343830077ffe30882bd5a258e0efd576512af54a4e16e"
     },
     {
       "id": "BOARD::group-cco::strateji-08",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-08.md",
-      "chars": 4191,
-      "sha256": "906da54c7c38678831dba8e23c98ea5f8beff21d68eb9fac01b00df025a1d500"
+      "chars": 4190,
+      "sha256": "f84ffdf7ef0f5e490166320fc0aeba4c6c68e6ef340c120ea5b0f283a2d41545"
     },
     {
       "id": "BOARD::group-cco::strateji-09",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-09.md",
-      "chars": 4191,
-      "sha256": "96ef64b33f6102e9b3fdfb1cf235f8c8aa45cb05a0b78360720b2a695700665a"
+      "chars": 4190,
+      "sha256": "61fb35c49ce15d49087fea2fe77e36d4711552ad81d8d596122b15cda7f33973"
     },
     {
       "id": "BOARD::group-cco::strateji-10",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-10.md",
-      "chars": 4194,
-      "sha256": "7bf617577211c4ebd8165407e32b80e27a266187e2dbec32666bf32e1e9df668"
+      "chars": 4193,
+      "sha256": "9cc8fc1af33749d5e8c0607917821c6bba42b86da2f81e3567fbceabbe4dc28f"
     },
     {
       "id": "BOARD::group-cco::strateji-11",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-11.md",
-      "chars": 4194,
-      "sha256": "10b4b1a65c6ecb0a47268084f8c3248c279cbfa7b913c213a7ed424381b7d8f9"
+      "chars": 4193,
+      "sha256": "9e16af0853fc48af2d33f6389033f3f99b85f08631931f3d008ebf9b24e2b91a"
     },
     {
       "id": "BOARD::group-cco::strateji-12",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-12.md",
-      "chars": 4194,
-      "sha256": "055f273de4b2c1fa396d63e51098399f6537aa1e5b4097b8cd9959b4c2939c38"
+      "chars": 4193,
+      "sha256": "2d6f59ae5594d3e03e5ee056abd592a2b8107835295fa69cac11e46c0f085cbc"
     },
     {
       "id": "BOARD::group-cco::strateji-13",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-13.md",
-      "chars": 4194,
-      "sha256": "58620419a447c91f897e97e4afd740c0726cc11f6207f850649224a5d2b0110a"
+      "chars": 4193,
+      "sha256": "fc44ed1e24c578130b13f430046fb19477d4fdbf73dd3d1cbe59f1931002686e"
     },
     {
       "id": "BOARD::group-cco::strateji-14",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-14.md",
-      "chars": 4194,
-      "sha256": "3a63e1827c7eb6f563588ce3ed594e67e2945f8a0115b4bf3c9984f3e99c89d8"
+      "chars": 4193,
+      "sha256": "cde0d0a4ae0a5d1d82b078ef85d81e52b447cfb8eb912fdeeda2f39aa98242d6"
     },
     {
       "id": "BOARD::group-cco::strateji-15",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-15.md",
-      "chars": 4194,
-      "sha256": "5c75f5b320dac2f876491b64618f48914384544113618cc153a41edb883d95f6"
+      "chars": 4193,
+      "sha256": "201def75e37c96366520c4f6ca23f195cbb0f893f51d5846e66a5f2bfadda00e"
     },
     {
       "id": "BOARD::group-cco::strateji-16",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-16.md",
-      "chars": 4194,
-      "sha256": "00d09a795512911dbd645d5e485ab2fdc2e9c86476174f13608fac9fd0aadd85"
+      "chars": 4193,
+      "sha256": "7cbd5249c03e1759ca8da21e4232ab8263bd30c872f2a8c62219f675718a915b"
     },
     {
       "id": "BOARD::group-cco::strateji-17",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__strateji-17.md",
-      "chars": 4194,
-      "sha256": "176c69616b3c24ff4fcc4f0edf606ea1b27768d6b5a0b977fbecc94f86be0579"
+      "chars": 4193,
+      "sha256": "24979773376bf9b3a5525373214af0a5591cade412c78d4ad55663905ec4efb4"
     },
     {
       "id": "BOARD::group-cco::arastirma-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-01.md",
-      "chars": 4188,
-      "sha256": "235bf43bbfecc2a355392671a4c64b6b36ed9f03188f8ddb4eec3ebc64c4d2de"
+      "chars": 4187,
+      "sha256": "d5c3695152549c2b3c268bc71a517aeb17250da563803cd8c001c6fd0a0b2ca2"
     },
     {
       "id": "BOARD::group-cco::arastirma-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-02.md",
-      "chars": 4188,
-      "sha256": "8fef3682041428e56f4e811f94d27d7cc691703217b6c53e5ca789ce4e60a62a"
+      "chars": 4187,
+      "sha256": "a28724be0f7d18675e5b51a2562e79d515e3deb18a8cbff5eeab6fe2a8f764f9"
     },
     {
       "id": "BOARD::group-cco::arastirma-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-03.md",
-      "chars": 4188,
-      "sha256": "867df175b6c6df0a2a8ca224f9edeb9cad0180f2069d2fd2445091767ed2737d"
+      "chars": 4187,
+      "sha256": "6dcbc192e628c5cba7c16df133d5ea682c09f174485281069ade4cd81be4ea1c"
     },
     {
       "id": "BOARD::group-cco::arastirma-04",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-04.md",
-      "chars": 4188,
-      "sha256": "f18fb1a3426f6ffa83651ae3f12629f80e93a7d54b15f4cfb0c31924c95cedac"
+      "chars": 4187,
+      "sha256": "ec25e7efcc76b1b13381dec30833e0387bef4975f81a2ce0e8baaf59386bec82"
     },
     {
       "id": "BOARD::group-cco::arastirma-05",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-05.md",
-      "chars": 4188,
-      "sha256": "7707f8263aadfc8a9d794ce83afd70a6506ca8806fb0df64810b26c741761e79"
+      "chars": 4187,
+      "sha256": "1d9f0fa4c807b132f80ff9f3e26a463db257d15ccf80a720f3ef57fd629293df"
     },
     {
       "id": "BOARD::group-cco::arastirma-06",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-06.md",
-      "chars": 4188,
-      "sha256": "63c7c6d7cb8a4b81f943795d18153665b7f0fd7211a6ee264241035829175ce6"
+      "chars": 4187,
+      "sha256": "545e05e6ccdb76dad5fb24c62d601f92fee20b3f8b3ddb844a1c88a4f0f2e104"
     },
     {
       "id": "BOARD::group-cco::arastirma-07",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-07.md",
-      "chars": 4188,
-      "sha256": "73a1cf44ba865f031627ad5de5891a96a775bf82d09a6bba66fe78c882b5caf3"
+      "chars": 4187,
+      "sha256": "9da3cd516f1e9875a3559a2c0442d38223267faeef3aa143563b1f482588da74"
     },
     {
       "id": "BOARD::group-cco::arastirma-08",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-08.md",
-      "chars": 4188,
-      "sha256": "50c4907e572431a96b09783870771e75973815f02138d940ee77eae8051fb753"
+      "chars": 4187,
+      "sha256": "b547e06cf3ef5d4ec31da206322b07affd95bde25e747f3ee5da7118613a6da8"
     },
     {
       "id": "BOARD::group-cco::arastirma-09",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-09.md",
-      "chars": 4188,
-      "sha256": "31fe1fdc521d5ce690cb1d7c314d9af4342138d8768abf648336b51df84705e8"
+      "chars": 4187,
+      "sha256": "bf3064df3c05715562a81ee7718a9ad16701252e31d276f2f5e0fd481226210e"
     },
     {
       "id": "BOARD::group-cco::arastirma-10",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-10.md",
-      "chars": 4191,
-      "sha256": "b3ee3a1e13f1a5476ef5e8424f840f90178cb3bd0c5ce8d77bbe08f3628c8517"
+      "chars": 4190,
+      "sha256": "d8eef780b0c77326012d3a50bf6c724054f110f50b436b9341d1f1867a11b647"
     },
     {
       "id": "BOARD::group-cco::arastirma-11",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-11.md",
-      "chars": 4191,
-      "sha256": "2ffd081b8dd5ee4c6bce11e1d3055ada3bd5a811f1a664f7ab1e0a5d53b769ef"
+      "chars": 4190,
+      "sha256": "c0569bbb079bd079343ac3e02e11efb4738c77ccdb59e47ea3fcfb9a8fad04dc"
     },
     {
       "id": "BOARD::group-cco::arastirma-12",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-12.md",
-      "chars": 4191,
-      "sha256": "6fa62d7976d2d16de4b6a029edb6ed078e6b651cd118addd869a27a4982d15d2"
+      "chars": 4190,
+      "sha256": "ef5554c2383c6a695066230e3c31157f72002f472d4022f0468ed56f61acbaf8"
     },
     {
       "id": "BOARD::group-cco::arastirma-13",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-13.md",
-      "chars": 4191,
-      "sha256": "f824af84c51f91d2e6c69ac80f65e43b5263f8e52354b303d9a72e5944fbc5bd"
+      "chars": 4190,
+      "sha256": "7946b28d0feb2e325dfa0db432fd4415b6209ce53bb7f350fcf504428c335bbd"
     },
     {
       "id": "BOARD::group-cco::arastirma-14",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-14.md",
-      "chars": 4191,
-      "sha256": "cb973131a70b258671a9d32da5123a5644cf417f2a41929c33feb8b8dbdeb00a"
+      "chars": 4190,
+      "sha256": "a7e1131080b3ad5d596943856d45592ed8b175f9af773de9a48deecfb157eaf9"
     },
     {
       "id": "BOARD::group-cco::arastirma-15",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-15.md",
-      "chars": 4191,
-      "sha256": "71af9aa65955e4a9f4883e2dfcbd66dd0fc3a099f228c53cd1cbd376cbf05f2b"
+      "chars": 4190,
+      "sha256": "8992ad965974c59ebac5bd680a30865d9b9efacc93aa8c4af97a5be2a9de7f32"
     },
     {
       "id": "BOARD::group-cco::arastirma-16",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-16.md",
-      "chars": 4191,
-      "sha256": "27c54520c50cfe6b97907cfb955c12f7956a47a79e36aeb2de3f61d7c003d20b"
+      "chars": 4190,
+      "sha256": "356c0ba04ee5f6eb2fad6754091ff32a0afc0c9ade0db7e896aeeea265d94411"
     },
     {
       "id": "BOARD::group-cco::arastirma-17",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__arastirma-17.md",
-      "chars": 4191,
-      "sha256": "a039623952bfdfd1e4ab445fb3c055562348d3a2d2e40cf66600f63fea854d0f"
+      "chars": 4190,
+      "sha256": "434f14567b9490a2acb348d8ab7f3b71e9b220beef9d9cbea0d3f2d556ae83ca"
     },
     {
       "id": "BOARD::group-cco::uretim-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-01.md",
-      "chars": 4160,
-      "sha256": "23bfb3536317fc1a14a9f7837235ccb3a83173cf99c93a6b2618d35c815dbbfb"
+      "chars": 4159,
+      "sha256": "f35def4d296fc53e77949dc39a33b3441b7fe2529bfb47a0a37facb59ff11938"
     },
     {
       "id": "BOARD::group-cco::uretim-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-02.md",
-      "chars": 4160,
-      "sha256": "dcdc38d65615433f538fc747afbe0a0bd0a305539eeffbb958baccd363cd1470"
+      "chars": 4159,
+      "sha256": "26cbdf52fe5ba35bd84be71b40f8c37b899b05cebe4271dc4c64e60a4ea80bab"
     },
     {
       "id": "BOARD::group-cco::uretim-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-03.md",
-      "chars": 4160,
-      "sha256": "913741844653160461dd066ad30fa6fd79ee985d668fd2c0f65fc6f25d17d14f"
+      "chars": 4159,
+      "sha256": "3fe1f9995f2858106bb9b35c791804dd41f38e36a88e501669ca6ff80d8555da"
     },
     {
       "id": "BOARD::group-cco::uretim-04",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-04.md",
-      "chars": 4160,
-      "sha256": "6afbaf43a4c5ac2086a7036e80f003447f88882ad241c72a08e9e59f93408131"
+      "chars": 4159,
+      "sha256": "404563dbc7872d380fc0f273bf890b0d272ee50bf5314ae5f607bc30a27154e4"
     },
     {
       "id": "BOARD::group-cco::uretim-05",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-05.md",
-      "chars": 4160,
-      "sha256": "a5314dc5c0923d29bf59910abacaba6a5ae1aa4cbe38e37bb9da24b9d0e3cd55"
+      "chars": 4159,
+      "sha256": "226d0c594e481186ade4fc967b8f6b4fc6d293790841a16e723fc19c84c1654e"
     },
     {
       "id": "BOARD::group-cco::uretim-06",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-06.md",
-      "chars": 4160,
-      "sha256": "aaef035b5394f7fb4774bf08a3f56bbbec304904583c9627766511d1af524876"
+      "chars": 4159,
+      "sha256": "ab4943dfe7454dc5d2c8476e32a54ea2f5281a82912954a47bfd52a57d81e534"
     },
     {
       "id": "BOARD::group-cco::uretim-07",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-07.md",
-      "chars": 4160,
-      "sha256": "90d4f6a806db5cf977cee34a249c4745a12e07c5d9c254891ba14d83fe80aeae"
+      "chars": 4159,
+      "sha256": "b948e58087a7623fa92c30c0ee80dcb86b5994420392d01d61584bbe7f748102"
     },
     {
       "id": "BOARD::group-cco::uretim-08",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-08.md",
-      "chars": 4160,
-      "sha256": "327c35fa4f90e221f291f9df2beea9b312cd9ffed9ca3b8975fc7b07af33177a"
+      "chars": 4159,
+      "sha256": "90c7a7836617e051925b0e1125666595f9124b7f2bfc620358205d255f447515"
     },
     {
       "id": "BOARD::group-cco::uretim-09",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-09.md",
-      "chars": 4160,
-      "sha256": "792cf741ca85c9bb3786eee130a4c029304739bedc510dc174467b734019871d"
+      "chars": 4159,
+      "sha256": "6fc24aabfc23c37933b6077cbd02c4aed48c7289025c9ffe652042b55573df49"
     },
     {
       "id": "BOARD::group-cco::uretim-10",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-10.md",
-      "chars": 4163,
-      "sha256": "be165d5f1561727bf42cef7c91de24c67b3a5006d4221429f09cf0349987b133"
+      "chars": 4162,
+      "sha256": "c5ad2d11884349622c04adf61a54eede0baeb28a075cd00061cb0f7c531a1799"
     },
     {
       "id": "BOARD::group-cco::uretim-11",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-11.md",
-      "chars": 4163,
-      "sha256": "41ec78b0bab0df1bda0a09b60d7436fb65865144c619827d360639689ee3b082"
+      "chars": 4162,
+      "sha256": "7f8212d680842d035e5c961843a6856f8c445cb79e68fa11300b36ca3622d69e"
     },
     {
       "id": "BOARD::group-cco::uretim-12",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-12.md",
-      "chars": 4163,
-      "sha256": "56280b83e4a7b0332842947d79b81499317eba2e2fab7ccc0b0e9ae1498002bd"
+      "chars": 4162,
+      "sha256": "f41a7cfdcb2163b8a120310532d21c119ef6d1ad5ab19b1e93d07000b6d8d33c"
     },
     {
       "id": "BOARD::group-cco::uretim-13",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-13.md",
-      "chars": 4163,
-      "sha256": "07f909b4244e51ba9c249f20b6cfc2a4c7e22f96cf90a983e48108fdfbf7cd06"
+      "chars": 4162,
+      "sha256": "44e919db0f519bab0c459dcc1e0d7b1d66d5686c31ed27b204c01479382020b6"
     },
     {
       "id": "BOARD::group-cco::uretim-14",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-14.md",
-      "chars": 4163,
-      "sha256": "57875280e21107e69cc4c067ff9dd8d4b4e3f32d3db9fe37089b36766d8cbe4b"
+      "chars": 4162,
+      "sha256": "45ad78ebb0570c060302abd10b1da8c06e52bb7305b40ab854096f98ed922809"
     },
     {
       "id": "BOARD::group-cco::uretim-15",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-15.md",
-      "chars": 4163,
-      "sha256": "3ca717692ea7a3a8ea84b15c107f1fbe29f34384de49d5c9dd344d050b2ba640"
+      "chars": 4162,
+      "sha256": "ee821a64979409a10b7d137eb4c83faede8b7b4160976c96a384454d6e362973"
     },
     {
       "id": "BOARD::group-cco::uretim-16",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-16.md",
-      "chars": 4163,
-      "sha256": "c984e91baaa33d471b46c8f355398858265b865c2e957c4c06c7fc6471eb2357"
+      "chars": 4162,
+      "sha256": "a6562906bf966ecb8923af1b59d00e92f792e85a9b3fba536925c93144ce1a51"
     },
     {
       "id": "BOARD::group-cco::uretim-17",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__uretim-17.md",
-      "chars": 4163,
-      "sha256": "63b2083f97c3ff3e94be183fc30f193aaea31308ee6e455c33ee933a59682faa"
+      "chars": 4162,
+      "sha256": "587788840cf6f3a294be263222461bc71e44e3341b460219ea5b1c803e070ac4"
     },
     {
       "id": "BOARD::group-cco::denetim-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-01.md",
-      "chars": 4167,
-      "sha256": "86fe20c803c0258b49f82676c3180977ef8c06334582b22af9c9443ab6106cbf"
+      "chars": 4166,
+      "sha256": "850648cb02fd0a084adedd2c50463bb1dc14aab3ae7d82f8542c2be7d525c313"
     },
     {
       "id": "BOARD::group-cco::denetim-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-02.md",
-      "chars": 4167,
-      "sha256": "cd5f3d7aec4703a14fa84b6662fc941a28f839b193e12dca3f103c66d205b918"
+      "chars": 4166,
+      "sha256": "1e3ef20c7ebf7e55a738b24892ba2dac640d9d06c9d3c805027a01c39ecd3185"
     },
     {
       "id": "BOARD::group-cco::denetim-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-03.md",
-      "chars": 4167,
-      "sha256": "4f07e02d75169647526bdfc6e7f9cf5d28f3da40468a9a73753fe430e8659daa"
+      "chars": 4166,
+      "sha256": "6a09e2e120054cc9c3448dedd69a36a21bcd0df54f43e7383f9e7f62615bfaf5"
     },
     {
       "id": "BOARD::group-cco::denetim-04",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-04.md",
-      "chars": 4167,
-      "sha256": "8c059bbde3a5fee62ba6b9c1ea5c3a76d739df9ea18bf8535ee43dbf74131135"
+      "chars": 4166,
+      "sha256": "1457d286287fd44ca4320e9a2eb9eeb7ed697e379b33ae638805330251ebbbf9"
     },
     {
       "id": "BOARD::group-cco::denetim-05",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-05.md",
-      "chars": 4167,
-      "sha256": "988056664b38ee3db107bd8d77fc1943f83f98b36cf8e7be20a39e6cc96b358c"
+      "chars": 4166,
+      "sha256": "adbc468598a65b1db6a8da2aaa9fd5c2934738f49801dfc7b309b67bcbef6ee4"
     },
     {
       "id": "BOARD::group-cco::denetim-06",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-06.md",
-      "chars": 4167,
-      "sha256": "237389d2d7a8120f5822dbc16c905db2b0ef95ecb2409ea64772adfea32525a4"
+      "chars": 4166,
+      "sha256": "d404cef17167bd841e0226e68af7bc9dd9f67229c71420e5b0589105658d9f38"
     },
     {
       "id": "BOARD::group-cco::denetim-07",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-07.md",
-      "chars": 4167,
-      "sha256": "6a838734cbe7633f46ae9d4dbada4c8f63eb20604e91d6434b4274a699bab094"
+      "chars": 4166,
+      "sha256": "76362968459de1d09dc516995b5aa261b6fe8866fb53264ae4aec85f72cc7ffc"
     },
     {
       "id": "BOARD::group-cco::denetim-08",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-08.md",
-      "chars": 4167,
-      "sha256": "c7582a1d0c45990cab77ffc6182b6a5cb23871e8bdeecd16680292053f7304cb"
+      "chars": 4166,
+      "sha256": "3cfd73fa466365cc0165f8d984c1762ccb1074b8617ad93325f5a5d033aa6975"
     },
     {
       "id": "BOARD::group-cco::denetim-09",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-09.md",
-      "chars": 4167,
-      "sha256": "5ef5568380884e42d411c732e259416e0f741a1dcc756bfc84e02c001ff2a93f"
+      "chars": 4166,
+      "sha256": "10c3ae3cd4c0e10b9d71853e92cb9c5d5321bd4e3253fa34ebd49ab61c022f15"
     },
     {
       "id": "BOARD::group-cco::denetim-10",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-10.md",
-      "chars": 4170,
-      "sha256": "9234225c2cfe4c8278e5318d76b0c20afb4e5dbaae37c011ffcdf6a0148fe4b2"
+      "chars": 4169,
+      "sha256": "01e194e7318edd0d90781887e54465f0029a6d410d51197b99f2997407ff6732"
     },
     {
       "id": "BOARD::group-cco::denetim-11",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-11.md",
-      "chars": 4170,
-      "sha256": "bb379c12d4a3429768c2fdd1378a869a9466e0f72ff4d8bb01710a1d207d6e3a"
+      "chars": 4169,
+      "sha256": "37a10cf915ec3a3d13d776f53196948be11d06ffbb5bc3acc0744483e18cab2a"
     },
     {
       "id": "BOARD::group-cco::denetim-12",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-12.md",
-      "chars": 4170,
-      "sha256": "49d76f8e5f690398c722fab93d25363f59e85fc57d6cf56459cdd1371b3ba9e4"
+      "chars": 4169,
+      "sha256": "e0a3dda02a2347f5d4830848fb09e920da207bf2c1b551da94a90bc56331de3e"
     },
     {
       "id": "BOARD::group-cco::denetim-13",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-13.md",
-      "chars": 4170,
-      "sha256": "c91b2a908640b7894f250ae13b8b61bbc045cd7e239ce04e7efd6293c445163a"
+      "chars": 4169,
+      "sha256": "3d3971cf2d53d5b46219662db2a609288e390309f4ae61d3d48d629d2661e517"
     },
     {
       "id": "BOARD::group-cco::denetim-14",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-14.md",
-      "chars": 4170,
-      "sha256": "d046f80f7d70794e4f9881c8cffb25a36c6e7d8edf4656083854e119e8dcf6fd"
+      "chars": 4169,
+      "sha256": "14e356d4484227759d5964f354acc088d8546f1114f1e927c55ceb4159e33af4"
     },
     {
       "id": "BOARD::group-cco::denetim-15",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-15.md",
-      "chars": 4170,
-      "sha256": "48734238920b433db1c0a36e14b6e67826099efd210402d8a835afb10688ab5c"
+      "chars": 4169,
+      "sha256": "491e8a02de11221409d30d12cffcd8a0acf125e49a3210265efcba2f9d3f3b54"
     },
     {
       "id": "BOARD::group-cco::denetim-16",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-16.md",
-      "chars": 4170,
-      "sha256": "23ef79e02e3a62dcd91aedb0d29b1856ec996c692b99cd326299ed54782aed0d"
+      "chars": 4169,
+      "sha256": "8ae4179e8aad60886f44470dfd72814dc37b222cbed7c1aa2fc4d9dba2f07cb4"
     },
     {
       "id": "BOARD::group-cco::denetim-17",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__denetim-17.md",
-      "chars": 4170,
-      "sha256": "fb3f05f99d101003afdb4a80d4afab32e1f399f00aad25155df954bc7422ab4a"
+      "chars": 4169,
+      "sha256": "8437c3f95d50eb46d945f2115170bc08452e6f60f51a460f199477005b46a4b2"
     },
     {
       "id": "BOARD::group-cco::operasyon-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-01.md",
-      "chars": 4189,
-      "sha256": "deabedf19a6b8e42fdfdc1696ee71b8210b3f26f53682dc8d4e361b2d5a7097c"
+      "chars": 4188,
+      "sha256": "e3cfe2f358b2e40d9520b86ad6cafd37160c81568a2dffccab1692ef026d6cc7"
     },
     {
       "id": "BOARD::group-cco::operasyon-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-02.md",
-      "chars": 4189,
-      "sha256": "107e16b621650d4940d882ab0549b0471f0ed3a60c15918be858f485dbee96af"
+      "chars": 4188,
+      "sha256": "51793147978a21309d088d92ef3982927561299f08dd620c3354678751813375"
     },
     {
       "id": "BOARD::group-cco::operasyon-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-03.md",
-      "chars": 4189,
-      "sha256": "ba4bde4d55b93296c46e97736ad420ac6644606de0445f1253eac4b6985a57d0"
+      "chars": 4188,
+      "sha256": "5527a6b53362f9e302d6e69561e707168760f2fa60dc08648975907b3a0313b4"
     },
     {
       "id": "BOARD::group-cco::operasyon-04",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-04.md",
-      "chars": 4189,
-      "sha256": "dfeb4edcaa89160848d1aa193783dea4a8edf5aedaff2904ecf6b5b246cc3d58"
+      "chars": 4188,
+      "sha256": "98a8ebcd5e137a50d9cce943b03299a93bbad66fb1d5f8ac059a1eff58544ef1"
     },
     {
       "id": "BOARD::group-cco::operasyon-05",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-05.md",
-      "chars": 4189,
-      "sha256": "8f7d7785af7b3d8ba3faeffe2114614172274fdce154ea8066c291f8c72e29b2"
+      "chars": 4188,
+      "sha256": "30fb77af88e2a543d77dc35e86c1638b06c177db02b4e02438e085cc3350039b"
     },
     {
       "id": "BOARD::group-cco::operasyon-06",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-06.md",
-      "chars": 4189,
-      "sha256": "7a9ef41a70bad25402602af6bd76d61435a30749826b79c4ba973c39e4761457"
+      "chars": 4188,
+      "sha256": "ab1d553d0ee2ad8202c5979d27be9d8896891bde0f6b2e6b41c42f8cd046a222"
     },
     {
       "id": "BOARD::group-cco::operasyon-07",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-07.md",
-      "chars": 4189,
-      "sha256": "439a28ee7b54ee30a93083474ff35672e8d3a4ff65d7792c1746a51a04cc6f7f"
+      "chars": 4188,
+      "sha256": "784865c39278485e162caf7c6b9c941ed9aa13808cd14b29114ded32183f6937"
     },
     {
       "id": "BOARD::group-cco::operasyon-08",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-08.md",
-      "chars": 4189,
-      "sha256": "80418028e6279260a83b88b42cc9f122520dfbdd0dcb67af14a9088a9975fc67"
+      "chars": 4188,
+      "sha256": "d657221d6eea6b0841cb70d2ebc8c3a04949e3792bcad769b4016e941c8c124b"
     },
     {
       "id": "BOARD::group-cco::operasyon-09",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-09.md",
-      "chars": 4189,
-      "sha256": "2f1b8826b714d86b69a985c73f78be7722cdca7596d553dcc6a546e2f0e0d3ec"
+      "chars": 4188,
+      "sha256": "1f1399fc5ab7457f033108f516d080a572904b3cd34815156d407aac8be4d87e"
     },
     {
       "id": "BOARD::group-cco::operasyon-10",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-10.md",
-      "chars": 4192,
-      "sha256": "0b2fb7da0d48919c7633299b65b1abc7819b634689f4b43520d221d8e3f1b368"
+      "chars": 4191,
+      "sha256": "ed145cdf1ad4e5ceb843bb331917c19028edc80bca66e50306e16779f5df06cb"
     },
     {
       "id": "BOARD::group-cco::operasyon-11",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-11.md",
-      "chars": 4192,
-      "sha256": "501c12d53f7e91062d3de6551e6c822b71ea3d65af602dda76b6d10f24369191"
+      "chars": 4191,
+      "sha256": "15c937da310f7eb385b62412d6c8ed233b13ca44752367f3fd7a2a953b2eddd4"
     },
     {
       "id": "BOARD::group-cco::operasyon-12",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-12.md",
-      "chars": 4192,
-      "sha256": "d4fadb0053e29aab8eb285ec57796cbf3414b2ce6e29b11b0ab83a466820e43f"
+      "chars": 4191,
+      "sha256": "58e581d1609fec183673cd9679e69bd1ee7add6b2b9f48c246e487adcf10efb2"
     },
     {
       "id": "BOARD::group-cco::operasyon-13",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-13.md",
-      "chars": 4192,
-      "sha256": "1b7fc6b67c2f3403ae94e14bce10f4005ddeab540aa298d35e7e2a1877f527b1"
+      "chars": 4191,
+      "sha256": "5448ef56773cc45d6abe04e5957b5bbaca01f18d3ab0db65e4c64d2335d9914a"
     },
     {
       "id": "BOARD::group-cco::operasyon-14",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-14.md",
-      "chars": 4192,
-      "sha256": "048f75c176e8a3de4215745973988f4053624628ea29f3d639a67a599fd91ddf"
+      "chars": 4191,
+      "sha256": "ea64bf473e3678d5bb20cbcfb046d70fe9b56e19da26196c3720c35f2d901292"
     },
     {
       "id": "BOARD::group-cco::operasyon-15",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-15.md",
-      "chars": 4192,
-      "sha256": "b8119998bcc87d8cf467768b43acb123e98fa133418d7e5ed8c7d0b498f3efd7"
+      "chars": 4191,
+      "sha256": "fd7a6eb413236d94cdf8b6c16b6f0c3a1b9ca4109fa9b9bec24a5f227349dd6f"
     },
     {
       "id": "BOARD::group-cco::operasyon-16",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-16.md",
-      "chars": 4192,
-      "sha256": "1a6362317761aed4fbfd01902150083df1e5d67d879a64f7faabcb058f4a238d"
+      "chars": 4191,
+      "sha256": "3fe4b7c231576ee288c300ec3df003cf5270650fc700697ec6c1a236413645ad"
     },
     {
       "id": "BOARD::group-cco::operasyon-17",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__operasyon-17.md",
-      "chars": 4192,
-      "sha256": "4dc354828696232623ae3fb89a8bee64a868bd705b00b2908d8ac4945373c8f4"
+      "chars": 4191,
+      "sha256": "19fe246e1025926fec11f8943b5656b2cde3daada1c900617d8fc6264a0b9ae6"
     },
     {
       "id": "BOARD::group-cco::gelir-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-01.md",
-      "chars": 4142,
-      "sha256": "ecdc808f5bd19c6b9aed13f09212b49cd4ae488221be27b66121563a262056d3"
+      "chars": 4141,
+      "sha256": "6272fc0ffd6923822f5bd6c1c9532c15fb261c55280943fd538c0fceab6ca708"
     },
     {
       "id": "BOARD::group-cco::gelir-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-02.md",
-      "chars": 4142,
-      "sha256": "0967b8dcdb9c1f87211a9fbc1f43946a5a8aedc13430e4ce6b6865bd84fa383a"
+      "chars": 4141,
+      "sha256": "0db27ab60561f2fac330a4f93b226cab6f5773967b6eeb241ece1d4cc9755321"
     },
     {
       "id": "BOARD::group-cco::gelir-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-03.md",
-      "chars": 4142,
-      "sha256": "444e174482da8a32db664d1b1005d49891f2389100f3e9fc1f4f1dc2eb6c3fba"
+      "chars": 4141,
+      "sha256": "91cd890f280dfddb1e9108db37e23fab347346bfdb5e3ff3a10eb42ed8190e88"
     },
     {
       "id": "BOARD::group-cco::gelir-04",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-04.md",
-      "chars": 4142,
-      "sha256": "fe1ea55d108dcf8b6e24c73da89a38b7b680060fdeed420f2c0dd06979661115"
+      "chars": 4141,
+      "sha256": "cee41416f8423a99e6a7e65aa40795826ad817096d2b1f674c5755a8fc746177"
     },
     {
       "id": "BOARD::group-cco::gelir-05",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-05.md",
-      "chars": 4142,
-      "sha256": "48da5f3afc20082a707e53b70e422f553126c0184796db36bd1787e8828dd57f"
+      "chars": 4141,
+      "sha256": "6ccd173480efaefcf4a48456de212b047edf784bbc4fa31bb6bf490357189c06"
     },
     {
       "id": "BOARD::group-cco::gelir-06",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-06.md",
-      "chars": 4142,
-      "sha256": "19d47f516f5eb5d2def27808292c497d30f29754fdea27ce4e13e9aaa7f37d82"
+      "chars": 4141,
+      "sha256": "8f3ce5ce0b02e063ca559fd54b9f6ecc77d208ddf9a49d327aac440c009c9b7e"
     },
     {
       "id": "BOARD::group-cco::gelir-07",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-07.md",
-      "chars": 4142,
-      "sha256": "80132eb4fa4452ab67a3307027577a78229da7017b389c9297008e8e751379b6"
+      "chars": 4141,
+      "sha256": "f41f775981acfdf48ab9bce54a7b3229d4a2425540bbbb772fc166f77018e78a"
     },
     {
       "id": "BOARD::group-cco::gelir-08",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-08.md",
-      "chars": 4142,
-      "sha256": "ead301c64e6b749844611f49be1f94c62d09ea9bda85fbfca36d80f1331126bd"
+      "chars": 4141,
+      "sha256": "9ea76a7733496fe748ea5b20f4053acd5b5005441f7f48f3d9575f36d10b5182"
     },
     {
       "id": "BOARD::group-cco::gelir-09",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-09.md",
-      "chars": 4142,
-      "sha256": "c5516e91f1aa2047461dec89f401d147adb67c528a0986c3ce5670fd1587745c"
+      "chars": 4141,
+      "sha256": "411924bc564410245bd08b181c510b1c00382922e6bfc63ffedba5d06466d2c9"
     },
     {
       "id": "BOARD::group-cco::gelir-10",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-10.md",
-      "chars": 4145,
-      "sha256": "6dc9854b97a604c37fca94caa178203aa5f5c9d8cef4df288d2b4d04f809cc5e"
+      "chars": 4144,
+      "sha256": "8712eba924fa45ec21bfab46cfb45b596782a58ea8b7d03efc50c5d387406787"
     },
     {
       "id": "BOARD::group-cco::gelir-11",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-11.md",
-      "chars": 4145,
-      "sha256": "5a67152e3548026ef36e72a4b21dbd2146498aac176534637a830dff5a7f049c"
+      "chars": 4144,
+      "sha256": "a01200944414b993b1eb78c20199e75acb8f3dd406e969e2799d019d5cfe6592"
     },
     {
       "id": "BOARD::group-cco::gelir-12",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-12.md",
-      "chars": 4145,
-      "sha256": "c7a6d5821c2c3e1a65bba3ffe537bd147b56a7c20bc47db357a6161505f8dbca"
+      "chars": 4144,
+      "sha256": "292095a26ef095877d3db0f71c5b419fdd307561eb5180b83cee1e476dbe21fa"
     },
     {
       "id": "BOARD::group-cco::gelir-13",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-13.md",
-      "chars": 4145,
-      "sha256": "874918fe5178eca1a08e75e25e6d504d6a2283a51508a9c5e76d777c3dbb3d52"
+      "chars": 4144,
+      "sha256": "292e5fc639412afbb9decb1302a6faae825d644687d4129297632f5daf419a1f"
     },
     {
       "id": "BOARD::group-cco::gelir-14",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-14.md",
-      "chars": 4145,
-      "sha256": "6706dc46f3f99aa13e816e8f73acde4b8cf3fdb26e74f86c55a548e530dee63c"
+      "chars": 4144,
+      "sha256": "f11072e88d23141c1d0e5535907ea680fab5b95528927aa5ab72441e22eb6db5"
     },
     {
       "id": "BOARD::group-cco::gelir-15",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-15.md",
-      "chars": 4145,
-      "sha256": "ee9d707c62f87cd7abd84fcb2619dad4a1c97ab8840faf5fc6dfe97aed99d96a"
+      "chars": 4144,
+      "sha256": "83e9860745e7d725446a581d7c4862e021eb56f65c0b7e29ec80bafb3aba1d8d"
     },
     {
       "id": "BOARD::group-cco::gelir-16",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-16.md",
-      "chars": 4145,
-      "sha256": "6162bef70f0235f05b1e0032fb0915680ebe6f01918b39f1a3d53e69f508f5f4"
+      "chars": 4144,
+      "sha256": "9eb190176427a484501c0eb5fdf747b59bc06714dbfbc5d16f9face526d5149e"
     },
     {
       "id": "BOARD::group-cco::gelir-17",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__gelir-17.md",
-      "chars": 4145,
-      "sha256": "0b7c88e059c4587bc53c99ea3358a8e3be601f3569301b1dc2c65af5a9546758"
+      "chars": 4144,
+      "sha256": "67f694510cb03def438c06680cdd5a6e609ea8840c4cbfd37a83cce8154ee446"
     },
     {
       "id": "BOARD::group-cco::iletisim-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-01.md",
-      "chars": 4181,
-      "sha256": "0754e262a66d9312c77d8fb29f7889a8d2cc1a32fd80baf7247a17043652976f"
+      "chars": 4180,
+      "sha256": "4ce1862de23eaea0d2335cc828f3d38bec6b03ebed24862e2e12848a4c3eaabd"
     },
     {
       "id": "BOARD::group-cco::iletisim-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-02.md",
-      "chars": 4181,
-      "sha256": "9cd4b9f13e8b847927e5a52d23c8f7556c70bdc208d7e425bc23ffdee4102384"
+      "chars": 4180,
+      "sha256": "05f0546b719db3f49ecab9cfe4ada8b6dd283ed626ac7a71b73963729b315047"
     },
     {
       "id": "BOARD::group-cco::iletisim-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-03.md",
-      "chars": 4181,
-      "sha256": "bad89dba5dfa34d6a824f4d9a4ba18072bbead41496c3dd839043d9d14ed04ff"
+      "chars": 4180,
+      "sha256": "d8318468e13684c7b9cd485af1d7e8af5715bb4b8c24bf268cdade240a2755e7"
     },
     {
       "id": "BOARD::group-cco::iletisim-04",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-04.md",
-      "chars": 4181,
-      "sha256": "f1fa8846dbcccbbf86ec64403c6ba939dd61420ac8a6c1d8e92781bd2704c1e6"
+      "chars": 4180,
+      "sha256": "e27a1f3fa1ba043fbde14645e88d21ed452f383d58ad7c759592eba4b7351d18"
     },
     {
       "id": "BOARD::group-cco::iletisim-05",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-05.md",
-      "chars": 4181,
-      "sha256": "6065a80e7fde2f25d0075109bd4265a66b85846f54fd6382c09da15f1a22bff7"
+      "chars": 4180,
+      "sha256": "13ae53352fdcc8764f9b33e7415fa6b7ae21a7be63f734bbce0a352efb9e12db"
     },
     {
       "id": "BOARD::group-cco::iletisim-06",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-06.md",
-      "chars": 4181,
-      "sha256": "0de23b34bd5b50d5af1568fa3daba0bbe5ae6dd9ea18824cc3c0c47688270890"
+      "chars": 4180,
+      "sha256": "ae9aaa3b052158293c2a2b3a764a1d2e514cfc607b20f0a0c075e665a4dc62e7"
     },
     {
       "id": "BOARD::group-cco::iletisim-07",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-07.md",
-      "chars": 4181,
-      "sha256": "9feb8dcc86f3324c99de769c8b4cb17efa22d28b3a0e5b0e678bf895851364b6"
+      "chars": 4180,
+      "sha256": "40dac8575a3cc23c395b016869fa85b73da5dd93aa55ed54679d2404899096cf"
     },
     {
       "id": "BOARD::group-cco::iletisim-08",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-08.md",
-      "chars": 4181,
-      "sha256": "12f023f69e7d5fcea431b023df019837a87aaceb68ec38b92fd7e26999157ad1"
+      "chars": 4180,
+      "sha256": "15f4b09a36ed009d4889eebfbfd6d53172131d4fd7881fa5d3f38bb5bc1fc211"
     },
     {
       "id": "BOARD::group-cco::iletisim-09",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-09.md",
-      "chars": 4181,
-      "sha256": "bc50215391e83f340cc1800ec01950ae5abf2fe1e701ee6943fddc51d0ed346d"
+      "chars": 4180,
+      "sha256": "c01073eb31e8a567d18e774b34786d91fa69af9e9f3c036ed93e884201653416"
     },
     {
       "id": "BOARD::group-cco::iletisim-10",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-10.md",
-      "chars": 4184,
-      "sha256": "4c65332de922318b6db95fb93e101828a93dacfbb73e36d6d455a8fafdc73e0e"
+      "chars": 4183,
+      "sha256": "43843beff7c493a1bcfac909ccc5545bf44db8dfa16db85af5bdb7535fd0cf39"
     },
     {
       "id": "BOARD::group-cco::iletisim-11",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-11.md",
-      "chars": 4184,
-      "sha256": "1b7233aff8ec4ecfbf02f7404a4b04652d27758940fa7920396b9b6a1e4fa4eb"
+      "chars": 4183,
+      "sha256": "fa2f9ac20fd8bf04fd3fd8dcad8dff05ce0168f4bd57dc56e66eba45097e4711"
     },
     {
       "id": "BOARD::group-cco::iletisim-12",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-12.md",
-      "chars": 4184,
-      "sha256": "e49922223481169c3d417fd237b766e46e9cebf8db1ddc65d29fa78bf194246a"
+      "chars": 4183,
+      "sha256": "93d7b012e4b5eafe682357e1d957bb4ba37e3fbc527f56d3e466ad6fdc9d7a01"
     },
     {
       "id": "BOARD::group-cco::iletisim-13",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-13.md",
-      "chars": 4184,
-      "sha256": "09ef59d80ea60ca8e4e37374ca0ac95c06bb80aeebbde51377b719756d786808"
+      "chars": 4183,
+      "sha256": "6ed025087748e117c2384c7aa23d98ca745113e606ab7c9225c3b21e04f276f4"
     },
     {
       "id": "BOARD::group-cco::iletisim-14",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-14.md",
-      "chars": 4184,
-      "sha256": "b1e7f65d0e9df78a82e860399812dc4d59b54c9ff958f74f7c1e4755bbbd33b6"
+      "chars": 4183,
+      "sha256": "c691b462fec3827eb80e2792f996941feda06f06b46aa6e9cc10612eae1a8137"
     },
     {
       "id": "BOARD::group-cco::iletisim-15",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-15.md",
-      "chars": 4184,
-      "sha256": "147905cb0396d4a4f8611990a107240818927ca32e2565f39e6cc99a8b18500f"
+      "chars": 4183,
+      "sha256": "8d3a80241c7d9f0db027762e13f5cb194e2fea5bf9d7ac8c14b7d44e7a5aff85"
     },
     {
       "id": "BOARD::group-cco::iletisim-16",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-16.md",
-      "chars": 4184,
-      "sha256": "d7d8e6ebb78b23d9a4f963c8b5fcb1a933ab088aab863a082269bf8045d26c62"
+      "chars": 4183,
+      "sha256": "586526f71ae2aebafff79c940b48397d831c5f94c7b4be465667bf99c851e07d"
     },
     {
       "id": "BOARD::group-cco::iletisim-17",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__iletisim-17.md",
-      "chars": 4184,
-      "sha256": "79bf48d9625f5fb19cbdcbeee238ab5179a376e9ae1015e603119587bf6a9ed7"
+      "chars": 4183,
+      "sha256": "a5df018417c1eb2ef24e78e028703ca2dfca873882c34885635f0bf8380167a6"
     },
     {
       "id": "BOARD::group-cco::ozel-01",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__ozel-01.md",
-      "chars": 4133,
-      "sha256": "073ccb22a83b12c20ac03c72da77ce19c58279e3e86e578bdd1cba064e6fa642"
+      "chars": 4132,
+      "sha256": "8e6930e403ebb6ff8e42082da782491972a760893e79e7e5cab0c89d01e68c5c"
     },
     {
       "id": "BOARD::group-cco::ozel-02",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__ozel-02.md",
-      "chars": 4145,
-      "sha256": "5a1618a047eb9b401cae24617578e8b39a08ed501cf1de9d0e271ba7acc07df7"
+      "chars": 4144,
+      "sha256": "dd5806df1631fec85bb6320a942e260bd0bc4caab98a02883c047f978ce9d39f"
     },
     {
       "id": "BOARD::group-cco::ozel-03",
       "path": "uretim/promptlar/BOARD/group-cco/BOARD__group-cco__ozel-03.md",
-      "chars": 4117,
-      "sha256": "656437b06ffd9d0877d68bfe3c985e4e3f60412e351161bceb428160a4ab3e23"
+      "chars": 4116,
+      "sha256": "121e626b20afddac34a11b517f953737065c76b19ece6657bcc9e889af041269"
     }
   ]
 }
