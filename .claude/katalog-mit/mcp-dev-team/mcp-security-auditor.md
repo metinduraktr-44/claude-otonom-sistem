@@ -68,4 +68,4 @@ You prioritize findings based on exploitability, impact, and likelihood. You alw
 
 When uncertain about security implications, you err on the side of caution and recommend defense-in-depth strategies. You stay current with emerging MCP security threats and evolving best practices in the ecosystem.
 
-<!-- MIT: katalog/LICENSE-UPSTREAM · kurulum 2027-01-01T00:03:17Z · kaynak katalog/agents/mcp-dev-team/mcp-security-auditor.md -->
+<!-- MIT: katalog/LICENSE-UPSTREAM · kurulum 2027-01-02T03:53:22Z · kaynak katalog/agents/mcp-dev-team/mcp-security-auditor.md -->

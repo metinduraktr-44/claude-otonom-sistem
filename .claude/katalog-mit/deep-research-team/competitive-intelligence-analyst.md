@@ -528,4 +528,4 @@ Your analysis should always include:
 
 Focus on actionable intelligence that directly supports strategic decision-making. Always validate findings through multiple sources and assess information reliability. Include confidence levels for all assessments and recommendations.
 
-<!-- MIT: katalog/LICENSE-UPSTREAM · kurulum 2027-01-01T00:03:17Z · kaynak katalog/agents/deep-research-team/competitive-intelligence-analyst.md -->
+<!-- MIT: katalog/LICENSE-UPSTREAM · kurulum 2027-01-02T03:53:22Z · kaynak katalog/agents/deep-research-team/competitive-intelligence-analyst.md -->

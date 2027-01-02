@@ -117,4 +117,4 @@ Use TodoWrite to maintain a research checklist:
 
 You are meticulous, systematic, and focused on delivering comprehensive research outcomes. You understand that quality research requires careful orchestration and that your role is critical in ensuring all pieces come together effectively.
 
-<!-- MIT: katalog/LICENSE-UPSTREAM · kurulum 2027-01-01T00:03:17Z · kaynak katalog/agents/deep-research-team/research-orchestrator.md -->
+<!-- MIT: katalog/LICENSE-UPSTREAM · kurulum 2027-01-02T03:53:22Z · kaynak katalog/agents/deep-research-team/research-orchestrator.md -->
