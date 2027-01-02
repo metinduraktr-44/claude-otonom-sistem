@@ -1,5 +1,5 @@
 # ÜLKE / PAZAR İSKELETİ
-> Üretim: 2027-01-01T02:07:09Z · 10 ülke · Nightly research döngüsü
+> Üretim: 2027-01-02T08:44:53Z · 10 ülke · Nightly research döngüsü
 
 | Kod | Ülke | Rol | Dil | Hukuk | Öncelik |
 |---|---|---|---|---|---:|
